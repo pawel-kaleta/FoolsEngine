@@ -76,12 +76,14 @@ void InitContext::InitGlobal()
 		Context->Alloc.Default		= (PMAlloc*)Context->Alloc.GeneralPurpose.P();
 		Context->Alloc.Auxiliary	= (PMAlloc*)Context->Alloc.GeneralPurpose.P();
 		Context->Alloc.Output		= (PMAlloc*)Context->Alloc.GeneralPurpose.P();
+		Context->Log.FE.Info("Default, Auxilary and Output initialized");
 	}
 
 	{
 		FE_PROFILER_SCOPE("Platform");
 		ContextScope::Log::FE log_scope("Platform"_FE);
 		GlobalContext->Platform.Base.Create();
+		Context->Log.FE.Info("Base created");
 	}
 
 	{
@@ -116,12 +118,14 @@ void InitContext::InitGlobal()
 			Render::GAPI::Create();
 
 			{
-				FE_PROFILER_SCOPE("Screach Buffer creation");
+				FE_PROFILER_SCOPE("Scratch Buffer creation");
 				Context->GPU.ScratchBuffer = Render::GAPI::CreateBuffer();
 				Render::GAPI::AllocateCommitBuffer(Context->GPU.ScratchBuffer, FE_PARAMS_GPU_SCRATCH_BUFFER_SIZE);
 
 				Context->Log.FE.Info("GPU ScratchBuffer initialized"_FE);
 			}
+
+			Context->GPU.APINotifications = false;
 		}
 	}
 

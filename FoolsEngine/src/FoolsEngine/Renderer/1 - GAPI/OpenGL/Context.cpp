@@ -57,7 +57,11 @@ namespace fe::Render::GAPI
 		case GL_DEBUG_SEVERITY_HIGH:         Context->Log.FE.Fatal("OpenGL:"_FE); break;
 		case GL_DEBUG_SEVERITY_MEDIUM:       Context->Log.FE.Error("OpenGL:"_FE); break;
 		case GL_DEBUG_SEVERITY_LOW:          Context->Log.FE.Warn("OpenGL:"_FE); break;
-		case GL_DEBUG_SEVERITY_NOTIFICATION: Context->Log.FE.Debug("OpenGL:"_FE); break;
+		case GL_DEBUG_SEVERITY_NOTIFICATION: 
+			if (!Context->GPU.APINotifications)
+				return;
+			Context->Log.FE.Debug("OpenGL:"_FE);
+			break;
 		}
 
 		Context->Log.FE.Debug("    Source:  {0}"_FE, Sources.at(source));

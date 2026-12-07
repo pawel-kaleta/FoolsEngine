@@ -51,6 +51,7 @@ namespace fe::Render::GAPI::OpenGL
 
 		void Create(U32 size, PMAlloc* mainAlloc = Context->Alloc.Default, PMAlloc* auxAlloc = Context->Alloc.Auxiliary)
 		{
+			FE_PROFILER_FUNC();
 			FE_CORE_ASSERT(size, "Size is 0.");
 
 			glCreateBuffers(1, &mOpenGLBuffer);
@@ -58,8 +59,14 @@ namespace fe::Render::GAPI::OpenGL
 			GLbitfield create_flags = GL_MAP_WRITE_BIT | GL_MAP_PERSISTENT_BIT;
 			GLbitfield map_flags = GL_MAP_WRITE_BIT | GL_MAP_PERSISTENT_BIT | GL_MAP_FLUSH_EXPLICIT_BIT;
 
-			glNamedBufferStorage(mOpenGLBuffer, size, nullptr, create_flags);
-			mDMABegin = (Byte*)glMapNamedBufferRange(mOpenGLBuffer, 0, size, map_flags);
+			{
+				FE_PROFILER_SCOPE("OpenGL buffer allocation");
+				glNamedBufferStorage(mOpenGLBuffer, size, nullptr, create_flags);
+			}
+			{
+				FE_PROFILER_SCOPE("OpenGL buffer mapping");
+				mDMABegin = (Byte*)glMapNamedBufferRange(mOpenGLBuffer, 0, size, map_flags);
+			}
 			mCapacity = size;
 
 			mFrontFences = mFencesA.P();

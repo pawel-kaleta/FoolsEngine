@@ -90,7 +90,7 @@ namespace fe
 				TypeRegs::Components::RegisterComponents();
 				Context->Log.FE.Info("Componets registry created"_FE);
 			}
-
+			
 			{
 				FE_PROFILER_SCOPE("Behaviors");
 				TypeRegs::Behaviors::Init();

@@ -58,9 +58,11 @@ namespace fe
 	void Renderer2D::Startup()
 	{
 		FE_PROFILER_FUNC();
+		ContextScope::Log::FE scope("Renderer2D"_FE);
 
 		{
 			FE_PROFILER_SCOPE("QuadsIndexBufferData generation");
+			ContextScope::Log::FE scope("IndexBuffer"_FE);
 
 			sIndexBuffer = Render::GAPI::CreateBuffer();
 			U32* indices = (U32*)Render::GAPI::AllocateBuffer(sIndexBuffer, ConstLimits::MaxIndices * sizeof(U32));
@@ -77,20 +79,26 @@ namespace fe
 			}
 
 			Render::GAPI::CommitBuffer(sIndexBuffer);
+
+			Context->Log.FE.Info("Index buffer uploaded"_FE);
 		}
 
 		{
 			FE_PROFILER_SCOPE("QuadsStream creation");
+			ContextScope::Log::FE scope("QuadsStream"_FE);
 
 			sQuadsStream = Render::GAPI::CreateDownStream();
 			Render::GAPI::AllocateDownStream(sQuadsStream, ConstLimits::QuadsInBatch * 2);
+			Context->Log.FE.Info("QuadsStream created"_FE);
 		}
 
 		{
-			FE_PROFILER_SCOPE("DrawParamsStream creation");
+			FE_PROFILER_SCOPE("RootDataStream creation");
+			ContextScope::Log::FE scope("RootDataStream"_FE);
 
 			sRootDataStream = Render::GAPI::CreateDownStream();
 			Render::GAPI::AllocateDownStream(sRootDataStream, sizeof(RootData) * 8);
+			Context->Log.FE.Info("RootDataStream created"_FE);
 		}
 	}
 

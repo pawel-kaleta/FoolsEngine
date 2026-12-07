@@ -51,6 +51,7 @@ namespace fe
 		{
 			Render::GAPI::GID ScratchBuffer;
 			static constexpr U32 ScratchBufferSize = FE_PARAMS_GPU_SCRATCH_BUFFER_SIZE;
+			bool APINotifications;
 		} GPU;
 	};
 }

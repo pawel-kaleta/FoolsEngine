@@ -16,9 +16,13 @@ namespace fe
 	void EditorApp::ClientAppStartup()
 	{
 		FE_PROFILER_FUNC();
-		Context->Log.ED.Info("EditorApp::ClientAppStartup()"_FE);
+		ContextScope::Log::ED scope("ClientAppStartup"_FE);
+
 		AssetImportModal::Init();
+		Context->Log.ED.Info("AssetImportModal initialized"_FE);
+
 		m_EditorLayer = CreateRef<EditorLayer>();
+		Context->Log.ED.Info("EditorLayer created"_FE);
 	}
 
 	void EditorApp::ClientAppShutdown()

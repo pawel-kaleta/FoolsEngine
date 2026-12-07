@@ -35,18 +35,30 @@ namespace fe::Render::Integration
 		void Startup()
 		{
 			FE_PROFILER_FUNC();
-			ContextScope::Log::FE("Renderer::Startup"_FE);
-
-			sTextureAllocator.Init();
-			sTextureAllocator.Create(100, 100 * 1024 * 1024 * 4, 200);
-			sTextureDownStream = Render::GAPI::CreateDownStream();
-			Render::GAPI::AllocateDownStream(sTextureDownStream, 5 * 4024 * 4024 * 4);
-
-			sSceneDataStream = Render::GAPI::CreateDownStream();
-			Render::GAPI::AllocateDownStream(sSceneDataStream, sizeof(SceneDataGPU) * 4);
 
 			BaseAssets = Context->Alloc.Permanent.Allocate<BaseAssetsStruct>();
 			SceneData = Context->Alloc.Permanent.Allocate<SceneDataStruct>();
+
+			{
+				FE_PROFILER_SCOPE("SceneData");
+				ContextScope::Log::FE scope("SceneData"_FE);
+
+				sSceneDataStream = Render::GAPI::CreateDownStream();
+				Render::GAPI::AllocateDownStream(sSceneDataStream, sizeof(SceneDataGPU) * 4);
+			}
+
+			{
+				FE_PROFILER_SCOPE("Textures");
+				ContextScope::Log::FE scope("Textures"_FE);
+
+				sTextureAllocator.Init();
+				sTextureAllocator.Create(100, 100 * 1024 * 1024 * 4, 200);
+				Context->Log.FE.Info("Texture GPU allocator created"_FE);
+
+				sTextureDownStream = Render::GAPI::CreateDownStream();
+				Render::GAPI::AllocateDownStream(sTextureDownStream, 5 * 4024 * 4024 * 4);
+				Context->Log.FE.Info("Texture DownStream created"_FE);
+			}
 
 			Renderer2D::Startup();
 		}
