@@ -1,1057 +1,1039 @@
-18:00:07:228624 | FE | info     | [Global Init] Profiler session 'INIT' started.
-18:00:07:228912 | FE | info     | [Global Init][Logging] Logging initialized
-18:00:07:229244 | FE | info     | [Global Init][Alloc] Permanent initialized
-18:00:07:229503 | FE | info     | [Global Init][Alloc] Default, Auxilary and Output initialized
-18:00:07:257004 | FE | info     | [Global Init][Platform] Base created
-18:00:07:741668 | FE | info     | [Global Init][Render][Window] Window created
-18:00:07:747191 | FE | info     | [Global Init][Render][Window] Setting events callbacks:
-18:00:07:756021 | FE | info     | [Global Init][Render][Window]     WindowResizeEvent
-18:00:07:760684 | FE | info     | [Global Init][Render][Window]     WindowCloseEvent
-18:00:07:769380 | FE | info     | [Global Init][Render][Window]     WindowFocusChangeEvents
-18:00:07:775671 | FE | info     | [Global Init][Render][Window]     KeyEvents
-18:00:07:782534 | FE | info     | [Global Init][Render][Window]     KeyTypedEvent
-18:00:07:788690 | FE | info     | [Global Init][Render][Window]     MouseButtonEvents
-18:00:07:792707 | FE | info     | [Global Init][Render][Window]     MouseScrolledEvent
-18:00:07:794896 | FE | info     | [Global Init][Render][Window]     MouseMovedEvent
-18:00:11:020997 | FE | info     | [Global Init][Render][GAPI] GAPI Loaded - OpenGL
-18:00:11:021521 | FE | info     | [Global Init][Render][GAPI] Rendering platform info:
-18:00:11:021838 | FE | info     | [Global Init][Render][GAPI]     Vendor:   NVIDIA Corporation
-18:00:11:022079 | FE | info     | [Global Init][Render][GAPI]     Renderer: NVIDIA GeForce RTX 3070 Ti/PCIe/SSE2
-18:00:11:022309 | FE | info     | [Global Init][Render][GAPI]     Version:  4.6.0 NVIDIA 610.88
-18:00:11:022646 | FE | info     | [Global Init][Render][GAPI] GAPI Registries created
-18:00:11:022889 | FE | info     | [Global Init][Render][GAPI] GPU ScratchBuffer initialized
-18:00:11:023315 | FE | info     | [Global Init] Profiler session 'INIT' closed.
-18:00:11:024163 | FE | info     | [STARTUP] Profiler session 'Startup' started.
-18:00:11:024456 | ED | info     |  EditorApp()
-18:00:11:024620 | FE | info     | [STARTUP][App][Window] Callback set
-18:00:11:025270 | FE | info     | [STARTUP][App][Renderer][Textures] Texture GPU allocator created
-18:00:11:025954 | FE | info     | [STARTUP][App][Renderer][Textures] Texture DownStream created
-18:00:11:026312 | FE | info     | [STARTUP][App][Renderer][Renderer2D][IndexBuffer] Index buffer uploaded
-18:00:11:026745 | FE | info     | [STARTUP][App][Renderer][Renderer2D][QuadsStream] QuadsStream created
-18:00:11:027089 | FE | info     | [STARTUP][App][Renderer][Renderer2D][RootDataStream] RootDataStream created
-18:00:11:027320 | FE | info     | [STARTUP][App][Renderer] Renderer initialized
-18:00:11:027556 | FE | info     | [STARTUP][App][Types Registries] Componets registry created
-18:00:11:027768 | FE | info     | [STARTUP][App][Types Registries] Behaviors registry created
-18:00:11:027954 | FE | warning  | [STARTUP][App][Types Registries] Register systems not implemented
-18:00:11:028139 | FE | info     | [STARTUP][App][Types Registries] Systems registry created
-18:00:11:028356 | FE | info     | [STARTUP][App][Types Registries] AssetTypes registry created
-18:00:11:028532 | FE | info     | [STARTUP][App][Types Registries] Loaders registry created
-18:00:11:028705 | FE | info     | [STARTUP][App][Types Registries] Types Registries created
-18:00:11:029261 | FE | info     | [STARTUP][App][Asset manager] Asset manager created
-18:00:11:029540 | FE | info     | [STARTUP][App][Layer Stack] Layer Stack created
-18:00:11:029849 | FE | info     | [STARTUP][App][Core layers] New outer layer ApplicationLayer added to LayerStack
-18:00:11:030032 | FE | info     | [STARTUP][App][Core layers] Application layer created
-18:00:11:030757 | FE | info     | [STARTUP][App][Core layers] New outer layer ImGuiLayer added to LayerStack
-18:00:11:030949 | FE | info     | [STARTUP][App][Core layers] ImGui layer created
-18:00:11:031106 | FE | info     | [STARTUP][App][Core layers] Core layers created
-18:00:11:031364 | ED | info     | [ClientAppStartup] AssetImportModal initialized
-18:00:11:031562 | ED | info     | [ClientAppStartup] Toolbar()
-18:00:11:053990 | FE | warning  | [STARTUP][App][Client app][Toolbar][LoadTexture] Unrecognized texture wrapping mode, defaulted to repeat
-18:00:11:056765 | FE | warning  | [STARTUP][App][Client app][Toolbar][LoadTexture] Unrecognized texture wrapping mode, defaulted to repeat
-18:00:11:058504 | FE | warning  | [STARTUP][App][Client app][Toolbar][LoadTexture] Unrecognized texture wrapping mode, defaulted to repeat
-18:00:11:059039 | ED | info     | [ClientAppStartup] ContentBrowser()
-18:00:11:060731 | FE | warning  | [STARTUP][App][Client app] Unrecognized texture wrapping mode, defaulted to repeat
-18:00:11:062405 | FE | warning  | [STARTUP][App][Client app] Unrecognized texture wrapping mode, defaulted to repeat
-18:00:11:063749 | ED | error    | [ClientAppStartup] Play Viewport not implemented
-18:00:11:063994 | ED | info     | [ClientAppStartup] EditorLayer created
-18:00:11:064130 | FE | info     | [STARTUP][App][Client app] Client app created
-18:00:11:064436 | FE | info     | [STARTUP] Profiler session 'Startup' closed.
-18:00:11:064641 | FE | info     | [RUN][Project loading] Project loading start
-18:00:12:599068 | FE | info     | [RUN][Project loading] Profiler session 'ProjectLoading' started.
-18:00:12:604859 | FE | info     | [RUN][Project loading] Project deserialized
-18:00:12:608164 | FE | warning  | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
-18:00:12:609994 | FE | warning  | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
-18:00:12:611616 | FE | warning  | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
-18:00:12:613051 | FE | warning  | [RUN][Project loading] Should this be  (GLchar**) & source.Data ?
-18:00:12:613663 | FE | warning  | [RUN][Project loading] Should this be  (GLchar**) & source.Data ?
-18:00:12:614269 | FE | warning  | [RUN][Project loading] Should this be  (GLchar**) & source.Data ?
-18:00:12:615028 | FE | warning  | [RUN][Project loading] Should this be  (GLchar**) & source.Data ?
-18:00:12:615640 | FE | warning  | [RUN][Project loading] Should this be  (GLchar**) & source.Data ?
-18:00:12:616180 | FE | warning  | [RUN][Project loading] Should this be  (GLchar**) & source.Data ?
-18:00:12:616744 | FE | warning  | [RUN][Project loading] Should this be  (GLchar**) & source.Data ?
-18:00:12:617383 | FE | warning  | [RUN][Project loading] Should this be  (GLchar**) & source.Data ?
-18:00:12:618609 | FE | error    | [RUN][Project loading] AcquireBaseAssets() not implemented
-18:00:12:625110 | FE | info     | [RUN][Project loading] Base Assets acquired
-18:00:12:631459 | FE | info     | [RUN][Project loading] Asset Registry deserialized
-18:00:12:633348 | FE | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
-18:00:12:634728 | FE | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
-18:00:12:635969 | FE | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
-18:00:12:637124 | FE | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
-18:00:12:638399 | FE | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
-18:00:12:639817 | FE | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
-18:00:12:641065 | FE | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
-18:00:12:642240 | FE | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
-18:00:12:643383 | FE | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
-18:00:12:644534 | FE | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
-18:00:12:644801 | FE | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
-18:00:12:645140 | FE | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
-18:00:12:645563 | FE | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
-18:00:12:645868 | FE | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
-18:00:12:646065 | FE | info     | [RUN][Project loading] Assets' meta data loaded
-18:00:12:646356 | FE | info     | [RUN][Project loading] Profiler session 'ProjectLoading' closed.
-18:00:12:646507 | FE | info     | [RUN][Project loading] New outer layer EditorLayer added to LayerStack
-18:00:12:646718 | AP | info     |  EditorLayer::OnAttach()
-18:00:12:647035 | AP | warning  |  Fix this!
-18:00:12:647178 | FE | info     | [RUN][Project loading] Scene initialization
-18:00:12:647344 | FE | info     | [RUN][Project loading] World Creation
-18:00:12:648229 | FE | info     | [RUN][Project loading] Profiler session 'SceneLoading' started.
-18:00:12:701577 | FE | error    | [RUN][Project loading] Texture2D Loading not implemented
-18:00:14:077854 | FE | error    | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
-18:00:14:078123 | FE | info     | [RUN][Project loading] Unrecognized texture Filtering mode, defaulted filtering-mipmapping to GL_NEAREST_MIPMAP_LINEAR
-18:00:14:078795 | FE | warning  | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
-18:00:14:079323 | FE | error    | [RUN][Project loading] OpenGL:
-18:00:14:079460 | FE | error    | [RUN][Project loading]     Message: Pixel-path performance warning: Pixel transfer is synchronized with 3D rendering.
-18:00:16:454166 | FE | error    | [RUN][Project loading] Texture2D Loading not implemented
-18:00:16:466191 | FE | error    | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
-18:00:16:466781 | FE | info     | [RUN][Project loading] Unrecognized texture Filtering mode, defaulted filtering-mipmapping to GL_NEAREST_MIPMAP_LINEAR
-18:00:16:467245 | FE | warning  | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
-18:00:16:467738 | FE | error    | [RUN][Project loading] OpenGL:
-18:00:16:467899 | FE | error    | [RUN][Project loading]     Message: Pixel-path performance warning: Pixel transfer is synchronized with 3D rendering.
-18:00:16:924330 | FE | error    | [RUN][Project loading] Texture2D Loading not implemented
-18:00:16:935376 | FE | error    | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
-18:00:16:935597 | FE | info     | [RUN][Project loading] Unrecognized texture Filtering mode, defaulted filtering-mipmapping to GL_NEAREST_MIPMAP_LINEAR
-18:00:16:935992 | FE | warning  | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
-18:00:16:936381 | FE | error    | [RUN][Project loading] OpenGL:
-18:00:16:936538 | FE | error    | [RUN][Project loading]     Message: Pixel-path performance warning: Pixel transfer is synchronized with 3D rendering.
-18:00:17:295566 | FE | error    | [RUN][Project loading] Texture2D Loading not implemented
-18:00:17:329970 | FE | error    | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
-18:00:17:330149 | FE | info     | [RUN][Project loading] Unrecognized texture Filtering mode, defaulted filtering-mipmapping to GL_NEAREST_MIPMAP_LINEAR
-18:00:17:330576 | FE | warning  | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
-18:00:17:330958 | FE | error    | [RUN][Project loading] OpenGL:
-18:00:17:331064 | FE | error    | [RUN][Project loading]     Message: Pixel-path performance warning: Pixel transfer is synchronized with 3D rendering.
-18:00:17:690542 | FE | error    | [RUN][Project loading] Texture2D Loading not implemented
-18:00:17:702321 | FE | error    | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
-18:00:17:702601 | FE | info     | [RUN][Project loading] Unrecognized texture Filtering mode, defaulted filtering-mipmapping to GL_NEAREST_MIPMAP_LINEAR
-18:00:17:703059 | FE | warning  | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
-18:00:17:703599 | FE | error    | [RUN][Project loading] OpenGL:
-18:00:17:703773 | FE | error    | [RUN][Project loading]     Message: Pixel-path performance warning: Pixel transfer is synchronized with 3D rendering.
-18:00:18:075481 | FE | error    | [RUN][Project loading] Mesh Loading not implemented
-18:00:18:075783 | FE | error    | [RUN][Project loading] Material Loading not implemented
-18:00:18:075973 | FE | error    | [RUN][Project loading] Model Loading not implemented
-18:00:18:076463 | FE | info     | [RUN][Project loading] Profiler session 'SceneLoading' closed.
-18:00:18:080009 | FE | info     | [RUN] Profiler session 'Runtime' started.
-18:00:18:083661 | AP | trace    |  Base Event Class
-18:00:18:085447 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:087281 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:088341 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:088592 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:091380 | ED | error    |  PlayViewport resize not implemented
-18:00:18:091577 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:093337 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:093906 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:094093 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:094247 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:097127 | ED | error    |  PlayViewport::RenderScene() not implemented
-18:00:18:099551 | ED | error    |  PlayViewport resize not implemented
-18:00:18:099732 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:100953 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:101511 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:101675 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:101853 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:109580 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:110875 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:111387 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:111540 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:111680 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:114904 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:116039 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:116591 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:116747 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:116889 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:119830 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:131518 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:132138 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:132310 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:132456 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:135736 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:148193 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:150550 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:151320 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:151881 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:155550 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:164785 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:166887 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:168953 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:169152 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:172198 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:181593 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:182462 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:182703 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:182913 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:186243 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:198159 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:198847 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:199096 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:199275 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:202788 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:214805 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:215394 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:215559 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:215704 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:218845 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:231368 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:231940 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:232105 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:232247 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:235327 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:248123 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:248729 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:248900 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:249046 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:252204 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:264754 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:265473 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:265638 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:265782 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:269065 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:281500 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:282572 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:282870 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:283049 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:286436 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:298404 | FE | info     | [RUN] Profiler session 'Runtime' closed.
-18:00:18:298862 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:301727 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:302764 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:303444 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:309700 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:317837 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:318947 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:319692 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:319804 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:321703 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:331267 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:331530 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:331613 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:331686 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:333339 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:348035 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:348468 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:348666 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:348785 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:351154 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:364611 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:364909 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:365005 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:365162 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:367525 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:381287 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:381634 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:381742 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:381911 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:383898 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:397998 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:398367 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:398471 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:398561 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:400742 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:414661 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:415158 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:415275 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:415351 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:417670 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:431336 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:431758 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:431876 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:431972 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:434199 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:448014 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:448494 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:448614 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:448707 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:451282 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:464721 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:465365 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:465477 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:465577 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:468404 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:481293 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:481870 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:481976 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:482067 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:484815 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:498016 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:498603 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:498713 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:498803 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:501370 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:514655 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:516280 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:516912 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:517650 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:520297 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:531350 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:531619 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:531688 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:531742 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:533785 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:547926 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:548220 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:548370 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:548468 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:550541 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:564680 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:565160 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:565335 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:565518 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:567831 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:581406 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:582067 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:582295 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:582445 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:585089 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:598115 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:598859 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:599075 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:599259 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:602148 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:614526 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:614839 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:614962 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:615057 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:617127 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:631253 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:631530 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:631621 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:631712 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:633404 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:647921 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:648245 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:648328 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:648396 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:650296 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:664647 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:665097 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:665279 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:665410 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:667958 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:681317 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:681740 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:681894 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:682034 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:684539 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:698010 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:698559 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:698732 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:698872 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:701695 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:714672 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:715310 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:715434 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:715653 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:718166 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:731333 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:731687 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:731799 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:731860 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:733950 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:747943 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:748653 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:748747 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:748821 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:751042 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:764618 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:765107 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:765215 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:765297 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:767368 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:781275 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:781663 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:781777 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:781860 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:784110 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:797940 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:798535 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:798624 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:798827 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:800971 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:814684 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:815269 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:815376 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:815471 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:818107 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:831324 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:831950 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:832080 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:832172 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:834468 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:847990 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:848391 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:848485 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:848563 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:850708 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:864757 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:865238 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:865434 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:865579 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:868089 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:881349 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:881876 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:882088 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:882245 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:884725 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:898076 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:898712 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:898914 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:899092 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:901824 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:914538 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:917068 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:917463 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:918694 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:920329 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:931215 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:931609 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:931783 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:931946 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:934014 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:947912 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:957821 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:959751 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:959923 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:961779 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:964485 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:964912 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:965138 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:965320 | FE | error    | [RUN] Model Loading not implemented
-18:00:18:967300 | ED | error    |  PlayViewport rendering not implemented
-18:00:18:981243 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:18:989981 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:18:990217 | FE | error    | [RUN] Material Loading not implemented
-18:00:18:999096 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:001799 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:008450 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:018133 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:018333 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:018497 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:020348 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:021162 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:021579 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:021755 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:021923 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:023461 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:031152 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:031555 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:031734 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:031895 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:033886 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:047873 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:050297 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:053026 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:053409 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:056653 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:067453 | AP | trace    |  Base Event Class
-18:00:19:068387 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:069385 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:070118 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:070447 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:073557 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:081532 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:082091 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:082248 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:082354 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:084006 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:098218 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:098596 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:098893 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:099084 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:101541 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:114644 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:115498 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:115840 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:116112 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:118362 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:131193 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:131547 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:131711 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:131851 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:133677 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:147964 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:148533 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:148880 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:149066 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:151266 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:164728 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:165243 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:165416 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:165568 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:167765 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:181300 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:181693 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:181858 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:182002 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:184212 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:198027 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:198454 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:198615 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:198721 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:201110 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:214655 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:215210 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:215343 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:215494 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:217754 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:231314 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:232936 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:233991 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:234810 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:238104 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:247939 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:249133 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:249626 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:250081 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:252287 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:264568 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:265289 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:265508 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:265704 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:268302 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:281261 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:281674 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:281864 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:282064 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:284404 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:298014 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:298393 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:298645 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:298784 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:300822 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:314588 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:314953 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:315114 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:315264 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:317335 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:331313 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:332108 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:332285 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:332476 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:334802 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:348003 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:348623 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:348767 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:348863 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:351349 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:364691 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:365061 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:365133 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:365187 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:367017 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:381312 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:381732 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:381816 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:381896 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:383990 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:397922 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:398389 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:398482 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:398548 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:400652 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:414649 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:415223 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:415328 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:415413 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:417754 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:431308 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:431797 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:431933 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:432023 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:434112 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:448010 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:448539 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:448679 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:448790 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:451426 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:464658 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:465271 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:465383 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:465475 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:467714 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:481307 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:481742 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:481836 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:481925 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:483993 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:497935 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:498513 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:498619 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:498700 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:501019 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:514632 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:515023 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:515143 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:515234 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:517537 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:531284 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:531777 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:531881 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:531945 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:534798 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:547902 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:548360 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:549092 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:549742 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:553283 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:564599 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:566342 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:566620 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:566843 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:569202 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:581256 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:582325 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:582777 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:582948 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:585181 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:597900 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:598534 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:598735 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:598888 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:601156 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:614613 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:615303 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:615493 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:615644 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:618194 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:631303 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:632018 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:632344 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:632772 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:634919 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:647861 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:648284 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:648695 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:648878 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:650874 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:664558 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:664995 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:665188 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:665359 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:667436 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:681233 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:681660 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:682936 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:683108 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:685017 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:697918 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:698616 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:698855 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:699447 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:701980 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:714579 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:715209 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:715705 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:715905 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:717887 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:731241 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:733576 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:734040 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:734818 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:736997 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:747878 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:750217 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:751355 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:752091 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:753840 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:764592 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:764953 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:765122 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:765267 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:767313 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:781285 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:781709 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:781885 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:782034 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:784413 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:797943 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:798375 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:798484 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:798617 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:801112 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:824663 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:825070 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:825143 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:825198 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:826787 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:841248 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:841561 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:841787 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:841870 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:843537 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:858232 | AP | trace    |  Base Event Class
-18:00:19:858693 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:859326 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:859551 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:859689 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:861381 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:875055 | AP | trace    |  Base Event Class
-18:00:19:875503 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:875836 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:876015 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:876233 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:878232 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:891541 | AP | trace    |  Base Event Class
-18:00:19:891667 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:891883 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:891961 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:892031 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:893579 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:908166 | AP | trace    |  Base Event Class
-18:00:19:908324 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:908589 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:908686 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:908760 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:910298 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:924891 | AP | trace    |  Base Event Class
-18:00:19:925025 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:925222 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:925281 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:925335 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:927138 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:941679 | AP | trace    |  Base Event Class
-18:00:19:941956 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:942354 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:942528 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:942720 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:945004 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:958285 | AP | trace    |  Base Event Class
-18:00:19:958551 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:959526 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:959698 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:959851 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:961825 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:974966 | AP | trace    |  Base Event Class
-18:00:19:977403 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:977770 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:981307 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:981482 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:983707 | ED | error    |  PlayViewport rendering not implemented
-18:00:19:991895 | AP | trace    |  Base Event Class
-18:00:19:994613 | AP | trace    |  Base Event Class
-18:00:19:994839 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:19:995143 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:19:996180 | FE | error    | [RUN] Material Loading not implemented
-18:00:19:996315 | FE | error    | [RUN] Model Loading not implemented
-18:00:19:998337 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:008279 | AP | trace    |  Base Event Class
-18:00:20:028968 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:029316 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:029510 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:029688 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:031716 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:033135 | AP | trace    |  Base Event Class
-18:00:20:033362 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:033660 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:033891 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:034036 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:035860 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:041506 | AP | trace    |  Base Event Class
-18:00:20:049757 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:050344 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:050839 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:051394 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:058439 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:067751 | AP | trace    |  Base Event Class
-18:00:20:067947 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:068275 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:068474 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:068625 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:070504 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:074955 | AP | trace    |  Base Event Class
-18:00:20:078265 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:078555 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:079548 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:081016 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:083569 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:093692 | AP | trace    |  Base Event Class
-18:00:20:111451 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:111784 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:111970 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:112121 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:114071 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:115398 | AP | trace    |  Base Event Class
-18:00:20:115591 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:115900 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:116063 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:116190 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:118321 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:124616 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:126934 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:132773 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:134043 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:136280 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:142083 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:142466 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:156955 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:174898 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:176865 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:184303 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:184831 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:185070 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:195624 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:197722 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:202335 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:203321 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:205696 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:206158 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:208153 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:209272 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:209772 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:209989 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:210212 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:212391 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:213513 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:213944 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:214335 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:214617 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:216721 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:225001 | AP | trace    |  Base Event Class
-18:00:20:225290 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:225575 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:225716 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:225848 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:227698 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:227858 | ED | error    |  EditViewport::ReadEntityIDfromBuffer() not implemented
-18:00:20:241195 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:241602 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:241801 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:241960 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:243754 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:257858 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:258242 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:258430 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:258660 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:260459 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:274516 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:274880 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:275041 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:275184 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:276847 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:291190 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:291561 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:291746 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:291888 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:293523 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:308261 | AP | trace    |  Base Event Class
-18:00:20:308481 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:308766 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:308933 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:309193 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:311062 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:325679 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:326049 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:326214 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:326355 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:328263 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:341264 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:341812 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:342045 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:342253 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:344222 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:357870 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:358399 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:358611 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:358753 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:360710 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:374765 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:375469 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:375697 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:375922 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:377611 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:391196 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:398859 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:399393 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:409709 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:413331 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:415113 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:415917 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:416995 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:418176 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:422444 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:424715 | AP | trace    |  Base Event Class
-18:00:20:424904 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:425181 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:425321 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:425452 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:427210 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:441752 | AP | trace    |  Base Event Class
-18:00:20:441979 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:442279 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:442424 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:442548 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:444387 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:457858 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:458230 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:465663 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:466082 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:468331 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:474511 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:474832 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:474980 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:475116 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:476988 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:491241 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:497105 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:497256 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:497393 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:499133 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:507848 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:508942 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:509013 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:509076 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:510630 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:524598 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:524950 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:525049 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:525110 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:527017 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:541270 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:541814 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:541899 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:541975 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:543722 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:558081 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:559126 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:560160 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:560419 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:563231 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:575938 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:579912 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:580101 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:580725 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:582549 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:591237 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:591656 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:591835 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:591995 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:593989 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:607925 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:611199 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:611528 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:611667 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:613567 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:627127 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:627771 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:628487 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:631418 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:633965 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:641217 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:641529 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:641619 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:641713 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:643818 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:657975 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:658286 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:658371 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:658461 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:660173 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:674528 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:675070 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:675483 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:675686 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:677836 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:691227 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:691941 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:692283 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:692524 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:694726 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:708316 | AP | trace    |  Base Event Class
-18:00:20:708568 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:708866 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:709016 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:709151 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:710866 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:724919 | AP | trace    |  Base Event Class
-18:00:20:725144 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:725437 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:725585 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:725721 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:727541 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:741304 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:742224 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:742993 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:743145 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:744866 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:758495 | AP | trace    |  Base Event Class
-18:00:20:773339 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:782821 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:783540 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:783948 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:785810 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:787005 | AP | trace    |  Base Event Class
-18:00:20:787178 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:787469 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:787636 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:787800 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:789356 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:808859 | AP | trace    |  Base Event Class
-18:00:20:823790 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:832344 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:832647 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:839400 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:841536 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:842795 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:844154 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:844585 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:845051 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:847765 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:852443 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:859724 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:865742 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:867167 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:870305 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:871185 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:871574 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:871718 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:871855 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:873558 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:874363 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:874808 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:875006 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:875145 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:876893 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:877657 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:878031 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:878175 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:878305 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:879959 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:891273 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:891674 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:891881 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:892034 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:894004 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:907841 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:908237 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:908383 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:908513 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:910459 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:924501 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:924964 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:925113 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:925242 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:927203 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:941229 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:941587 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:941743 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:941881 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:943972 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:957828 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:958256 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:958476 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:958719 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:960766 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:974739 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:975192 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:975362 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:975555 | FE | error    | [RUN] Model Loading not implemented
-18:00:20:977588 | ED | error    |  PlayViewport rendering not implemented
-18:00:20:991260 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:20:991717 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:20:999116 | FE | error    | [RUN] Material Loading not implemented
-18:00:20:999504 | FE | error    | [RUN] Model Loading not implemented
-18:00:21:002109 | ED | error    |  PlayViewport rendering not implemented
-18:00:21:008428 | AP | trace    |  EditorLayer::OnUpdate()
-18:00:21:008851 | FE | error    | [RUN] Mesh Loading not implemented
-18:00:21:017166 | FE | error    | [RUN] Material Loading not implemented
-18:00:21:017675 | FE | error    | [RUN] Model Loading not implemented
-18:00:21:026357 | ED | error    |  PlayViewport rendering not implemented
-18:00:21:032759 | FE | info     | [SHUTDOWN] Profiler session 'Shutdown' started.
-18:00:21:034776 | FE | info     | [SHUTDOWN] Profiler session 'Shutdown' closed.
+17:49:04:528414 | FE | info     | [Global Init] Profiler session 'INIT' started.
+17:49:04:528607 | FE | info     | [Global Init][Logging] Logging initialized
+17:49:04:528731 | FE | info     | [Global Init][Alloc] Permanent initialized
+17:49:04:528816 | FE | info     | [Global Init][Alloc] Default, Auxilary and Output initialized
+17:49:04:556443 | FE | info     | [Global Init][Platform] Base created
+17:49:05:085880 | FE | info     | [Global Init][Render][Window] Window created
+17:49:05:086079 | FE | info     | [Global Init][Render][Window] Setting events callbacks:
+17:49:05:086260 | FE | info     | [Global Init][Render][Window]     WindowResizeEvent
+17:49:05:086396 | FE | info     | [Global Init][Render][Window]     WindowCloseEvent
+17:49:05:086563 | FE | info     | [Global Init][Render][Window]     WindowFocusChangeEvents
+17:49:05:086730 | FE | info     | [Global Init][Render][Window]     KeyEvents
+17:49:05:086894 | FE | info     | [Global Init][Render][Window]     KeyTypedEvent
+17:49:05:087041 | FE | info     | [Global Init][Render][Window]     MouseButtonEvents
+17:49:05:087175 | FE | info     | [Global Init][Render][Window]     MouseScrolledEvent
+17:49:05:087288 | FE | info     | [Global Init][Render][Window]     MouseMovedEvent
+17:49:05:089243 | FE | info     | [Global Init][Render][GAPI] GAPI Loaded - OpenGL
+17:49:05:089494 | FE | info     | [Global Init][Render][GAPI] Rendering platform info:
+17:49:05:089603 | FE | info     | [Global Init][Render][GAPI]     Vendor:   NVIDIA Corporation
+17:49:05:089766 | FE | info     | [Global Init][Render][GAPI]     Renderer: NVIDIA GeForce RTX 3070 Ti/PCIe/SSE2
+17:49:05:089890 | FE | info     | [Global Init][Render][GAPI]     Version:  4.6.0 NVIDIA 610.88
+17:49:05:090182 | FE | info     | [Global Init][Render][GAPI] GAPI Registries created
+17:49:05:090545 | FE | info     | [Global Init][Render][GAPI] GPU ScratchBuffer initialized
+17:49:05:090990 | FE | info     | [Global Init] Profiler session 'INIT' closed.
+17:49:05:091776 | FE | info     | [STARTUP] Profiler session 'Startup' started.
+17:49:05:092094 | ED | info     |  EditorApp()
+17:49:05:092262 | FE | info     | [STARTUP][App][Window] Callback set
+17:49:05:093043 | FE | info     | [STARTUP][App][Renderer][Textures] Texture GPU allocator created
+17:49:05:093946 | FE | info     | [STARTUP][App][Renderer][Textures] Texture DownStream created
+17:49:05:094377 | FE | info     | [STARTUP][App][Renderer][Renderer2D][IndexBuffer] Index buffer uploaded
+17:49:05:094761 | FE | info     | [STARTUP][App][Renderer][Renderer2D][QuadsStream] QuadsStream created
+17:49:05:095132 | FE | info     | [STARTUP][App][Renderer][Renderer2D][RootDataStream] RootDataStream created
+17:49:05:095441 | FE | info     | [STARTUP][App][Renderer] Renderer initialized
+17:49:05:095751 | FE | info     | [STARTUP][App][Types Registries] Componets registry created
+17:49:05:096822 | FE | info     | [STARTUP][App][Types Registries] Behaviors registry created
+17:49:05:097110 | FE | warning  | [STARTUP][App][Types Registries] Register systems not implemented
+17:49:05:097338 | FE | info     | [STARTUP][App][Types Registries] Systems registry created
+17:49:05:097736 | FE | info     | [STARTUP][App][Types Registries] AssetTypes registry created
+17:49:05:097976 | FE | info     | [STARTUP][App][Types Registries] Loaders registry created
+17:49:05:098224 | FE | info     | [STARTUP][App][Types Registries] Types Registries created
+17:49:05:098834 | FE | info     | [STARTUP][App][Asset manager] Asset manager created
+17:49:05:099074 | FE | info     | [STARTUP][App][Layer Stack] Layer Stack created
+17:49:05:099294 | FE | info     | [STARTUP][App][Core layers] New outer layer ApplicationLayer added to LayerStack
+17:49:05:099546 | FE | info     | [STARTUP][App][Core layers] Application layer created
+17:49:05:100463 | FE | info     | [STARTUP][App][Core layers] New outer layer ImGuiLayer added to LayerStack
+17:49:05:100708 | FE | info     | [STARTUP][App][Core layers] ImGui layer created
+17:49:05:101035 | FE | info     | [STARTUP][App][Core layers] Core layers created
+17:49:05:101348 | ED | info     | [ClientAppStartup] AssetImportModal initialized
+17:49:05:101508 | ED | info     | [ClientAppStartup] Toolbar()
+17:49:05:115858 | FE | warning  | [STARTUP][App][Client app][Toolbar][LoadTexture] Unrecognized texture wrapping mode, defaulted to repeat
+17:49:05:119433 | FE | warning  | [STARTUP][App][Client app][Toolbar][LoadTexture] Unrecognized texture wrapping mode, defaulted to repeat
+17:49:05:121839 | FE | warning  | [STARTUP][App][Client app][Toolbar][LoadTexture] Unrecognized texture wrapping mode, defaulted to repeat
+17:49:05:122476 | ED | info     | [ClientAppStartup] ContentBrowser()
+17:49:05:124911 | FE | warning  | [STARTUP][App][Client app] Unrecognized texture wrapping mode, defaulted to repeat
+17:49:05:127494 | FE | warning  | [STARTUP][App][Client app] Unrecognized texture wrapping mode, defaulted to repeat
+17:49:05:129946 | ED | error    | [ClientAppStartup] Play Viewport not implemented
+17:49:05:130376 | ED | info     | [ClientAppStartup] EditorLayer created
+17:49:05:130731 | FE | info     | [STARTUP][App][Client app] Client app created
+17:49:05:131338 | FE | info     | [STARTUP] Profiler session 'Startup' closed.
+17:49:05:131620 | FE | info     | [RUN][Project loading] Project loading start
+17:49:06:658513 | FE | info     | [RUN][Project loading] Profiler session 'ProjectLoading' started.
+17:49:06:669918 | FE | info     | [RUN][Project loading] Project deserialized
+17:49:06:672254 | FE | warning  | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
+17:49:06:674563 | FE | warning  | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
+17:49:06:676463 | FE | warning  | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
+17:49:06:685254 | FE | warning  | [RUN][Project loading] Should this be  (GLchar**) & source.Data ?
+17:49:06:691576 | FE | warning  | [RUN][Project loading] Should this be  (GLchar**) & source.Data ?
+17:49:06:699934 | FE | warning  | [RUN][Project loading] Should this be  (GLchar**) & source.Data ?
+17:49:06:706935 | FE | warning  | [RUN][Project loading] Should this be  (GLchar**) & source.Data ?
+17:49:06:714194 | FE | warning  | [RUN][Project loading] Should this be  (GLchar**) & source.Data ?
+17:49:06:724031 | FE | warning  | [RUN][Project loading] Should this be  (GLchar**) & source.Data ?
+17:49:06:733122 | FE | warning  | [RUN][Project loading] Should this be  (GLchar**) & source.Data ?
+17:49:06:739392 | FE | warning  | [RUN][Project loading] Should this be  (GLchar**) & source.Data ?
+17:49:06:741041 | FE | error    | [RUN][Project loading] AcquireBaseAssets() not implemented
+17:49:06:743374 | FE | info     | [RUN][Project loading] Base Assets acquired
+17:49:06:754290 | FE | info     | [RUN][Project loading] Asset Registry deserialized
+17:49:06:761871 | FE | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
+17:49:06:773479 | FE | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
+17:49:06:784533 | FE | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
+17:49:06:791514 | FE | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
+17:49:06:798199 | FE | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
+17:49:06:805597 | FE | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
+17:49:06:812312 | FE | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
+17:49:06:818630 | FE | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
+17:49:06:825311 | FE | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
+17:49:06:831968 | FE | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
+17:49:06:832340 | FE | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
+17:49:06:832700 | FE | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
+17:49:06:833124 | FE | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
+17:49:06:833432 | FE | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
+17:49:06:833625 | FE | info     | [RUN][Project loading] Assets' meta data loaded
+17:49:06:833943 | FE | info     | [RUN][Project loading] Profiler session 'ProjectLoading' closed.
+17:49:06:834155 | FE | info     | [RUN][Project loading] New outer layer EditorLayer added to LayerStack
+17:49:06:834354 | AP | info     |  EditorLayer::OnAttach()
+17:49:06:834672 | AP | warning  |  Fix this!
+17:49:06:834819 | FE | info     | [RUN][Project loading] Scene initialization
+17:49:06:834991 | FE | info     | [RUN][Project loading] World Creation
+17:49:06:835668 | FE | info     | [RUN][Project loading] Profiler session 'SceneLoading' started.
+17:49:06:894470 | FE | error    | [RUN][Project loading] Texture2D Loading not implemented
+17:49:08:238971 | FE | error    | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
+17:49:08:239354 | FE | info     | [RUN][Project loading] Unrecognized texture Filtering mode, defaulted filtering-mipmapping to GL_NEAREST_MIPMAP_LINEAR
+17:49:08:240185 | FE | warning  | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
+17:49:08:240930 | FE | error    | [RUN][Project loading] Texture2D Loading not implemented
+17:49:08:253463 | FE | error    | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
+17:49:08:253828 | FE | info     | [RUN][Project loading] Unrecognized texture Filtering mode, defaulted filtering-mipmapping to GL_NEAREST_MIPMAP_LINEAR
+17:49:08:254330 | FE | warning  | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
+17:49:08:254931 | FE | error    | [RUN][Project loading] Texture2D Loading not implemented
+17:49:08:266422 | FE | error    | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
+17:49:08:266685 | FE | info     | [RUN][Project loading] Unrecognized texture Filtering mode, defaulted filtering-mipmapping to GL_NEAREST_MIPMAP_LINEAR
+17:49:08:267205 | FE | warning  | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
+17:49:08:267827 | FE | error    | [RUN][Project loading] Texture2D Loading not implemented
+17:49:08:302241 | FE | error    | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
+17:49:08:302557 | FE | info     | [RUN][Project loading] Unrecognized texture Filtering mode, defaulted filtering-mipmapping to GL_NEAREST_MIPMAP_LINEAR
+17:49:08:303115 | FE | warning  | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
+17:49:08:303796 | FE | error    | [RUN][Project loading] Texture2D Loading not implemented
+17:49:08:315305 | FE | error    | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
+17:49:08:315574 | FE | info     | [RUN][Project loading] Unrecognized texture Filtering mode, defaulted filtering-mipmapping to GL_NEAREST_MIPMAP_LINEAR
+17:49:08:316091 | FE | warning  | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
+17:49:08:316674 | FE | error    | [RUN][Project loading] Mesh Loading not implemented
+17:49:08:317007 | FE | error    | [RUN][Project loading] Material Loading not implemented
+17:49:08:317225 | FE | error    | [RUN][Project loading] Model Loading not implemented
+17:49:08:317641 | FE | info     | [RUN][Project loading] Profiler session 'SceneLoading' closed.
+17:49:08:320836 | FE | info     | [RUN] Profiler session 'Runtime' started.
+17:49:08:321366 | AP | trace    |  Base Event Class
+17:49:08:321700 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:08:322267 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:08:322461 | FE | error    | [RUN] Material Loading not implemented
+17:49:08:322616 | FE | error    | [RUN] Model Loading not implemented
+17:49:08:326034 | ED | error    |  PlayViewport resize not implemented
+17:49:08:326339 | ED | error    |  PlayViewport rendering not implemented
+17:49:08:328153 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:08:328892 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:08:329171 | FE | error    | [RUN] Material Loading not implemented
+17:49:08:329493 | FE | error    | [RUN] Model Loading not implemented
+17:49:08:332929 | ED | error    |  PlayViewport::RenderScene() not implemented
+17:49:08:335709 | ED | error    |  PlayViewport resize not implemented
+17:49:08:335985 | ED | error    |  PlayViewport rendering not implemented
+17:49:08:337560 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:08:338207 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:08:338408 | FE | error    | [RUN] Material Loading not implemented
+17:49:08:338580 | FE | error    | [RUN] Model Loading not implemented
+17:49:08:343256 | ED | error    |  PlayViewport rendering not implemented
+17:49:08:344678 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:08:345226 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:08:345392 | FE | error    | [RUN] Material Loading not implemented
+17:49:08:345561 | FE | error    | [RUN] Model Loading not implemented
+17:49:08:348644 | ED | error    |  PlayViewport rendering not implemented
+17:49:08:349979 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:08:350604 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:08:350840 | FE | error    | [RUN] Material Loading not implemented
+17:49:08:351003 | FE | error    | [RUN] Model Loading not implemented
+17:49:08:354112 | ED | error    |  PlayViewport rendering not implemented
+17:49:08:357730 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:08:358385 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:08:358568 | FE | error    | [RUN] Material Loading not implemented
+17:49:08:358724 | FE | error    | [RUN] Model Loading not implemented
+17:49:08:361532 | ED | error    |  PlayViewport rendering not implemented
+17:49:08:374504 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:08:375182 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:08:375371 | FE | error    | [RUN] Material Loading not implemented
+17:49:08:375527 | FE | error    | [RUN] Model Loading not implemented
+17:49:08:379026 | ED | error    |  PlayViewport rendering not implemented
+17:49:08:391795 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:08:392449 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:08:392664 | FE | error    | [RUN] Material Loading not implemented
+17:49:08:392858 | FE | error    | [RUN] Model Loading not implemented
+17:49:08:396177 | ED | error    |  PlayViewport rendering not implemented
+17:49:08:407708 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:08:408390 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:08:408597 | FE | error    | [RUN] Material Loading not implemented
+17:49:08:408768 | FE | error    | [RUN] Model Loading not implemented
+17:49:08:411576 | ED | error    |  PlayViewport rendering not implemented
+17:49:08:424377 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:08:425049 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:08:425301 | FE | error    | [RUN] Material Loading not implemented
+17:49:08:425652 | FE | error    | [RUN] Model Loading not implemented
+17:49:08:428614 | ED | error    |  PlayViewport rendering not implemented
+17:49:08:441057 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:08:441849 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:08:442084 | FE | error    | [RUN] Material Loading not implemented
+17:49:08:442253 | FE | error    | [RUN] Model Loading not implemented
+17:49:08:445212 | ED | error    |  PlayViewport rendering not implemented
+17:49:08:457682 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:08:458339 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:08:458520 | FE | error    | [RUN] Material Loading not implemented
+17:49:08:458660 | FE | error    | [RUN] Model Loading not implemented
+17:49:08:461521 | ED | error    |  PlayViewport rendering not implemented
+17:49:08:474405 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:08:475230 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:08:475494 | FE | error    | [RUN] Material Loading not implemented
+17:49:08:475674 | FE | error    | [RUN] Model Loading not implemented
+17:49:08:479170 | ED | error    |  PlayViewport rendering not implemented
+17:49:08:491043 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:08:491681 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:08:491918 | FE | error    | [RUN] Material Loading not implemented
+17:49:08:492146 | FE | error    | [RUN] Model Loading not implemented
+17:49:08:495064 | ED | error    |  PlayViewport rendering not implemented
+17:49:08:507889 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:08:508532 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:08:508775 | FE | error    | [RUN] Material Loading not implemented
+17:49:08:508979 | FE | error    | [RUN] Model Loading not implemented
+17:49:08:511824 | ED | error    |  PlayViewport rendering not implemented
+17:49:08:524481 | FE | info     | [RUN] Profiler session 'Runtime' closed.
+17:49:08:524860 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:08:525205 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:08:525384 | FE | error    | [RUN] Material Loading not implemented
+17:49:08:525541 | FE | error    | [RUN] Model Loading not implemented
+17:49:08:527293 | ED | error    |  PlayViewport rendering not implemented
+17:49:08:541714 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:08:542135 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:08:542346 | FE | error    | [RUN] Material Loading not implemented
+17:49:08:542514 | FE | error    | [RUN] Model Loading not implemented
+17:49:08:544258 | ED | error    |  PlayViewport rendering not implemented
+17:49:08:557509 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:08:557956 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:08:558158 | FE | error    | [RUN] Material Loading not implemented
+17:49:08:558348 | FE | error    | [RUN] Model Loading not implemented
+17:49:08:560135 | ED | error    |  PlayViewport rendering not implemented
+17:49:08:574219 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:08:574662 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:08:574904 | FE | error    | [RUN] Material Loading not implemented
+17:49:08:575088 | FE | error    | [RUN] Model Loading not implemented
+17:49:08:576903 | ED | error    |  PlayViewport rendering not implemented
+17:49:08:590846 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:08:591392 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:08:591670 | FE | error    | [RUN] Material Loading not implemented
+17:49:08:592136 | FE | error    | [RUN] Model Loading not implemented
+17:49:08:594016 | ED | error    |  PlayViewport rendering not implemented
+17:49:08:607806 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:08:608252 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:08:608462 | FE | error    | [RUN] Material Loading not implemented
+17:49:08:608625 | FE | error    | [RUN] Model Loading not implemented
+17:49:08:610469 | ED | error    |  PlayViewport rendering not implemented
+17:49:08:624217 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:08:624637 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:08:624939 | FE | error    | [RUN] Material Loading not implemented
+17:49:08:625179 | FE | error    | [RUN] Model Loading not implemented
+17:49:08:627045 | ED | error    |  PlayViewport rendering not implemented
+17:49:08:640869 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:08:641308 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:08:641472 | FE | error    | [RUN] Material Loading not implemented
+17:49:08:641604 | FE | error    | [RUN] Model Loading not implemented
+17:49:08:643350 | ED | error    |  PlayViewport rendering not implemented
+17:49:08:657586 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:08:658285 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:08:658560 | FE | error    | [RUN] Material Loading not implemented
+17:49:08:658774 | FE | error    | [RUN] Model Loading not implemented
+17:49:08:660690 | ED | error    |  PlayViewport rendering not implemented
+17:49:08:674168 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:08:674656 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:08:674859 | FE | error    | [RUN] Material Loading not implemented
+17:49:08:675006 | FE | error    | [RUN] Model Loading not implemented
+17:49:08:676853 | ED | error    |  PlayViewport rendering not implemented
+17:49:08:690915 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:08:691412 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:08:691607 | FE | error    | [RUN] Material Loading not implemented
+17:49:08:691848 | FE | error    | [RUN] Model Loading not implemented
+17:49:08:693859 | ED | error    |  PlayViewport rendering not implemented
+17:49:08:707591 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:08:708168 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:08:708321 | FE | error    | [RUN] Material Loading not implemented
+17:49:08:708449 | FE | error    | [RUN] Model Loading not implemented
+17:49:08:710290 | ED | error    |  PlayViewport rendering not implemented
+17:49:08:724227 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:08:728683 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:08:729116 | FE | error    | [RUN] Material Loading not implemented
+17:49:08:729377 | FE | error    | [RUN] Model Loading not implemented
+17:49:08:731336 | ED | error    |  PlayViewport rendering not implemented
+17:49:08:740860 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:08:741326 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:08:741543 | FE | error    | [RUN] Material Loading not implemented
+17:49:08:741728 | FE | error    | [RUN] Model Loading not implemented
+17:49:08:743562 | ED | error    |  PlayViewport rendering not implemented
+17:49:08:757624 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:08:758922 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:08:759076 | FE | error    | [RUN] Material Loading not implemented
+17:49:08:759207 | FE | error    | [RUN] Model Loading not implemented
+17:49:08:761112 | ED | error    |  PlayViewport rendering not implemented
+17:49:08:774170 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:08:774579 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:08:774747 | FE | error    | [RUN] Material Loading not implemented
+17:49:08:774930 | FE | error    | [RUN] Model Loading not implemented
+17:49:08:776672 | ED | error    |  PlayViewport rendering not implemented
+17:49:08:790856 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:08:791287 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:08:791506 | FE | error    | [RUN] Material Loading not implemented
+17:49:08:791719 | FE | error    | [RUN] Model Loading not implemented
+17:49:08:793562 | ED | error    |  PlayViewport rendering not implemented
+17:49:08:807510 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:08:807989 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:08:808197 | FE | error    | [RUN] Material Loading not implemented
+17:49:08:808342 | FE | error    | [RUN] Model Loading not implemented
+17:49:08:810228 | ED | error    |  PlayViewport rendering not implemented
+17:49:08:824223 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:08:824598 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:08:824769 | FE | error    | [RUN] Material Loading not implemented
+17:49:08:824984 | FE | error    | [RUN] Model Loading not implemented
+17:49:08:826874 | ED | error    |  PlayViewport rendering not implemented
+17:49:08:840826 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:08:841202 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:08:841352 | FE | error    | [RUN] Material Loading not implemented
+17:49:08:841483 | FE | error    | [RUN] Model Loading not implemented
+17:49:08:843380 | ED | error    |  PlayViewport rendering not implemented
+17:49:08:857553 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:08:858421 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:08:858605 | FE | error    | [RUN] Material Loading not implemented
+17:49:08:858738 | FE | error    | [RUN] Model Loading not implemented
+17:49:08:860489 | ED | error    |  PlayViewport rendering not implemented
+17:49:08:874135 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:08:874578 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:08:874849 | FE | error    | [RUN] Material Loading not implemented
+17:49:08:874983 | FE | error    | [RUN] Model Loading not implemented
+17:49:08:876814 | ED | error    |  PlayViewport rendering not implemented
+17:49:08:890824 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:08:891282 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:08:891437 | FE | error    | [RUN] Material Loading not implemented
+17:49:08:891565 | FE | error    | [RUN] Model Loading not implemented
+17:49:08:893392 | ED | error    |  PlayViewport rendering not implemented
+17:49:08:907541 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:08:908805 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:08:912168 | FE | error    | [RUN] Material Loading not implemented
+17:49:08:912453 | FE | error    | [RUN] Model Loading not implemented
+17:49:08:915276 | ED | error    |  PlayViewport rendering not implemented
+17:49:08:924325 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:08:926304 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:08:927600 | FE | error    | [RUN] Material Loading not implemented
+17:49:08:928110 | FE | error    | [RUN] Model Loading not implemented
+17:49:08:930278 | ED | error    |  PlayViewport rendering not implemented
+17:49:08:940871 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:08:941617 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:08:941978 | FE | error    | [RUN] Material Loading not implemented
+17:49:08:942224 | FE | error    | [RUN] Model Loading not implemented
+17:49:08:943952 | ED | error    |  PlayViewport rendering not implemented
+17:49:08:957490 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:08:957935 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:08:958280 | FE | error    | [RUN] Material Loading not implemented
+17:49:08:958482 | FE | error    | [RUN] Model Loading not implemented
+17:49:08:960220 | ED | error    |  PlayViewport rendering not implemented
+17:49:08:974829 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:08:975326 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:08:975620 | FE | error    | [RUN] Material Loading not implemented
+17:49:08:975852 | FE | error    | [RUN] Model Loading not implemented
+17:49:08:977538 | ED | error    |  PlayViewport rendering not implemented
+17:49:08:990829 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:08:991276 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:08:991698 | FE | error    | [RUN] Material Loading not implemented
+17:49:08:991870 | FE | error    | [RUN] Model Loading not implemented
+17:49:08:993711 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:007484 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:007911 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:008080 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:008249 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:009951 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:024119 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:024568 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:024811 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:025021 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:026938 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:040817 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:041329 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:041542 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:041708 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:043533 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:057422 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:057837 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:058365 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:058543 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:060232 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:074161 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:074641 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:074854 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:075182 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:077096 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:090787 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:091870 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:092074 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:092302 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:094183 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:107533 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:123048 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:123697 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:124304 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:129143 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:142278 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:148456 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:149424 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:149992 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:151969 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:156730 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:158773 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:173922 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:174215 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:176037 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:183457 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:183885 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:184073 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:184242 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:185984 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:186712 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:187012 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:187192 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:187355 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:188920 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:191220 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:192409 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:194848 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:199803 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:201832 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:217152 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:217597 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:217778 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:217947 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:219592 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:224444 | AP | trace    |  Base Event Class
+17:49:09:224671 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:224983 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:225162 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:225313 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:227037 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:241393 | AP | trace    |  Base Event Class
+17:49:09:241579 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:241923 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:242022 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:242128 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:243876 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:257860 | AP | trace    |  Base Event Class
+17:49:09:258028 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:258250 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:258342 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:258466 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:260109 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:274587 | AP | trace    |  Base Event Class
+17:49:09:274832 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:275149 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:275332 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:275498 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:277385 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:291303 | AP | trace    |  Base Event Class
+17:49:09:291593 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:291941 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:292100 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:292243 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:294285 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:308063 | AP | trace    |  Base Event Class
+17:49:09:308243 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:308609 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:308740 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:308850 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:310847 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:324977 | AP | trace    |  Base Event Class
+17:49:09:325196 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:325519 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:325657 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:325757 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:327429 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:341905 | AP | trace    |  Base Event Class
+17:49:09:343431 | AP | trace    |  Base Event Class
+17:49:09:344076 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:346051 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:346926 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:348895 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:353171 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:357772 | AP | trace    |  Base Event Class
+17:49:09:360086 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:361720 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:363307 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:364730 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:368463 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:374722 | AP | trace    |  Base Event Class
+17:49:09:375786 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:378115 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:380165 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:382480 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:386216 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:391378 | AP | trace    |  Base Event Class
+17:49:09:391788 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:393330 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:394694 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:396872 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:400169 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:407773 | AP | trace    |  Base Event Class
+17:49:09:409961 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:411609 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:413618 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:415137 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:418028 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:424430 | AP | trace    |  Base Event Class
+17:49:09:424571 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:424794 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:424906 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:424988 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:426566 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:441123 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:441429 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:441534 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:441619 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:443321 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:461531 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:461878 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:461973 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:462049 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:463988 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:474625 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:475276 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:476013 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:476207 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:478121 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:491653 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:492407 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:492802 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:493046 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:495855 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:508377 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:509068 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:509356 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:509616 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:511649 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:525726 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:526103 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:526270 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:526413 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:528102 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:541137 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:541602 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:541910 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:542114 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:543903 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:557972 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:560362 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:560865 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:561430 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:568966 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:575615 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:606056 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:606642 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:606824 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:616712 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:625096 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:640529 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:640981 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:641171 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:642909 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:643758 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:644058 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:644235 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:644376 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:645814 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:646525 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:646893 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:647461 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:647698 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:649885 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:650697 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:651010 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:651180 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:651377 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:652854 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:657426 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:666717 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:671581 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:671884 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:676230 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:685542 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:686252 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:689930 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:690076 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:692087 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:707319 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:708517 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:708701 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:708880 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:710671 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:712606 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:712941 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:713135 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:713323 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:715160 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:724424 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:725549 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:726772 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:726947 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:729678 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:741247 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:742073 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:742342 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:742578 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:744446 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:757884 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:759915 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:760648 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:762378 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:767125 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:774839 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:775272 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:775591 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:775897 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:778446 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:790776 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:791176 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:791351 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:791497 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:793580 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:807454 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:807971 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:808203 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:808472 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:810363 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:824129 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:824579 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:824813 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:825061 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:826885 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:841635 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:842074 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:842356 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:842533 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:844356 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:857967 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:858452 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:858657 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:858847 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:860806 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:874759 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:875409 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:875692 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:875935 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:878438 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:891566 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:892511 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:892654 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:892819 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:895046 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:908023 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:908576 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:908752 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:908871 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:910942 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:924595 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:924907 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:924996 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:925076 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:926779 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:941425 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:941979 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:942131 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:942260 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:944748 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:957577 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:958183 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:958468 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:958689 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:960907 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:974167 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:974940 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:975212 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:975349 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:978129 | ED | error    |  PlayViewport rendering not implemented
+17:49:09:990931 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:09:991229 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:09:991316 | FE | error    | [RUN] Material Loading not implemented
+17:49:09:991456 | FE | error    | [RUN] Model Loading not implemented
+17:49:09:993318 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:007572 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:008295 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:009135 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:009721 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:012731 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:024269 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:024682 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:024916 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:025122 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:027004 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:040849 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:041345 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:041680 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:041929 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:043780 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:057488 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:057908 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:058163 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:058475 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:060206 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:074235 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:074920 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:075172 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:075327 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:077006 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:090822 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:091267 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:091469 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:091661 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:093472 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:107485 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:107893 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:108034 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:108150 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:110164 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:124194 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:124563 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:124667 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:124759 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:126832 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:140814 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:141202 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:141315 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:141476 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:143749 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:157600 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:157983 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:158544 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:159023 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:160816 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:174162 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:174670 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:174809 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:174932 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:176821 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:190894 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:191289 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:191578 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:191712 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:193729 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:207719 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:208112 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:208269 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:208382 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:210180 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:224212 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:224704 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:225042 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:225319 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:227673 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:240949 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:241800 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:242156 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:242402 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:245509 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:257608 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:258833 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:259376 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:259760 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:262785 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:274206 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:274982 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:275219 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:275474 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:278066 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:290965 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:291539 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:291890 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:292146 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:295233 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:307732 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:308484 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:308743 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:308895 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:311314 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:324234 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:327272 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:327723 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:328717 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:331350 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:340930 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:341326 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:341486 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:341646 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:343441 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:357536 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:357859 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:357951 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:358028 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:359703 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:374527 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:375100 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:375256 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:375363 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:377494 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:390798 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:391114 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:391231 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:391359 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:392997 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:407550 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:410498 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:410864 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:411711 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:414472 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:424124 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:424664 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:426649 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:426985 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:428871 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:440876 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:441387 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:441584 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:441757 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:443528 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:457493 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:458580 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:458923 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:459154 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:461400 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:474202 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:474715 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:475069 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:475355 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:478345 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:491279 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:492035 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:492332 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:492571 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:495458 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:507585 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:508247 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:508543 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:508780 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:511906 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:525584 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:528748 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:529124 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:530240 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:533830 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:540874 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:541411 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:542122 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:542230 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:544326 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:557513 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:558182 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:558598 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:558850 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:561089 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:574216 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:574938 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:575224 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:575543 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:578763 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:590949 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:592014 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:592620 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:592918 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:596737 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:607766 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:609128 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:609461 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:609763 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:613469 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:624300 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:624998 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:625408 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:625714 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:629094 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:640931 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:641604 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:641771 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:641892 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:644333 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:657515 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:657913 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:658037 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:658150 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:660600 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:674359 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:674845 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:675076 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:675234 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:677731 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:691051 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:691687 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:691917 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:692066 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:695022 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:707559 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:708108 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:708321 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:708465 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:711128 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:724193 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:724524 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:724619 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:724742 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:726409 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:740879 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:741343 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:741568 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:741750 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:744050 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:757518 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:757956 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:758154 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:758323 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:760099 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:774178 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:774490 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:774622 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:774714 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:776584 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:790816 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:791245 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:791427 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:791592 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:793381 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:807473 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:807769 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:807865 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:807944 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:809834 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:824218 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:825040 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:825203 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:825343 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:828039 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:840989 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:841598 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:841883 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:842047 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:844658 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:857540 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:858073 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:858206 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:858290 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:859977 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:874179 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:874676 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:874864 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:875007 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:877117 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:890847 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:891208 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:891325 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:891448 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:893449 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:907502 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:908241 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:908401 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:908523 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:910993 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:924227 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:924684 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:924836 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:924976 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:927803 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:940905 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:941511 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:941730 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:941896 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:944884 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:957769 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:958432 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:959701 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:960764 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:966052 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:974385 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:975312 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:975587 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:975790 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:978669 | ED | error    |  PlayViewport rendering not implemented
+17:49:10:990847 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:10:991263 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:10:991390 | FE | error    | [RUN] Material Loading not implemented
+17:49:10:991495 | FE | error    | [RUN] Model Loading not implemented
+17:49:10:993804 | ED | error    |  PlayViewport rendering not implemented
+17:49:11:007512 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:11:007940 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:11:008112 | FE | error    | [RUN] Material Loading not implemented
+17:49:11:008231 | FE | error    | [RUN] Model Loading not implemented
+17:49:11:010330 | ED | error    |  PlayViewport rendering not implemented
+17:49:11:024213 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:11:024603 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:11:024976 | FE | error    | [RUN] Material Loading not implemented
+17:49:11:025145 | FE | error    | [RUN] Model Loading not implemented
+17:49:11:027263 | ED | error    |  PlayViewport rendering not implemented
+17:49:11:040897 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:11:041365 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:11:041520 | FE | error    | [RUN] Material Loading not implemented
+17:49:11:041659 | FE | error    | [RUN] Model Loading not implemented
+17:49:11:044526 | ED | error    |  PlayViewport rendering not implemented
+17:49:11:057627 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:11:058122 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:11:058444 | FE | error    | [RUN] Material Loading not implemented
+17:49:11:058564 | FE | error    | [RUN] Model Loading not implemented
+17:49:11:060983 | ED | error    |  PlayViewport rendering not implemented
+17:49:11:074476 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:11:074989 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:11:075126 | FE | error    | [RUN] Material Loading not implemented
+17:49:11:075208 | FE | error    | [RUN] Model Loading not implemented
+17:49:11:076955 | ED | error    |  PlayViewport rendering not implemented
+17:49:11:090857 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:11:091331 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:11:093860 | FE | error    | [RUN] Material Loading not implemented
+17:49:11:094772 | FE | error    | [RUN] Model Loading not implemented
+17:49:11:098951 | ED | error    |  PlayViewport rendering not implemented
+17:49:11:107466 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:11:113867 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:11:113967 | FE | error    | [RUN] Material Loading not implemented
+17:49:11:114085 | FE | error    | [RUN] Model Loading not implemented
+17:49:11:116548 | ED | error    |  PlayViewport rendering not implemented
+17:49:11:124098 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:11:124448 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:11:124654 | FE | error    | [RUN] Material Loading not implemented
+17:49:11:124811 | FE | error    | [RUN] Model Loading not implemented
+17:49:11:126778 | ED | error    |  PlayViewport rendering not implemented
+17:49:11:140800 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:11:141175 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:11:141379 | FE | error    | [RUN] Material Loading not implemented
+17:49:11:141505 | FE | error    | [RUN] Model Loading not implemented
+17:49:11:143758 | ED | error    |  PlayViewport rendering not implemented
+17:49:11:157519 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:11:157930 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:11:158066 | FE | error    | [RUN] Material Loading not implemented
+17:49:11:158236 | FE | error    | [RUN] Model Loading not implemented
+17:49:11:160518 | ED | error    |  PlayViewport rendering not implemented
+17:49:11:174213 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:11:174609 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:11:174741 | FE | error    | [RUN] Material Loading not implemented
+17:49:11:174859 | FE | error    | [RUN] Model Loading not implemented
+17:49:11:177175 | ED | error    |  PlayViewport rendering not implemented
+17:49:11:190864 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:11:191184 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:11:191321 | FE | error    | [RUN] Material Loading not implemented
+17:49:11:191409 | FE | error    | [RUN] Model Loading not implemented
+17:49:11:193537 | ED | error    |  PlayViewport rendering not implemented
+17:49:11:207625 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:11:208063 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:11:208180 | FE | error    | [RUN] Material Loading not implemented
+17:49:11:208257 | FE | error    | [RUN] Model Loading not implemented
+17:49:11:209873 | ED | error    |  PlayViewport rendering not implemented
+17:49:11:224120 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:11:224412 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:11:224545 | FE | error    | [RUN] Material Loading not implemented
+17:49:11:224644 | FE | error    | [RUN] Model Loading not implemented
+17:49:11:226424 | ED | error    |  PlayViewport rendering not implemented
+17:49:11:334200 | FE | info     | [RUN] Window Close Event
+17:49:11:334519 | AP | trace    |  EditorLayer::OnUpdate()
+17:49:11:334960 | FE | error    | [RUN] Mesh Loading not implemented
+17:49:11:335143 | FE | error    | [RUN] Material Loading not implemented
+17:49:11:335295 | FE | error    | [RUN] Model Loading not implemented
+17:49:11:337406 | ED | error    |  PlayViewport rendering not implemented
+17:49:11:339017 | FE | info     | [SHUTDOWN] Profiler session 'Shutdown' started.
+17:49:11:340931 | FE | info     | [SHUTDOWN] Profiler session 'Shutdown' closed.

@@ -10,7 +10,7 @@ namespace fe
 	class EditViewport
 	{
 	public:
-		EditViewport();
+		void Create();
 
 		void OnUpdate();
 		void RenderScene();

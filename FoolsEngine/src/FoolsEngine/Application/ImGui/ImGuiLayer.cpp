@@ -17,21 +17,15 @@ namespace fe {
 
 	ImGuiLayer::ImGuiLayer()
 		: Layer(String("ImGuiLayer"_FE))
-	{
-		FE_PROFILER_FUNC();
-	}
+	{ }
 
 	void ImGuiLayer::OnAttach()
 	{
-		FE_PROFILER_FUNC();
-
 		m_Attached = true;
 	}
 
 	void ImGuiLayer::OnDetach()
 	{
-		FE_PROFILER_FUNC();
-
 		m_Attached = false;
 	}
 

@@ -103,6 +103,7 @@ void InitContext::InitGlobal()
 			Win32Window* window = Context->Alloc.Permanent.Allocate<Win32Window>();
 			window->Init({ FE_PARAMS_NAME, 1900, 1000, fe::Render::GAPI::Platform::FE_PARAMS_GAPI });
 			window->Create();
+			window->SetVSync(false);
 			Context->Log.FE.Info("Window created"_FE);
 
 			GlobalContext->Platform.Base.SetEventCallbacks(window);
@@ -125,7 +126,8 @@ void InitContext::InitGlobal()
 				Context->Log.FE.Info("GPU ScratchBuffer initialized"_FE);
 			}
 
-			Context->GPU.APINotifications = false;
+			Context->GPU.APILogLvl = Render::GAPI::IssueLvl::Low;
+			Context->GPU.APIAssertLvl = Render::GAPI::IssueLvl::Medium;
 		}
 	}
 

@@ -244,6 +244,7 @@ namespace fe::Render::GAPI::OpenGL
 		{
 			FE_CORE_ASSERT(region->mStream == this, "This region is not in this stream");
 
+			ContextScope::Generic<IssueLvl> scope(Context->GPU.APILogLvl, IssueLvl::None); // Nvidia driver is screaming unnecessery syncronisation most of the time as it doesn't know we use it for persistently mapped buffer management
 			region->mFence->OpenGLFence = glFenceSync(GL_SYNC_GPU_COMMANDS_COMPLETE, 0);
 
 			region->mSize = 0;

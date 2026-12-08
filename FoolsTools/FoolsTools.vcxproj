@@ -177,7 +177,6 @@
     <ClCompile Include="src\Asset\FileHandler.cpp" />
     <ClCompile Include="src\Asset\GeometryImport.cpp" />
     <ClCompile Include="src\Asset\TextureImport.cpp" />
-    <ClCompile Include="src\DockSpace.cpp" />
     <ClCompile Include="src\EditorApp.cpp" />
     <ClCompile Include="src\EditorCameraController.cpp" />
     <ClCompile Include="src\EditorLayer.cpp" />

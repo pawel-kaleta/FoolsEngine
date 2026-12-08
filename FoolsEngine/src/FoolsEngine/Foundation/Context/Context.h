@@ -10,6 +10,25 @@ namespace fe
 
 	namespace ContextScope
 	{
+		template <typename tType>
+		class Generic
+		{
+		public:
+			Generic(tType& contextField, tType newValue)
+			{
+				mContextPtr = &contextField;
+				mBackup = contextField;
+				contextField = newValue;
+			}
+			~Generic()
+			{
+				*mContextPtr = mBackup;
+			}
+		private:
+			tType mBackup;
+			tType* mContextPtr;
+		};
+
 		namespace Alloc
 		{
 			class Default

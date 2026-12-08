@@ -11,8 +11,6 @@ namespace fe::Render::GAPI
 {
 	GID CreateDownStream()
 	{
-		FE_PROFILER_FUNC();
-
 		OpenGL::InternalID id = OpenGL::DownStreamRegistry.GetNewID();
 		OpenGL::DownStream* stream = OpenGL::DownStreamRegistry.GetObj(id);
 
@@ -38,8 +36,6 @@ namespace fe::Render::GAPI
 
 	GID CreateRegion(GID stream, U32 size, U32 offsetAlignment)
 	{
-		FE_PROFILER_FUNC();
-
 		OpenGL::InternalID id = stream;
 		if (id.mComps.Type == ObjType::DownStream)
 		{
@@ -64,7 +60,7 @@ namespace fe::Render::GAPI
 			FE_CORE_ASSERT(false, "Not implemented!!");
 			return GID();
 		}
-
+		
 		FE_CORE_ASSERT(false, "Aaaaa!!");
 		return GID();
 	}

@@ -35,9 +35,8 @@ namespace fe
 	{
 	public:
 		ApplicationLayer(std::function<void(Ref<Events::Event>)> EventCallback)
-			: Layer(String("ApplicationLayer"_FE)), m_Callback(EventCallback) {
-			FE_PROFILER_FUNC();
-		}
+			: Layer(String("ApplicationLayer"_FE)), m_Callback(EventCallback)
+		{ }
 
 		void OnEvent(Ref<Events::Event> event) override { m_Callback(event); };
 
@@ -231,8 +230,12 @@ namespace fe
 
 			auto& l_stack = *LayerStack::sInstance;
 
-			GlobalContext->Window.Base->PollEvents();
-			m_MainEventDispacher.DispachEvents(l_stack);
+			{
+				FE_PROFILER_SCOPE("Input");
+
+				GlobalContext->Window.Base->PollEvents();
+				m_MainEventDispacher.DispachEvents(l_stack);
+			}
 
 			if (!m_Minimized)
 			{

@@ -2,7 +2,7 @@
 
 namespace fe
 {
-	EditViewport::EditViewport()
+	void EditViewport::Create()
 	{
 		FE_PROFILER_FUNC();
 

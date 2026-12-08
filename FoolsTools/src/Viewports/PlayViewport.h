@@ -7,7 +7,7 @@ namespace fe
 	class PlayViewport
 	{
 	public:
-		PlayViewport();
+		void Create();
 
 		void RenderScene();
 		void OnImGuiRender();

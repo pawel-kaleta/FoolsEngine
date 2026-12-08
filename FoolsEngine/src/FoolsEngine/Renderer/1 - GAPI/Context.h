@@ -6,6 +6,8 @@ namespace fe::Render::GAPI
 {
 	FE_DECLARE_ENUM(Platform, None, OpenGL, Vulkan);
 
+	FE_DECLARE_ENUM(IssueLvl, Notification, Low, Medium, High, None);
+
 	struct GID
 	{
 		bool operator==(const GID& other) const { return this->mID == other.mID; }

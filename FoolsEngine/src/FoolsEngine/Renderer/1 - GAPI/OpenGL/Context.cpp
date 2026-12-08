@@ -1,6 +1,8 @@
 #include "FoolsEngine/Renderer/1 - GAPI/Context.h"
 #include "Registry.h"
 
+#include "FoolsEngine/Foundation/Containers/StringBuilder.h"
+
 #include <glad/gl.h>
 #include <GLFW/glfw3.h>
 
@@ -52,15 +54,45 @@ namespace fe::Render::GAPI
 			{GL_DEBUG_TYPE_OTHER, "OTHER"}
 		};
 
+		IssueLvl messageLvl;
+
 		switch (severity)
 		{
-		case GL_DEBUG_SEVERITY_HIGH:         Context->Log.FE.Fatal("OpenGL:"_FE); break;
-		case GL_DEBUG_SEVERITY_MEDIUM:       Context->Log.FE.Error("OpenGL:"_FE); break;
-		case GL_DEBUG_SEVERITY_LOW:          Context->Log.FE.Warn("OpenGL:"_FE); break;
-		case GL_DEBUG_SEVERITY_NOTIFICATION: 
-			if (!Context->GPU.APINotifications)
-				return;
-			Context->Log.FE.Debug("OpenGL:"_FE);
+		case GL_DEBUG_SEVERITY_HIGH:			messageLvl = IssueLvl::High;			break;
+		case GL_DEBUG_SEVERITY_MEDIUM:			messageLvl = IssueLvl::Medium;			break;
+		case GL_DEBUG_SEVERITY_LOW:				messageLvl = IssueLvl::Low;				break;
+		case GL_DEBUG_SEVERITY_NOTIFICATION:	messageLvl = IssueLvl::Notification;	break;
+		}
+
+		if (Context->GPU.APILogLvl > messageLvl)
+			return;
+
+		Pile p;
+
+		StringBuilderSA<Pile> logMessageBuilder;
+		logMessageBuilder.Init(&p);
+		logMessageBuilder.Append("    Message: ");
+		logMessageBuilder.Append(message);
+
+		const char* logMessage = logMessageBuilder.GetCString(&p).Data;
+
+		switch (messageLvl.Value)
+		{
+		case IssueLvl::High:
+			Context->Log.FE.Fatal("OpenGL:"_FE);
+			Context->Log.FE.Fatal("{}"_FE, logMessage);
+			break;
+		case IssueLvl::Medium:
+			Context->Log.FE.Error("OpenGL:"_FE);
+			Context->Log.FE.Error("{}"_FE, logMessage);
+			break;
+		case IssueLvl::Low:
+			Context->Log.FE.Warn("OpenGL:"_FE);
+			Context->Log.FE.Warn("{}"_FE, logMessage);
+			break;
+		case IssueLvl::Notification:
+			Context->Log.FE.Info("OpenGL:"_FE);
+			Context->Log.FE.Info("{}"_FE, logMessage);
 			break;
 		}
 
@@ -68,19 +100,12 @@ namespace fe::Render::GAPI
 		Context->Log.FE.Debug("    Type:    {0}"_FE, Types.at(type));
 		Context->Log.FE.Debug("    ID:      {0}"_FE, id);
 
-		std::string logMessage = "    Message: ";
-		logMessage += message;
-		switch (severity)
-		{
-		case GL_DEBUG_SEVERITY_HIGH:         Context->Log.FE.Fatal("{}"_FE, logMessage); break;
-		case GL_DEBUG_SEVERITY_MEDIUM:       Context->Log.FE.Error("{}"_FE, logMessage); break;
-		case GL_DEBUG_SEVERITY_LOW:          Context->Log.FE.Warn("{}"_FE, logMessage);  break;
-		case GL_DEBUG_SEVERITY_NOTIFICATION: Context->Log.FE.Debug("{}"_FE, logMessage); break;
-		}
+		if (Context->GPU.APIAssertLvl > messageLvl)
+			return;
 
-		if (severity != GL_DEBUG_SEVERITY_NOTIFICATION)
-			FE_ASSERTION_BREAK();
+		FE_ASSERTION_BREAK();
 	}
+	
 
 	void Create()
 	{

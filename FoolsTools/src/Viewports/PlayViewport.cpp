@@ -2,7 +2,7 @@
 
 namespace fe
 {
-	PlayViewport::PlayViewport()
+	void PlayViewport::Create()
 	{
 		FE_PROFILER_FUNC();
 

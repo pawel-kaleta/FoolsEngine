@@ -11,11 +11,7 @@ namespace fe
 	class Layer
 	{
 	public:
-		Layer(String name = String("Layer"_FE))
-			: m_Name(name)
-		{
-			FE_PROFILER_FUNC();
-		}
+		Layer(String name = String("Layer"_FE)) : m_Name(name) { }
 		virtual ~Layer() = default;
 
 		virtual void OnAttach() { }

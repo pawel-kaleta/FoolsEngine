@@ -1,6 +1,8 @@
 #include "EditorLayer.h"
 #include "SceneTesting.h"
 
+#include "DockSpace.h"
+
 #include "Asset\FileHandler.h"
 #include "Asset\CreateAsset.h"
 
@@ -13,6 +15,12 @@ namespace fe
 		: Layer(String("EditorLayer", 12))
 	{
 		FE_PROFILER_FUNC();
+
+		m_Toolbar.Create();
+		m_Panels.ContentBrowser.Create();
+
+		m_Viewports.EditViewport.Create();
+		m_Viewports.PlayViewport.Create();
 
 		RegisterAndLoadStuff(); //SceneTesting.h
 	}
@@ -70,7 +78,7 @@ namespace fe
 	{
 		FE_PROFILER_FUNC();
 
-		m_DockSpace.BeginDockSpace();
+		DockSpace::BeginDockSpace();
 
 		RenderMainMenu();
 		RenderToolbar();
@@ -83,7 +91,7 @@ namespace fe
 
 		GetSelection();
 		
-		m_DockSpace.EndDockSpace();
+		DockSpace::EndDockSpace();
 	}
 
 	void EditorLayer::RenderToolbar()

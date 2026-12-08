@@ -224,7 +224,10 @@ namespace fe::Render::GAPI::OpenGL
 				}
 			}
 
-			glTextureStorage2D(mOpenGLID, mSpec.mMipCount, mGLInternalFormat, mSpec.mDimentions.x, mSpec.mDimentions.y);
+			{
+				FE_PROFILER_SCOPE("glTextureStorage2D");
+				glTextureStorage2D(mOpenGLID, mSpec.mMipCount, mGLInternalFormat, mSpec.mDimentions.x, mSpec.mDimentions.y);
+			}
 		}
 
 		void ClearCmd(Splice<U32> values)
@@ -264,6 +267,8 @@ namespace fe::Render::GAPI::OpenGL
 
 		void Create(const Descriptors::Texture::Sampling::ViewSpec& sampler, Texture* texture)
 		{
+			FE_PROFILER_FUNC();
+
 			using namespace Descriptors::Texture::Sampling;
 			mSampler = sampler;
 			mTexture = texture;

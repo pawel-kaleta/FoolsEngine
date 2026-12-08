@@ -18,7 +18,7 @@ namespace fe
 	class Toolbar
 	{
 	public:
-		Toolbar();
+		void Create();
 
 		void OnImGuiRender();
 		ToolbarButton GetClickedButton() { return m_ClickedButton; }

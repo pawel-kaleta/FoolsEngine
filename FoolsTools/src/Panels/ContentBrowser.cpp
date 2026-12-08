@@ -30,7 +30,7 @@ namespace fe
 		LoaderColors[LoaderType::Geometry	] = FE_RGBA(116, 185, 255, 1.0);
 	}
 
-	ContentBrowser::ContentBrowser()
+	void ContentBrowser::Create()
 	{
 		FE_PROFILER_FUNC();
 

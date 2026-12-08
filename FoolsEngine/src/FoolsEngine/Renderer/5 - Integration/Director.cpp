@@ -248,8 +248,6 @@ namespace fe::Render::Integration
 
 		void BeginScene(const glm::mat4& projection, const glm::mat4& view)
 		{
-			FE_PROFILER_FUNC();
-
 			switch (Render::GAPI::Platform::FE_PARAMS_GAPI)
 			{
 			case Render::GAPI::Platform::OpenGL:
@@ -266,7 +264,6 @@ namespace fe::Render::Integration
 
 		void EndScene()
 		{
-			FE_PROFILER_FUNC();
 			// TO DO: stats gathering
 
 			GLenum error = glGetError();

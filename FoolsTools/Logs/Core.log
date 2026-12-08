@@ -1,849 +1,843 @@
-18:00:07:228624 | info     | [Global Init] Profiler session 'INIT' started.
-18:00:07:228912 | info     | [Global Init][Logging] Logging initialized
-18:00:07:229244 | info     | [Global Init][Alloc] Permanent initialized
-18:00:07:229503 | info     | [Global Init][Alloc] Default, Auxilary and Output initialized
-18:00:07:257004 | info     | [Global Init][Platform] Base created
-18:00:07:741668 | info     | [Global Init][Render][Window] Window created
-18:00:07:747191 | info     | [Global Init][Render][Window] Setting events callbacks:
-18:00:07:756021 | info     | [Global Init][Render][Window]     WindowResizeEvent
-18:00:07:760684 | info     | [Global Init][Render][Window]     WindowCloseEvent
-18:00:07:769380 | info     | [Global Init][Render][Window]     WindowFocusChangeEvents
-18:00:07:775671 | info     | [Global Init][Render][Window]     KeyEvents
-18:00:07:782534 | info     | [Global Init][Render][Window]     KeyTypedEvent
-18:00:07:788690 | info     | [Global Init][Render][Window]     MouseButtonEvents
-18:00:07:792707 | info     | [Global Init][Render][Window]     MouseScrolledEvent
-18:00:07:794896 | info     | [Global Init][Render][Window]     MouseMovedEvent
-18:00:11:020997 | info     | [Global Init][Render][GAPI] GAPI Loaded - OpenGL
-18:00:11:021521 | info     | [Global Init][Render][GAPI] Rendering platform info:
-18:00:11:021838 | info     | [Global Init][Render][GAPI]     Vendor:   NVIDIA Corporation
-18:00:11:022079 | info     | [Global Init][Render][GAPI]     Renderer: NVIDIA GeForce RTX 3070 Ti/PCIe/SSE2
-18:00:11:022309 | info     | [Global Init][Render][GAPI]     Version:  4.6.0 NVIDIA 610.88
-18:00:11:022646 | info     | [Global Init][Render][GAPI] GAPI Registries created
-18:00:11:022889 | info     | [Global Init][Render][GAPI] GPU ScratchBuffer initialized
-18:00:11:023315 | info     | [Global Init] Profiler session 'INIT' closed.
-18:00:11:024163 | info     | [STARTUP] Profiler session 'Startup' started.
-18:00:11:024456 | info     |  EditorApp()
-18:00:11:024620 | info     | [STARTUP][App][Window] Callback set
-18:00:11:025270 | info     | [STARTUP][App][Renderer][Textures] Texture GPU allocator created
-18:00:11:025954 | info     | [STARTUP][App][Renderer][Textures] Texture DownStream created
-18:00:11:026312 | info     | [STARTUP][App][Renderer][Renderer2D][IndexBuffer] Index buffer uploaded
-18:00:11:026745 | info     | [STARTUP][App][Renderer][Renderer2D][QuadsStream] QuadsStream created
-18:00:11:027089 | info     | [STARTUP][App][Renderer][Renderer2D][RootDataStream] RootDataStream created
-18:00:11:027320 | info     | [STARTUP][App][Renderer] Renderer initialized
-18:00:11:027556 | info     | [STARTUP][App][Types Registries] Componets registry created
-18:00:11:027768 | info     | [STARTUP][App][Types Registries] Behaviors registry created
-18:00:11:027954 | warning  | [STARTUP][App][Types Registries] Register systems not implemented
-18:00:11:028139 | info     | [STARTUP][App][Types Registries] Systems registry created
-18:00:11:028356 | info     | [STARTUP][App][Types Registries] AssetTypes registry created
-18:00:11:028532 | info     | [STARTUP][App][Types Registries] Loaders registry created
-18:00:11:028705 | info     | [STARTUP][App][Types Registries] Types Registries created
-18:00:11:029261 | info     | [STARTUP][App][Asset manager] Asset manager created
-18:00:11:029540 | info     | [STARTUP][App][Layer Stack] Layer Stack created
-18:00:11:029849 | info     | [STARTUP][App][Core layers] New outer layer ApplicationLayer added to LayerStack
-18:00:11:030032 | info     | [STARTUP][App][Core layers] Application layer created
-18:00:11:030757 | info     | [STARTUP][App][Core layers] New outer layer ImGuiLayer added to LayerStack
-18:00:11:030949 | info     | [STARTUP][App][Core layers] ImGui layer created
-18:00:11:031106 | info     | [STARTUP][App][Core layers] Core layers created
-18:00:11:031364 | info     | [ClientAppStartup] AssetImportModal initialized
-18:00:11:031562 | info     | [ClientAppStartup] Toolbar()
-18:00:11:053990 | warning  | [STARTUP][App][Client app][Toolbar][LoadTexture] Unrecognized texture wrapping mode, defaulted to repeat
-18:00:11:056765 | warning  | [STARTUP][App][Client app][Toolbar][LoadTexture] Unrecognized texture wrapping mode, defaulted to repeat
-18:00:11:058504 | warning  | [STARTUP][App][Client app][Toolbar][LoadTexture] Unrecognized texture wrapping mode, defaulted to repeat
-18:00:11:059039 | info     | [ClientAppStartup] ContentBrowser()
-18:00:11:060731 | warning  | [STARTUP][App][Client app] Unrecognized texture wrapping mode, defaulted to repeat
-18:00:11:062405 | warning  | [STARTUP][App][Client app] Unrecognized texture wrapping mode, defaulted to repeat
-18:00:11:063749 | error    | [ClientAppStartup] Play Viewport not implemented
-18:00:11:063994 | info     | [ClientAppStartup] EditorLayer created
-18:00:11:064130 | info     | [STARTUP][App][Client app] Client app created
-18:00:11:064436 | info     | [STARTUP] Profiler session 'Startup' closed.
-18:00:11:064641 | info     | [RUN][Project loading] Project loading start
-18:00:12:599068 | info     | [RUN][Project loading] Profiler session 'ProjectLoading' started.
-18:00:12:604859 | info     | [RUN][Project loading] Project deserialized
-18:00:12:608164 | warning  | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
-18:00:12:609994 | warning  | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
-18:00:12:611616 | warning  | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
-18:00:12:613051 | warning  | [RUN][Project loading] Should this be  (GLchar**) & source.Data ?
-18:00:12:613663 | warning  | [RUN][Project loading] Should this be  (GLchar**) & source.Data ?
-18:00:12:614269 | warning  | [RUN][Project loading] Should this be  (GLchar**) & source.Data ?
-18:00:12:615028 | warning  | [RUN][Project loading] Should this be  (GLchar**) & source.Data ?
-18:00:12:615640 | warning  | [RUN][Project loading] Should this be  (GLchar**) & source.Data ?
-18:00:12:616180 | warning  | [RUN][Project loading] Should this be  (GLchar**) & source.Data ?
-18:00:12:616744 | warning  | [RUN][Project loading] Should this be  (GLchar**) & source.Data ?
-18:00:12:617383 | warning  | [RUN][Project loading] Should this be  (GLchar**) & source.Data ?
-18:00:12:618609 | error    | [RUN][Project loading] AcquireBaseAssets() not implemented
-18:00:12:625110 | info     | [RUN][Project loading] Base Assets acquired
-18:00:12:631459 | info     | [RUN][Project loading] Asset Registry deserialized
-18:00:12:633348 | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
-18:00:12:634728 | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
-18:00:12:635969 | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
-18:00:12:637124 | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
-18:00:12:638399 | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
-18:00:12:639817 | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
-18:00:12:641065 | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
-18:00:12:642240 | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
-18:00:12:643383 | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
-18:00:12:644534 | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
-18:00:12:644801 | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
-18:00:12:645140 | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
-18:00:12:645563 | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
-18:00:12:645868 | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
-18:00:12:646065 | info     | [RUN][Project loading] Assets' meta data loaded
-18:00:12:646356 | info     | [RUN][Project loading] Profiler session 'ProjectLoading' closed.
-18:00:12:646507 | info     | [RUN][Project loading] New outer layer EditorLayer added to LayerStack
-18:00:12:647178 | info     | [RUN][Project loading] Scene initialization
-18:00:12:647344 | info     | [RUN][Project loading] World Creation
-18:00:12:648229 | info     | [RUN][Project loading] Profiler session 'SceneLoading' started.
-18:00:12:701577 | error    | [RUN][Project loading] Texture2D Loading not implemented
-18:00:14:077854 | error    | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
-18:00:14:078123 | info     | [RUN][Project loading] Unrecognized texture Filtering mode, defaulted filtering-mipmapping to GL_NEAREST_MIPMAP_LINEAR
-18:00:14:078795 | warning  | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
-18:00:14:079323 | error    | [RUN][Project loading] OpenGL:
-18:00:14:079460 | error    | [RUN][Project loading]     Message: Pixel-path performance warning: Pixel transfer is synchronized with 3D rendering.
-18:00:16:454166 | error    | [RUN][Project loading] Texture2D Loading not implemented
-18:00:16:466191 | error    | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
-18:00:16:466781 | info     | [RUN][Project loading] Unrecognized texture Filtering mode, defaulted filtering-mipmapping to GL_NEAREST_MIPMAP_LINEAR
-18:00:16:467245 | warning  | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
-18:00:16:467738 | error    | [RUN][Project loading] OpenGL:
-18:00:16:467899 | error    | [RUN][Project loading]     Message: Pixel-path performance warning: Pixel transfer is synchronized with 3D rendering.
-18:00:16:924330 | error    | [RUN][Project loading] Texture2D Loading not implemented
-18:00:16:935376 | error    | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
-18:00:16:935597 | info     | [RUN][Project loading] Unrecognized texture Filtering mode, defaulted filtering-mipmapping to GL_NEAREST_MIPMAP_LINEAR
-18:00:16:935992 | warning  | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
-18:00:16:936381 | error    | [RUN][Project loading] OpenGL:
-18:00:16:936538 | error    | [RUN][Project loading]     Message: Pixel-path performance warning: Pixel transfer is synchronized with 3D rendering.
-18:00:17:295566 | error    | [RUN][Project loading] Texture2D Loading not implemented
-18:00:17:329970 | error    | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
-18:00:17:330149 | info     | [RUN][Project loading] Unrecognized texture Filtering mode, defaulted filtering-mipmapping to GL_NEAREST_MIPMAP_LINEAR
-18:00:17:330576 | warning  | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
-18:00:17:330958 | error    | [RUN][Project loading] OpenGL:
-18:00:17:331064 | error    | [RUN][Project loading]     Message: Pixel-path performance warning: Pixel transfer is synchronized with 3D rendering.
-18:00:17:690542 | error    | [RUN][Project loading] Texture2D Loading not implemented
-18:00:17:702321 | error    | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
-18:00:17:702601 | info     | [RUN][Project loading] Unrecognized texture Filtering mode, defaulted filtering-mipmapping to GL_NEAREST_MIPMAP_LINEAR
-18:00:17:703059 | warning  | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
-18:00:17:703599 | error    | [RUN][Project loading] OpenGL:
-18:00:17:703773 | error    | [RUN][Project loading]     Message: Pixel-path performance warning: Pixel transfer is synchronized with 3D rendering.
-18:00:18:075481 | error    | [RUN][Project loading] Mesh Loading not implemented
-18:00:18:075783 | error    | [RUN][Project loading] Material Loading not implemented
-18:00:18:075973 | error    | [RUN][Project loading] Model Loading not implemented
-18:00:18:076463 | info     | [RUN][Project loading] Profiler session 'SceneLoading' closed.
-18:00:18:080009 | info     | [RUN] Profiler session 'Runtime' started.
-18:00:18:087281 | error    | [RUN] Mesh Loading not implemented
-18:00:18:088341 | error    | [RUN] Material Loading not implemented
-18:00:18:088592 | error    | [RUN] Model Loading not implemented
-18:00:18:091380 | error    |  PlayViewport resize not implemented
-18:00:18:091577 | error    |  PlayViewport rendering not implemented
-18:00:18:093906 | error    | [RUN] Mesh Loading not implemented
-18:00:18:094093 | error    | [RUN] Material Loading not implemented
-18:00:18:094247 | error    | [RUN] Model Loading not implemented
-18:00:18:097127 | error    |  PlayViewport::RenderScene() not implemented
-18:00:18:099551 | error    |  PlayViewport resize not implemented
-18:00:18:099732 | error    |  PlayViewport rendering not implemented
-18:00:18:101511 | error    | [RUN] Mesh Loading not implemented
-18:00:18:101675 | error    | [RUN] Material Loading not implemented
-18:00:18:101853 | error    | [RUN] Model Loading not implemented
-18:00:18:109580 | error    |  PlayViewport rendering not implemented
-18:00:18:111387 | error    | [RUN] Mesh Loading not implemented
-18:00:18:111540 | error    | [RUN] Material Loading not implemented
-18:00:18:111680 | error    | [RUN] Model Loading not implemented
-18:00:18:114904 | error    |  PlayViewport rendering not implemented
-18:00:18:116591 | error    | [RUN] Mesh Loading not implemented
-18:00:18:116747 | error    | [RUN] Material Loading not implemented
-18:00:18:116889 | error    | [RUN] Model Loading not implemented
-18:00:18:119830 | error    |  PlayViewport rendering not implemented
-18:00:18:132138 | error    | [RUN] Mesh Loading not implemented
-18:00:18:132310 | error    | [RUN] Material Loading not implemented
-18:00:18:132456 | error    | [RUN] Model Loading not implemented
-18:00:18:135736 | error    |  PlayViewport rendering not implemented
-18:00:18:150550 | error    | [RUN] Mesh Loading not implemented
-18:00:18:151320 | error    | [RUN] Material Loading not implemented
-18:00:18:151881 | error    | [RUN] Model Loading not implemented
-18:00:18:155550 | error    |  PlayViewport rendering not implemented
-18:00:18:166887 | error    | [RUN] Mesh Loading not implemented
-18:00:18:168953 | error    | [RUN] Material Loading not implemented
-18:00:18:169152 | error    | [RUN] Model Loading not implemented
-18:00:18:172198 | error    |  PlayViewport rendering not implemented
-18:00:18:182462 | error    | [RUN] Mesh Loading not implemented
-18:00:18:182703 | error    | [RUN] Material Loading not implemented
-18:00:18:182913 | error    | [RUN] Model Loading not implemented
-18:00:18:186243 | error    |  PlayViewport rendering not implemented
-18:00:18:198847 | error    | [RUN] Mesh Loading not implemented
-18:00:18:199096 | error    | [RUN] Material Loading not implemented
-18:00:18:199275 | error    | [RUN] Model Loading not implemented
-18:00:18:202788 | error    |  PlayViewport rendering not implemented
-18:00:18:215394 | error    | [RUN] Mesh Loading not implemented
-18:00:18:215559 | error    | [RUN] Material Loading not implemented
-18:00:18:215704 | error    | [RUN] Model Loading not implemented
-18:00:18:218845 | error    |  PlayViewport rendering not implemented
-18:00:18:231940 | error    | [RUN] Mesh Loading not implemented
-18:00:18:232105 | error    | [RUN] Material Loading not implemented
-18:00:18:232247 | error    | [RUN] Model Loading not implemented
-18:00:18:235327 | error    |  PlayViewport rendering not implemented
-18:00:18:248729 | error    | [RUN] Mesh Loading not implemented
-18:00:18:248900 | error    | [RUN] Material Loading not implemented
-18:00:18:249046 | error    | [RUN] Model Loading not implemented
-18:00:18:252204 | error    |  PlayViewport rendering not implemented
-18:00:18:265473 | error    | [RUN] Mesh Loading not implemented
-18:00:18:265638 | error    | [RUN] Material Loading not implemented
-18:00:18:265782 | error    | [RUN] Model Loading not implemented
-18:00:18:269065 | error    |  PlayViewport rendering not implemented
-18:00:18:282572 | error    | [RUN] Mesh Loading not implemented
-18:00:18:282870 | error    | [RUN] Material Loading not implemented
-18:00:18:283049 | error    | [RUN] Model Loading not implemented
-18:00:18:286436 | error    |  PlayViewport rendering not implemented
-18:00:18:298404 | info     | [RUN] Profiler session 'Runtime' closed.
-18:00:18:301727 | error    | [RUN] Mesh Loading not implemented
-18:00:18:302764 | error    | [RUN] Material Loading not implemented
-18:00:18:303444 | error    | [RUN] Model Loading not implemented
-18:00:18:309700 | error    |  PlayViewport rendering not implemented
-18:00:18:318947 | error    | [RUN] Mesh Loading not implemented
-18:00:18:319692 | error    | [RUN] Material Loading not implemented
-18:00:18:319804 | error    | [RUN] Model Loading not implemented
-18:00:18:321703 | error    |  PlayViewport rendering not implemented
-18:00:18:331530 | error    | [RUN] Mesh Loading not implemented
-18:00:18:331613 | error    | [RUN] Material Loading not implemented
-18:00:18:331686 | error    | [RUN] Model Loading not implemented
-18:00:18:333339 | error    |  PlayViewport rendering not implemented
-18:00:18:348468 | error    | [RUN] Mesh Loading not implemented
-18:00:18:348666 | error    | [RUN] Material Loading not implemented
-18:00:18:348785 | error    | [RUN] Model Loading not implemented
-18:00:18:351154 | error    |  PlayViewport rendering not implemented
-18:00:18:364909 | error    | [RUN] Mesh Loading not implemented
-18:00:18:365005 | error    | [RUN] Material Loading not implemented
-18:00:18:365162 | error    | [RUN] Model Loading not implemented
-18:00:18:367525 | error    |  PlayViewport rendering not implemented
-18:00:18:381634 | error    | [RUN] Mesh Loading not implemented
-18:00:18:381742 | error    | [RUN] Material Loading not implemented
-18:00:18:381911 | error    | [RUN] Model Loading not implemented
-18:00:18:383898 | error    |  PlayViewport rendering not implemented
-18:00:18:398367 | error    | [RUN] Mesh Loading not implemented
-18:00:18:398471 | error    | [RUN] Material Loading not implemented
-18:00:18:398561 | error    | [RUN] Model Loading not implemented
-18:00:18:400742 | error    |  PlayViewport rendering not implemented
-18:00:18:415158 | error    | [RUN] Mesh Loading not implemented
-18:00:18:415275 | error    | [RUN] Material Loading not implemented
-18:00:18:415351 | error    | [RUN] Model Loading not implemented
-18:00:18:417670 | error    |  PlayViewport rendering not implemented
-18:00:18:431758 | error    | [RUN] Mesh Loading not implemented
-18:00:18:431876 | error    | [RUN] Material Loading not implemented
-18:00:18:431972 | error    | [RUN] Model Loading not implemented
-18:00:18:434199 | error    |  PlayViewport rendering not implemented
-18:00:18:448494 | error    | [RUN] Mesh Loading not implemented
-18:00:18:448614 | error    | [RUN] Material Loading not implemented
-18:00:18:448707 | error    | [RUN] Model Loading not implemented
-18:00:18:451282 | error    |  PlayViewport rendering not implemented
-18:00:18:465365 | error    | [RUN] Mesh Loading not implemented
-18:00:18:465477 | error    | [RUN] Material Loading not implemented
-18:00:18:465577 | error    | [RUN] Model Loading not implemented
-18:00:18:468404 | error    |  PlayViewport rendering not implemented
-18:00:18:481870 | error    | [RUN] Mesh Loading not implemented
-18:00:18:481976 | error    | [RUN] Material Loading not implemented
-18:00:18:482067 | error    | [RUN] Model Loading not implemented
-18:00:18:484815 | error    |  PlayViewport rendering not implemented
-18:00:18:498603 | error    | [RUN] Mesh Loading not implemented
-18:00:18:498713 | error    | [RUN] Material Loading not implemented
-18:00:18:498803 | error    | [RUN] Model Loading not implemented
-18:00:18:501370 | error    |  PlayViewport rendering not implemented
-18:00:18:516280 | error    | [RUN] Mesh Loading not implemented
-18:00:18:516912 | error    | [RUN] Material Loading not implemented
-18:00:18:517650 | error    | [RUN] Model Loading not implemented
-18:00:18:520297 | error    |  PlayViewport rendering not implemented
-18:00:18:531619 | error    | [RUN] Mesh Loading not implemented
-18:00:18:531688 | error    | [RUN] Material Loading not implemented
-18:00:18:531742 | error    | [RUN] Model Loading not implemented
-18:00:18:533785 | error    |  PlayViewport rendering not implemented
-18:00:18:548220 | error    | [RUN] Mesh Loading not implemented
-18:00:18:548370 | error    | [RUN] Material Loading not implemented
-18:00:18:548468 | error    | [RUN] Model Loading not implemented
-18:00:18:550541 | error    |  PlayViewport rendering not implemented
-18:00:18:565160 | error    | [RUN] Mesh Loading not implemented
-18:00:18:565335 | error    | [RUN] Material Loading not implemented
-18:00:18:565518 | error    | [RUN] Model Loading not implemented
-18:00:18:567831 | error    |  PlayViewport rendering not implemented
-18:00:18:582067 | error    | [RUN] Mesh Loading not implemented
-18:00:18:582295 | error    | [RUN] Material Loading not implemented
-18:00:18:582445 | error    | [RUN] Model Loading not implemented
-18:00:18:585089 | error    |  PlayViewport rendering not implemented
-18:00:18:598859 | error    | [RUN] Mesh Loading not implemented
-18:00:18:599075 | error    | [RUN] Material Loading not implemented
-18:00:18:599259 | error    | [RUN] Model Loading not implemented
-18:00:18:602148 | error    |  PlayViewport rendering not implemented
-18:00:18:614839 | error    | [RUN] Mesh Loading not implemented
-18:00:18:614962 | error    | [RUN] Material Loading not implemented
-18:00:18:615057 | error    | [RUN] Model Loading not implemented
-18:00:18:617127 | error    |  PlayViewport rendering not implemented
-18:00:18:631530 | error    | [RUN] Mesh Loading not implemented
-18:00:18:631621 | error    | [RUN] Material Loading not implemented
-18:00:18:631712 | error    | [RUN] Model Loading not implemented
-18:00:18:633404 | error    |  PlayViewport rendering not implemented
-18:00:18:648245 | error    | [RUN] Mesh Loading not implemented
-18:00:18:648328 | error    | [RUN] Material Loading not implemented
-18:00:18:648396 | error    | [RUN] Model Loading not implemented
-18:00:18:650296 | error    |  PlayViewport rendering not implemented
-18:00:18:665097 | error    | [RUN] Mesh Loading not implemented
-18:00:18:665279 | error    | [RUN] Material Loading not implemented
-18:00:18:665410 | error    | [RUN] Model Loading not implemented
-18:00:18:667958 | error    |  PlayViewport rendering not implemented
-18:00:18:681740 | error    | [RUN] Mesh Loading not implemented
-18:00:18:681894 | error    | [RUN] Material Loading not implemented
-18:00:18:682034 | error    | [RUN] Model Loading not implemented
-18:00:18:684539 | error    |  PlayViewport rendering not implemented
-18:00:18:698559 | error    | [RUN] Mesh Loading not implemented
-18:00:18:698732 | error    | [RUN] Material Loading not implemented
-18:00:18:698872 | error    | [RUN] Model Loading not implemented
-18:00:18:701695 | error    |  PlayViewport rendering not implemented
-18:00:18:715310 | error    | [RUN] Mesh Loading not implemented
-18:00:18:715434 | error    | [RUN] Material Loading not implemented
-18:00:18:715653 | error    | [RUN] Model Loading not implemented
-18:00:18:718166 | error    |  PlayViewport rendering not implemented
-18:00:18:731687 | error    | [RUN] Mesh Loading not implemented
-18:00:18:731799 | error    | [RUN] Material Loading not implemented
-18:00:18:731860 | error    | [RUN] Model Loading not implemented
-18:00:18:733950 | error    |  PlayViewport rendering not implemented
-18:00:18:748653 | error    | [RUN] Mesh Loading not implemented
-18:00:18:748747 | error    | [RUN] Material Loading not implemented
-18:00:18:748821 | error    | [RUN] Model Loading not implemented
-18:00:18:751042 | error    |  PlayViewport rendering not implemented
-18:00:18:765107 | error    | [RUN] Mesh Loading not implemented
-18:00:18:765215 | error    | [RUN] Material Loading not implemented
-18:00:18:765297 | error    | [RUN] Model Loading not implemented
-18:00:18:767368 | error    |  PlayViewport rendering not implemented
-18:00:18:781663 | error    | [RUN] Mesh Loading not implemented
-18:00:18:781777 | error    | [RUN] Material Loading not implemented
-18:00:18:781860 | error    | [RUN] Model Loading not implemented
-18:00:18:784110 | error    |  PlayViewport rendering not implemented
-18:00:18:798535 | error    | [RUN] Mesh Loading not implemented
-18:00:18:798624 | error    | [RUN] Material Loading not implemented
-18:00:18:798827 | error    | [RUN] Model Loading not implemented
-18:00:18:800971 | error    |  PlayViewport rendering not implemented
-18:00:18:815269 | error    | [RUN] Mesh Loading not implemented
-18:00:18:815376 | error    | [RUN] Material Loading not implemented
-18:00:18:815471 | error    | [RUN] Model Loading not implemented
-18:00:18:818107 | error    |  PlayViewport rendering not implemented
-18:00:18:831950 | error    | [RUN] Mesh Loading not implemented
-18:00:18:832080 | error    | [RUN] Material Loading not implemented
-18:00:18:832172 | error    | [RUN] Model Loading not implemented
-18:00:18:834468 | error    |  PlayViewport rendering not implemented
-18:00:18:848391 | error    | [RUN] Mesh Loading not implemented
-18:00:18:848485 | error    | [RUN] Material Loading not implemented
-18:00:18:848563 | error    | [RUN] Model Loading not implemented
-18:00:18:850708 | error    |  PlayViewport rendering not implemented
-18:00:18:865238 | error    | [RUN] Mesh Loading not implemented
-18:00:18:865434 | error    | [RUN] Material Loading not implemented
-18:00:18:865579 | error    | [RUN] Model Loading not implemented
-18:00:18:868089 | error    |  PlayViewport rendering not implemented
-18:00:18:881876 | error    | [RUN] Mesh Loading not implemented
-18:00:18:882088 | error    | [RUN] Material Loading not implemented
-18:00:18:882245 | error    | [RUN] Model Loading not implemented
-18:00:18:884725 | error    |  PlayViewport rendering not implemented
-18:00:18:898712 | error    | [RUN] Mesh Loading not implemented
-18:00:18:898914 | error    | [RUN] Material Loading not implemented
-18:00:18:899092 | error    | [RUN] Model Loading not implemented
-18:00:18:901824 | error    |  PlayViewport rendering not implemented
-18:00:18:917068 | error    | [RUN] Mesh Loading not implemented
-18:00:18:917463 | error    | [RUN] Material Loading not implemented
-18:00:18:918694 | error    | [RUN] Model Loading not implemented
-18:00:18:920329 | error    |  PlayViewport rendering not implemented
-18:00:18:931609 | error    | [RUN] Mesh Loading not implemented
-18:00:18:931783 | error    | [RUN] Material Loading not implemented
-18:00:18:931946 | error    | [RUN] Model Loading not implemented
-18:00:18:934014 | error    |  PlayViewport rendering not implemented
-18:00:18:957821 | error    | [RUN] Mesh Loading not implemented
-18:00:18:959751 | error    | [RUN] Material Loading not implemented
-18:00:18:959923 | error    | [RUN] Model Loading not implemented
-18:00:18:961779 | error    |  PlayViewport rendering not implemented
-18:00:18:964912 | error    | [RUN] Mesh Loading not implemented
-18:00:18:965138 | error    | [RUN] Material Loading not implemented
-18:00:18:965320 | error    | [RUN] Model Loading not implemented
-18:00:18:967300 | error    |  PlayViewport rendering not implemented
-18:00:18:989981 | error    | [RUN] Mesh Loading not implemented
-18:00:18:990217 | error    | [RUN] Material Loading not implemented
-18:00:18:999096 | error    | [RUN] Model Loading not implemented
-18:00:19:001799 | error    |  PlayViewport rendering not implemented
-18:00:19:018133 | error    | [RUN] Mesh Loading not implemented
-18:00:19:018333 | error    | [RUN] Material Loading not implemented
-18:00:19:018497 | error    | [RUN] Model Loading not implemented
-18:00:19:020348 | error    |  PlayViewport rendering not implemented
-18:00:19:021579 | error    | [RUN] Mesh Loading not implemented
-18:00:19:021755 | error    | [RUN] Material Loading not implemented
-18:00:19:021923 | error    | [RUN] Model Loading not implemented
-18:00:19:023461 | error    |  PlayViewport rendering not implemented
-18:00:19:031555 | error    | [RUN] Mesh Loading not implemented
-18:00:19:031734 | error    | [RUN] Material Loading not implemented
-18:00:19:031895 | error    | [RUN] Model Loading not implemented
-18:00:19:033886 | error    |  PlayViewport rendering not implemented
-18:00:19:050297 | error    | [RUN] Mesh Loading not implemented
-18:00:19:053026 | error    | [RUN] Material Loading not implemented
-18:00:19:053409 | error    | [RUN] Model Loading not implemented
-18:00:19:056653 | error    |  PlayViewport rendering not implemented
-18:00:19:069385 | error    | [RUN] Mesh Loading not implemented
-18:00:19:070118 | error    | [RUN] Material Loading not implemented
-18:00:19:070447 | error    | [RUN] Model Loading not implemented
-18:00:19:073557 | error    |  PlayViewport rendering not implemented
-18:00:19:082091 | error    | [RUN] Mesh Loading not implemented
-18:00:19:082248 | error    | [RUN] Material Loading not implemented
-18:00:19:082354 | error    | [RUN] Model Loading not implemented
-18:00:19:084006 | error    |  PlayViewport rendering not implemented
-18:00:19:098596 | error    | [RUN] Mesh Loading not implemented
-18:00:19:098893 | error    | [RUN] Material Loading not implemented
-18:00:19:099084 | error    | [RUN] Model Loading not implemented
-18:00:19:101541 | error    |  PlayViewport rendering not implemented
-18:00:19:115498 | error    | [RUN] Mesh Loading not implemented
-18:00:19:115840 | error    | [RUN] Material Loading not implemented
-18:00:19:116112 | error    | [RUN] Model Loading not implemented
-18:00:19:118362 | error    |  PlayViewport rendering not implemented
-18:00:19:131547 | error    | [RUN] Mesh Loading not implemented
-18:00:19:131711 | error    | [RUN] Material Loading not implemented
-18:00:19:131851 | error    | [RUN] Model Loading not implemented
-18:00:19:133677 | error    |  PlayViewport rendering not implemented
-18:00:19:148533 | error    | [RUN] Mesh Loading not implemented
-18:00:19:148880 | error    | [RUN] Material Loading not implemented
-18:00:19:149066 | error    | [RUN] Model Loading not implemented
-18:00:19:151266 | error    |  PlayViewport rendering not implemented
-18:00:19:165243 | error    | [RUN] Mesh Loading not implemented
-18:00:19:165416 | error    | [RUN] Material Loading not implemented
-18:00:19:165568 | error    | [RUN] Model Loading not implemented
-18:00:19:167765 | error    |  PlayViewport rendering not implemented
-18:00:19:181693 | error    | [RUN] Mesh Loading not implemented
-18:00:19:181858 | error    | [RUN] Material Loading not implemented
-18:00:19:182002 | error    | [RUN] Model Loading not implemented
-18:00:19:184212 | error    |  PlayViewport rendering not implemented
-18:00:19:198454 | error    | [RUN] Mesh Loading not implemented
-18:00:19:198615 | error    | [RUN] Material Loading not implemented
-18:00:19:198721 | error    | [RUN] Model Loading not implemented
-18:00:19:201110 | error    |  PlayViewport rendering not implemented
-18:00:19:215210 | error    | [RUN] Mesh Loading not implemented
-18:00:19:215343 | error    | [RUN] Material Loading not implemented
-18:00:19:215494 | error    | [RUN] Model Loading not implemented
-18:00:19:217754 | error    |  PlayViewport rendering not implemented
-18:00:19:232936 | error    | [RUN] Mesh Loading not implemented
-18:00:19:233991 | error    | [RUN] Material Loading not implemented
-18:00:19:234810 | error    | [RUN] Model Loading not implemented
-18:00:19:238104 | error    |  PlayViewport rendering not implemented
-18:00:19:249133 | error    | [RUN] Mesh Loading not implemented
-18:00:19:249626 | error    | [RUN] Material Loading not implemented
-18:00:19:250081 | error    | [RUN] Model Loading not implemented
-18:00:19:252287 | error    |  PlayViewport rendering not implemented
-18:00:19:265289 | error    | [RUN] Mesh Loading not implemented
-18:00:19:265508 | error    | [RUN] Material Loading not implemented
-18:00:19:265704 | error    | [RUN] Model Loading not implemented
-18:00:19:268302 | error    |  PlayViewport rendering not implemented
-18:00:19:281674 | error    | [RUN] Mesh Loading not implemented
-18:00:19:281864 | error    | [RUN] Material Loading not implemented
-18:00:19:282064 | error    | [RUN] Model Loading not implemented
-18:00:19:284404 | error    |  PlayViewport rendering not implemented
-18:00:19:298393 | error    | [RUN] Mesh Loading not implemented
-18:00:19:298645 | error    | [RUN] Material Loading not implemented
-18:00:19:298784 | error    | [RUN] Model Loading not implemented
-18:00:19:300822 | error    |  PlayViewport rendering not implemented
-18:00:19:314953 | error    | [RUN] Mesh Loading not implemented
-18:00:19:315114 | error    | [RUN] Material Loading not implemented
-18:00:19:315264 | error    | [RUN] Model Loading not implemented
-18:00:19:317335 | error    |  PlayViewport rendering not implemented
-18:00:19:332108 | error    | [RUN] Mesh Loading not implemented
-18:00:19:332285 | error    | [RUN] Material Loading not implemented
-18:00:19:332476 | error    | [RUN] Model Loading not implemented
-18:00:19:334802 | error    |  PlayViewport rendering not implemented
-18:00:19:348623 | error    | [RUN] Mesh Loading not implemented
-18:00:19:348767 | error    | [RUN] Material Loading not implemented
-18:00:19:348863 | error    | [RUN] Model Loading not implemented
-18:00:19:351349 | error    |  PlayViewport rendering not implemented
-18:00:19:365061 | error    | [RUN] Mesh Loading not implemented
-18:00:19:365133 | error    | [RUN] Material Loading not implemented
-18:00:19:365187 | error    | [RUN] Model Loading not implemented
-18:00:19:367017 | error    |  PlayViewport rendering not implemented
-18:00:19:381732 | error    | [RUN] Mesh Loading not implemented
-18:00:19:381816 | error    | [RUN] Material Loading not implemented
-18:00:19:381896 | error    | [RUN] Model Loading not implemented
-18:00:19:383990 | error    |  PlayViewport rendering not implemented
-18:00:19:398389 | error    | [RUN] Mesh Loading not implemented
-18:00:19:398482 | error    | [RUN] Material Loading not implemented
-18:00:19:398548 | error    | [RUN] Model Loading not implemented
-18:00:19:400652 | error    |  PlayViewport rendering not implemented
-18:00:19:415223 | error    | [RUN] Mesh Loading not implemented
-18:00:19:415328 | error    | [RUN] Material Loading not implemented
-18:00:19:415413 | error    | [RUN] Model Loading not implemented
-18:00:19:417754 | error    |  PlayViewport rendering not implemented
-18:00:19:431797 | error    | [RUN] Mesh Loading not implemented
-18:00:19:431933 | error    | [RUN] Material Loading not implemented
-18:00:19:432023 | error    | [RUN] Model Loading not implemented
-18:00:19:434112 | error    |  PlayViewport rendering not implemented
-18:00:19:448539 | error    | [RUN] Mesh Loading not implemented
-18:00:19:448679 | error    | [RUN] Material Loading not implemented
-18:00:19:448790 | error    | [RUN] Model Loading not implemented
-18:00:19:451426 | error    |  PlayViewport rendering not implemented
-18:00:19:465271 | error    | [RUN] Mesh Loading not implemented
-18:00:19:465383 | error    | [RUN] Material Loading not implemented
-18:00:19:465475 | error    | [RUN] Model Loading not implemented
-18:00:19:467714 | error    |  PlayViewport rendering not implemented
-18:00:19:481742 | error    | [RUN] Mesh Loading not implemented
-18:00:19:481836 | error    | [RUN] Material Loading not implemented
-18:00:19:481925 | error    | [RUN] Model Loading not implemented
-18:00:19:483993 | error    |  PlayViewport rendering not implemented
-18:00:19:498513 | error    | [RUN] Mesh Loading not implemented
-18:00:19:498619 | error    | [RUN] Material Loading not implemented
-18:00:19:498700 | error    | [RUN] Model Loading not implemented
-18:00:19:501019 | error    |  PlayViewport rendering not implemented
-18:00:19:515023 | error    | [RUN] Mesh Loading not implemented
-18:00:19:515143 | error    | [RUN] Material Loading not implemented
-18:00:19:515234 | error    | [RUN] Model Loading not implemented
-18:00:19:517537 | error    |  PlayViewport rendering not implemented
-18:00:19:531777 | error    | [RUN] Mesh Loading not implemented
-18:00:19:531881 | error    | [RUN] Material Loading not implemented
-18:00:19:531945 | error    | [RUN] Model Loading not implemented
-18:00:19:534798 | error    |  PlayViewport rendering not implemented
-18:00:19:548360 | error    | [RUN] Mesh Loading not implemented
-18:00:19:549092 | error    | [RUN] Material Loading not implemented
-18:00:19:549742 | error    | [RUN] Model Loading not implemented
-18:00:19:553283 | error    |  PlayViewport rendering not implemented
-18:00:19:566342 | error    | [RUN] Mesh Loading not implemented
-18:00:19:566620 | error    | [RUN] Material Loading not implemented
-18:00:19:566843 | error    | [RUN] Model Loading not implemented
-18:00:19:569202 | error    |  PlayViewport rendering not implemented
-18:00:19:582325 | error    | [RUN] Mesh Loading not implemented
-18:00:19:582777 | error    | [RUN] Material Loading not implemented
-18:00:19:582948 | error    | [RUN] Model Loading not implemented
-18:00:19:585181 | error    |  PlayViewport rendering not implemented
-18:00:19:598534 | error    | [RUN] Mesh Loading not implemented
-18:00:19:598735 | error    | [RUN] Material Loading not implemented
-18:00:19:598888 | error    | [RUN] Model Loading not implemented
-18:00:19:601156 | error    |  PlayViewport rendering not implemented
-18:00:19:615303 | error    | [RUN] Mesh Loading not implemented
-18:00:19:615493 | error    | [RUN] Material Loading not implemented
-18:00:19:615644 | error    | [RUN] Model Loading not implemented
-18:00:19:618194 | error    |  PlayViewport rendering not implemented
-18:00:19:632018 | error    | [RUN] Mesh Loading not implemented
-18:00:19:632344 | error    | [RUN] Material Loading not implemented
-18:00:19:632772 | error    | [RUN] Model Loading not implemented
-18:00:19:634919 | error    |  PlayViewport rendering not implemented
-18:00:19:648284 | error    | [RUN] Mesh Loading not implemented
-18:00:19:648695 | error    | [RUN] Material Loading not implemented
-18:00:19:648878 | error    | [RUN] Model Loading not implemented
-18:00:19:650874 | error    |  PlayViewport rendering not implemented
-18:00:19:664995 | error    | [RUN] Mesh Loading not implemented
-18:00:19:665188 | error    | [RUN] Material Loading not implemented
-18:00:19:665359 | error    | [RUN] Model Loading not implemented
-18:00:19:667436 | error    |  PlayViewport rendering not implemented
-18:00:19:681660 | error    | [RUN] Mesh Loading not implemented
-18:00:19:682936 | error    | [RUN] Material Loading not implemented
-18:00:19:683108 | error    | [RUN] Model Loading not implemented
-18:00:19:685017 | error    |  PlayViewport rendering not implemented
-18:00:19:698616 | error    | [RUN] Mesh Loading not implemented
-18:00:19:698855 | error    | [RUN] Material Loading not implemented
-18:00:19:699447 | error    | [RUN] Model Loading not implemented
-18:00:19:701980 | error    |  PlayViewport rendering not implemented
-18:00:19:715209 | error    | [RUN] Mesh Loading not implemented
-18:00:19:715705 | error    | [RUN] Material Loading not implemented
-18:00:19:715905 | error    | [RUN] Model Loading not implemented
-18:00:19:717887 | error    |  PlayViewport rendering not implemented
-18:00:19:733576 | error    | [RUN] Mesh Loading not implemented
-18:00:19:734040 | error    | [RUN] Material Loading not implemented
-18:00:19:734818 | error    | [RUN] Model Loading not implemented
-18:00:19:736997 | error    |  PlayViewport rendering not implemented
-18:00:19:750217 | error    | [RUN] Mesh Loading not implemented
-18:00:19:751355 | error    | [RUN] Material Loading not implemented
-18:00:19:752091 | error    | [RUN] Model Loading not implemented
-18:00:19:753840 | error    |  PlayViewport rendering not implemented
-18:00:19:764953 | error    | [RUN] Mesh Loading not implemented
-18:00:19:765122 | error    | [RUN] Material Loading not implemented
-18:00:19:765267 | error    | [RUN] Model Loading not implemented
-18:00:19:767313 | error    |  PlayViewport rendering not implemented
-18:00:19:781709 | error    | [RUN] Mesh Loading not implemented
-18:00:19:781885 | error    | [RUN] Material Loading not implemented
-18:00:19:782034 | error    | [RUN] Model Loading not implemented
-18:00:19:784413 | error    |  PlayViewport rendering not implemented
-18:00:19:798375 | error    | [RUN] Mesh Loading not implemented
-18:00:19:798484 | error    | [RUN] Material Loading not implemented
-18:00:19:798617 | error    | [RUN] Model Loading not implemented
-18:00:19:801112 | error    |  PlayViewport rendering not implemented
-18:00:19:825070 | error    | [RUN] Mesh Loading not implemented
-18:00:19:825143 | error    | [RUN] Material Loading not implemented
-18:00:19:825198 | error    | [RUN] Model Loading not implemented
-18:00:19:826787 | error    |  PlayViewport rendering not implemented
-18:00:19:841561 | error    | [RUN] Mesh Loading not implemented
-18:00:19:841787 | error    | [RUN] Material Loading not implemented
-18:00:19:841870 | error    | [RUN] Model Loading not implemented
-18:00:19:843537 | error    |  PlayViewport rendering not implemented
-18:00:19:859326 | error    | [RUN] Mesh Loading not implemented
-18:00:19:859551 | error    | [RUN] Material Loading not implemented
-18:00:19:859689 | error    | [RUN] Model Loading not implemented
-18:00:19:861381 | error    |  PlayViewport rendering not implemented
-18:00:19:875836 | error    | [RUN] Mesh Loading not implemented
-18:00:19:876015 | error    | [RUN] Material Loading not implemented
-18:00:19:876233 | error    | [RUN] Model Loading not implemented
-18:00:19:878232 | error    |  PlayViewport rendering not implemented
-18:00:19:891883 | error    | [RUN] Mesh Loading not implemented
-18:00:19:891961 | error    | [RUN] Material Loading not implemented
-18:00:19:892031 | error    | [RUN] Model Loading not implemented
-18:00:19:893579 | error    |  PlayViewport rendering not implemented
-18:00:19:908589 | error    | [RUN] Mesh Loading not implemented
-18:00:19:908686 | error    | [RUN] Material Loading not implemented
-18:00:19:908760 | error    | [RUN] Model Loading not implemented
-18:00:19:910298 | error    |  PlayViewport rendering not implemented
-18:00:19:925222 | error    | [RUN] Mesh Loading not implemented
-18:00:19:925281 | error    | [RUN] Material Loading not implemented
-18:00:19:925335 | error    | [RUN] Model Loading not implemented
-18:00:19:927138 | error    |  PlayViewport rendering not implemented
-18:00:19:942354 | error    | [RUN] Mesh Loading not implemented
-18:00:19:942528 | error    | [RUN] Material Loading not implemented
-18:00:19:942720 | error    | [RUN] Model Loading not implemented
-18:00:19:945004 | error    |  PlayViewport rendering not implemented
-18:00:19:959526 | error    | [RUN] Mesh Loading not implemented
-18:00:19:959698 | error    | [RUN] Material Loading not implemented
-18:00:19:959851 | error    | [RUN] Model Loading not implemented
-18:00:19:961825 | error    |  PlayViewport rendering not implemented
-18:00:19:977770 | error    | [RUN] Mesh Loading not implemented
-18:00:19:981307 | error    | [RUN] Material Loading not implemented
-18:00:19:981482 | error    | [RUN] Model Loading not implemented
-18:00:19:983707 | error    |  PlayViewport rendering not implemented
-18:00:19:995143 | error    | [RUN] Mesh Loading not implemented
-18:00:19:996180 | error    | [RUN] Material Loading not implemented
-18:00:19:996315 | error    | [RUN] Model Loading not implemented
-18:00:19:998337 | error    |  PlayViewport rendering not implemented
-18:00:20:029316 | error    | [RUN] Mesh Loading not implemented
-18:00:20:029510 | error    | [RUN] Material Loading not implemented
-18:00:20:029688 | error    | [RUN] Model Loading not implemented
-18:00:20:031716 | error    |  PlayViewport rendering not implemented
-18:00:20:033660 | error    | [RUN] Mesh Loading not implemented
-18:00:20:033891 | error    | [RUN] Material Loading not implemented
-18:00:20:034036 | error    | [RUN] Model Loading not implemented
-18:00:20:035860 | error    |  PlayViewport rendering not implemented
-18:00:20:050344 | error    | [RUN] Mesh Loading not implemented
-18:00:20:050839 | error    | [RUN] Material Loading not implemented
-18:00:20:051394 | error    | [RUN] Model Loading not implemented
-18:00:20:058439 | error    |  PlayViewport rendering not implemented
-18:00:20:068275 | error    | [RUN] Mesh Loading not implemented
-18:00:20:068474 | error    | [RUN] Material Loading not implemented
-18:00:20:068625 | error    | [RUN] Model Loading not implemented
-18:00:20:070504 | error    |  PlayViewport rendering not implemented
-18:00:20:078555 | error    | [RUN] Mesh Loading not implemented
-18:00:20:079548 | error    | [RUN] Material Loading not implemented
-18:00:20:081016 | error    | [RUN] Model Loading not implemented
-18:00:20:083569 | error    |  PlayViewport rendering not implemented
-18:00:20:111784 | error    | [RUN] Mesh Loading not implemented
-18:00:20:111970 | error    | [RUN] Material Loading not implemented
-18:00:20:112121 | error    | [RUN] Model Loading not implemented
-18:00:20:114071 | error    |  PlayViewport rendering not implemented
-18:00:20:115900 | error    | [RUN] Mesh Loading not implemented
-18:00:20:116063 | error    | [RUN] Material Loading not implemented
-18:00:20:116190 | error    | [RUN] Model Loading not implemented
-18:00:20:118321 | error    |  PlayViewport rendering not implemented
-18:00:20:126934 | error    | [RUN] Mesh Loading not implemented
-18:00:20:132773 | error    | [RUN] Material Loading not implemented
-18:00:20:134043 | error    | [RUN] Model Loading not implemented
-18:00:20:136280 | error    |  PlayViewport rendering not implemented
-18:00:20:142466 | error    | [RUN] Mesh Loading not implemented
-18:00:20:156955 | error    | [RUN] Material Loading not implemented
-18:00:20:174898 | error    | [RUN] Model Loading not implemented
-18:00:20:176865 | error    |  PlayViewport rendering not implemented
-18:00:20:184831 | error    | [RUN] Mesh Loading not implemented
-18:00:20:185070 | error    | [RUN] Material Loading not implemented
-18:00:20:195624 | error    | [RUN] Model Loading not implemented
-18:00:20:197722 | error    |  PlayViewport rendering not implemented
-18:00:20:203321 | error    | [RUN] Mesh Loading not implemented
-18:00:20:205696 | error    | [RUN] Material Loading not implemented
-18:00:20:206158 | error    | [RUN] Model Loading not implemented
-18:00:20:208153 | error    |  PlayViewport rendering not implemented
-18:00:20:209772 | error    | [RUN] Mesh Loading not implemented
-18:00:20:209989 | error    | [RUN] Material Loading not implemented
-18:00:20:210212 | error    | [RUN] Model Loading not implemented
-18:00:20:212391 | error    |  PlayViewport rendering not implemented
-18:00:20:213944 | error    | [RUN] Mesh Loading not implemented
-18:00:20:214335 | error    | [RUN] Material Loading not implemented
-18:00:20:214617 | error    | [RUN] Model Loading not implemented
-18:00:20:216721 | error    |  PlayViewport rendering not implemented
-18:00:20:225575 | error    | [RUN] Mesh Loading not implemented
-18:00:20:225716 | error    | [RUN] Material Loading not implemented
-18:00:20:225848 | error    | [RUN] Model Loading not implemented
-18:00:20:227698 | error    |  PlayViewport rendering not implemented
-18:00:20:227858 | error    |  EditViewport::ReadEntityIDfromBuffer() not implemented
-18:00:20:241602 | error    | [RUN] Mesh Loading not implemented
-18:00:20:241801 | error    | [RUN] Material Loading not implemented
-18:00:20:241960 | error    | [RUN] Model Loading not implemented
-18:00:20:243754 | error    |  PlayViewport rendering not implemented
-18:00:20:258242 | error    | [RUN] Mesh Loading not implemented
-18:00:20:258430 | error    | [RUN] Material Loading not implemented
-18:00:20:258660 | error    | [RUN] Model Loading not implemented
-18:00:20:260459 | error    |  PlayViewport rendering not implemented
-18:00:20:274880 | error    | [RUN] Mesh Loading not implemented
-18:00:20:275041 | error    | [RUN] Material Loading not implemented
-18:00:20:275184 | error    | [RUN] Model Loading not implemented
-18:00:20:276847 | error    |  PlayViewport rendering not implemented
-18:00:20:291561 | error    | [RUN] Mesh Loading not implemented
-18:00:20:291746 | error    | [RUN] Material Loading not implemented
-18:00:20:291888 | error    | [RUN] Model Loading not implemented
-18:00:20:293523 | error    |  PlayViewport rendering not implemented
-18:00:20:308766 | error    | [RUN] Mesh Loading not implemented
-18:00:20:308933 | error    | [RUN] Material Loading not implemented
-18:00:20:309193 | error    | [RUN] Model Loading not implemented
-18:00:20:311062 | error    |  PlayViewport rendering not implemented
-18:00:20:326049 | error    | [RUN] Mesh Loading not implemented
-18:00:20:326214 | error    | [RUN] Material Loading not implemented
-18:00:20:326355 | error    | [RUN] Model Loading not implemented
-18:00:20:328263 | error    |  PlayViewport rendering not implemented
-18:00:20:341812 | error    | [RUN] Mesh Loading not implemented
-18:00:20:342045 | error    | [RUN] Material Loading not implemented
-18:00:20:342253 | error    | [RUN] Model Loading not implemented
-18:00:20:344222 | error    |  PlayViewport rendering not implemented
-18:00:20:358399 | error    | [RUN] Mesh Loading not implemented
-18:00:20:358611 | error    | [RUN] Material Loading not implemented
-18:00:20:358753 | error    | [RUN] Model Loading not implemented
-18:00:20:360710 | error    |  PlayViewport rendering not implemented
-18:00:20:375469 | error    | [RUN] Mesh Loading not implemented
-18:00:20:375697 | error    | [RUN] Material Loading not implemented
-18:00:20:375922 | error    | [RUN] Model Loading not implemented
-18:00:20:377611 | error    |  PlayViewport rendering not implemented
-18:00:20:398859 | error    | [RUN] Mesh Loading not implemented
-18:00:20:399393 | error    | [RUN] Material Loading not implemented
-18:00:20:409709 | error    | [RUN] Model Loading not implemented
-18:00:20:413331 | error    |  PlayViewport rendering not implemented
-18:00:20:415917 | error    | [RUN] Mesh Loading not implemented
-18:00:20:416995 | error    | [RUN] Material Loading not implemented
-18:00:20:418176 | error    | [RUN] Model Loading not implemented
-18:00:20:422444 | error    |  PlayViewport rendering not implemented
-18:00:20:425181 | error    | [RUN] Mesh Loading not implemented
-18:00:20:425321 | error    | [RUN] Material Loading not implemented
-18:00:20:425452 | error    | [RUN] Model Loading not implemented
-18:00:20:427210 | error    |  PlayViewport rendering not implemented
-18:00:20:442279 | error    | [RUN] Mesh Loading not implemented
-18:00:20:442424 | error    | [RUN] Material Loading not implemented
-18:00:20:442548 | error    | [RUN] Model Loading not implemented
-18:00:20:444387 | error    |  PlayViewport rendering not implemented
-18:00:20:458230 | error    | [RUN] Mesh Loading not implemented
-18:00:20:465663 | error    | [RUN] Material Loading not implemented
-18:00:20:466082 | error    | [RUN] Model Loading not implemented
-18:00:20:468331 | error    |  PlayViewport rendering not implemented
-18:00:20:474832 | error    | [RUN] Mesh Loading not implemented
-18:00:20:474980 | error    | [RUN] Material Loading not implemented
-18:00:20:475116 | error    | [RUN] Model Loading not implemented
-18:00:20:476988 | error    |  PlayViewport rendering not implemented
-18:00:20:497105 | error    | [RUN] Mesh Loading not implemented
-18:00:20:497256 | error    | [RUN] Material Loading not implemented
-18:00:20:497393 | error    | [RUN] Model Loading not implemented
-18:00:20:499133 | error    |  PlayViewport rendering not implemented
-18:00:20:508942 | error    | [RUN] Mesh Loading not implemented
-18:00:20:509013 | error    | [RUN] Material Loading not implemented
-18:00:20:509076 | error    | [RUN] Model Loading not implemented
-18:00:20:510630 | error    |  PlayViewport rendering not implemented
-18:00:20:524950 | error    | [RUN] Mesh Loading not implemented
-18:00:20:525049 | error    | [RUN] Material Loading not implemented
-18:00:20:525110 | error    | [RUN] Model Loading not implemented
-18:00:20:527017 | error    |  PlayViewport rendering not implemented
-18:00:20:541814 | error    | [RUN] Mesh Loading not implemented
-18:00:20:541899 | error    | [RUN] Material Loading not implemented
-18:00:20:541975 | error    | [RUN] Model Loading not implemented
-18:00:20:543722 | error    |  PlayViewport rendering not implemented
-18:00:20:559126 | error    | [RUN] Mesh Loading not implemented
-18:00:20:560160 | error    | [RUN] Material Loading not implemented
-18:00:20:560419 | error    | [RUN] Model Loading not implemented
-18:00:20:563231 | error    |  PlayViewport rendering not implemented
-18:00:20:579912 | error    | [RUN] Mesh Loading not implemented
-18:00:20:580101 | error    | [RUN] Material Loading not implemented
-18:00:20:580725 | error    | [RUN] Model Loading not implemented
-18:00:20:582549 | error    |  PlayViewport rendering not implemented
-18:00:20:591656 | error    | [RUN] Mesh Loading not implemented
-18:00:20:591835 | error    | [RUN] Material Loading not implemented
-18:00:20:591995 | error    | [RUN] Model Loading not implemented
-18:00:20:593989 | error    |  PlayViewport rendering not implemented
-18:00:20:611199 | error    | [RUN] Mesh Loading not implemented
-18:00:20:611528 | error    | [RUN] Material Loading not implemented
-18:00:20:611667 | error    | [RUN] Model Loading not implemented
-18:00:20:613567 | error    |  PlayViewport rendering not implemented
-18:00:20:627771 | error    | [RUN] Mesh Loading not implemented
-18:00:20:628487 | error    | [RUN] Material Loading not implemented
-18:00:20:631418 | error    | [RUN] Model Loading not implemented
-18:00:20:633965 | error    |  PlayViewport rendering not implemented
-18:00:20:641529 | error    | [RUN] Mesh Loading not implemented
-18:00:20:641619 | error    | [RUN] Material Loading not implemented
-18:00:20:641713 | error    | [RUN] Model Loading not implemented
-18:00:20:643818 | error    |  PlayViewport rendering not implemented
-18:00:20:658286 | error    | [RUN] Mesh Loading not implemented
-18:00:20:658371 | error    | [RUN] Material Loading not implemented
-18:00:20:658461 | error    | [RUN] Model Loading not implemented
-18:00:20:660173 | error    |  PlayViewport rendering not implemented
-18:00:20:675070 | error    | [RUN] Mesh Loading not implemented
-18:00:20:675483 | error    | [RUN] Material Loading not implemented
-18:00:20:675686 | error    | [RUN] Model Loading not implemented
-18:00:20:677836 | error    |  PlayViewport rendering not implemented
-18:00:20:691941 | error    | [RUN] Mesh Loading not implemented
-18:00:20:692283 | error    | [RUN] Material Loading not implemented
-18:00:20:692524 | error    | [RUN] Model Loading not implemented
-18:00:20:694726 | error    |  PlayViewport rendering not implemented
-18:00:20:708866 | error    | [RUN] Mesh Loading not implemented
-18:00:20:709016 | error    | [RUN] Material Loading not implemented
-18:00:20:709151 | error    | [RUN] Model Loading not implemented
-18:00:20:710866 | error    |  PlayViewport rendering not implemented
-18:00:20:725437 | error    | [RUN] Mesh Loading not implemented
-18:00:20:725585 | error    | [RUN] Material Loading not implemented
-18:00:20:725721 | error    | [RUN] Model Loading not implemented
-18:00:20:727541 | error    |  PlayViewport rendering not implemented
-18:00:20:742224 | error    | [RUN] Mesh Loading not implemented
-18:00:20:742993 | error    | [RUN] Material Loading not implemented
-18:00:20:743145 | error    | [RUN] Model Loading not implemented
-18:00:20:744866 | error    |  PlayViewport rendering not implemented
-18:00:20:782821 | error    | [RUN] Mesh Loading not implemented
-18:00:20:783540 | error    | [RUN] Material Loading not implemented
-18:00:20:783948 | error    | [RUN] Model Loading not implemented
-18:00:20:785810 | error    |  PlayViewport rendering not implemented
-18:00:20:787469 | error    | [RUN] Mesh Loading not implemented
-18:00:20:787636 | error    | [RUN] Material Loading not implemented
-18:00:20:787800 | error    | [RUN] Model Loading not implemented
-18:00:20:789356 | error    |  PlayViewport rendering not implemented
-18:00:20:832344 | error    | [RUN] Mesh Loading not implemented
-18:00:20:832647 | error    | [RUN] Material Loading not implemented
-18:00:20:839400 | error    | [RUN] Model Loading not implemented
-18:00:20:841536 | error    |  PlayViewport rendering not implemented
-18:00:20:844154 | error    | [RUN] Mesh Loading not implemented
-18:00:20:844585 | error    | [RUN] Material Loading not implemented
-18:00:20:845051 | error    | [RUN] Model Loading not implemented
-18:00:20:847765 | error    |  PlayViewport rendering not implemented
-18:00:20:859724 | error    | [RUN] Mesh Loading not implemented
-18:00:20:865742 | error    | [RUN] Material Loading not implemented
-18:00:20:867167 | error    | [RUN] Model Loading not implemented
-18:00:20:870305 | error    |  PlayViewport rendering not implemented
-18:00:20:871574 | error    | [RUN] Mesh Loading not implemented
-18:00:20:871718 | error    | [RUN] Material Loading not implemented
-18:00:20:871855 | error    | [RUN] Model Loading not implemented
-18:00:20:873558 | error    |  PlayViewport rendering not implemented
-18:00:20:874808 | error    | [RUN] Mesh Loading not implemented
-18:00:20:875006 | error    | [RUN] Material Loading not implemented
-18:00:20:875145 | error    | [RUN] Model Loading not implemented
-18:00:20:876893 | error    |  PlayViewport rendering not implemented
-18:00:20:878031 | error    | [RUN] Mesh Loading not implemented
-18:00:20:878175 | error    | [RUN] Material Loading not implemented
-18:00:20:878305 | error    | [RUN] Model Loading not implemented
-18:00:20:879959 | error    |  PlayViewport rendering not implemented
-18:00:20:891674 | error    | [RUN] Mesh Loading not implemented
-18:00:20:891881 | error    | [RUN] Material Loading not implemented
-18:00:20:892034 | error    | [RUN] Model Loading not implemented
-18:00:20:894004 | error    |  PlayViewport rendering not implemented
-18:00:20:908237 | error    | [RUN] Mesh Loading not implemented
-18:00:20:908383 | error    | [RUN] Material Loading not implemented
-18:00:20:908513 | error    | [RUN] Model Loading not implemented
-18:00:20:910459 | error    |  PlayViewport rendering not implemented
-18:00:20:924964 | error    | [RUN] Mesh Loading not implemented
-18:00:20:925113 | error    | [RUN] Material Loading not implemented
-18:00:20:925242 | error    | [RUN] Model Loading not implemented
-18:00:20:927203 | error    |  PlayViewport rendering not implemented
-18:00:20:941587 | error    | [RUN] Mesh Loading not implemented
-18:00:20:941743 | error    | [RUN] Material Loading not implemented
-18:00:20:941881 | error    | [RUN] Model Loading not implemented
-18:00:20:943972 | error    |  PlayViewport rendering not implemented
-18:00:20:958256 | error    | [RUN] Mesh Loading not implemented
-18:00:20:958476 | error    | [RUN] Material Loading not implemented
-18:00:20:958719 | error    | [RUN] Model Loading not implemented
-18:00:20:960766 | error    |  PlayViewport rendering not implemented
-18:00:20:975192 | error    | [RUN] Mesh Loading not implemented
-18:00:20:975362 | error    | [RUN] Material Loading not implemented
-18:00:20:975555 | error    | [RUN] Model Loading not implemented
-18:00:20:977588 | error    |  PlayViewport rendering not implemented
-18:00:20:991717 | error    | [RUN] Mesh Loading not implemented
-18:00:20:999116 | error    | [RUN] Material Loading not implemented
-18:00:20:999504 | error    | [RUN] Model Loading not implemented
-18:00:21:002109 | error    |  PlayViewport rendering not implemented
-18:00:21:008851 | error    | [RUN] Mesh Loading not implemented
-18:00:21:017166 | error    | [RUN] Material Loading not implemented
-18:00:21:017675 | error    | [RUN] Model Loading not implemented
-18:00:21:026357 | error    |  PlayViewport rendering not implemented
-18:00:21:032759 | info     | [SHUTDOWN] Profiler session 'Shutdown' started.
-18:00:21:034776 | info     | [SHUTDOWN] Profiler session 'Shutdown' closed.
+17:49:04:528414 | info     | [Global Init] Profiler session 'INIT' started.
+17:49:04:528607 | info     | [Global Init][Logging] Logging initialized
+17:49:04:528731 | info     | [Global Init][Alloc] Permanent initialized
+17:49:04:528816 | info     | [Global Init][Alloc] Default, Auxilary and Output initialized
+17:49:04:556443 | info     | [Global Init][Platform] Base created
+17:49:05:085880 | info     | [Global Init][Render][Window] Window created
+17:49:05:086079 | info     | [Global Init][Render][Window] Setting events callbacks:
+17:49:05:086260 | info     | [Global Init][Render][Window]     WindowResizeEvent
+17:49:05:086396 | info     | [Global Init][Render][Window]     WindowCloseEvent
+17:49:05:086563 | info     | [Global Init][Render][Window]     WindowFocusChangeEvents
+17:49:05:086730 | info     | [Global Init][Render][Window]     KeyEvents
+17:49:05:086894 | info     | [Global Init][Render][Window]     KeyTypedEvent
+17:49:05:087041 | info     | [Global Init][Render][Window]     MouseButtonEvents
+17:49:05:087175 | info     | [Global Init][Render][Window]     MouseScrolledEvent
+17:49:05:087288 | info     | [Global Init][Render][Window]     MouseMovedEvent
+17:49:05:089243 | info     | [Global Init][Render][GAPI] GAPI Loaded - OpenGL
+17:49:05:089494 | info     | [Global Init][Render][GAPI] Rendering platform info:
+17:49:05:089603 | info     | [Global Init][Render][GAPI]     Vendor:   NVIDIA Corporation
+17:49:05:089766 | info     | [Global Init][Render][GAPI]     Renderer: NVIDIA GeForce RTX 3070 Ti/PCIe/SSE2
+17:49:05:089890 | info     | [Global Init][Render][GAPI]     Version:  4.6.0 NVIDIA 610.88
+17:49:05:090182 | info     | [Global Init][Render][GAPI] GAPI Registries created
+17:49:05:090545 | info     | [Global Init][Render][GAPI] GPU ScratchBuffer initialized
+17:49:05:090990 | info     | [Global Init] Profiler session 'INIT' closed.
+17:49:05:091776 | info     | [STARTUP] Profiler session 'Startup' started.
+17:49:05:092094 | info     |  EditorApp()
+17:49:05:092262 | info     | [STARTUP][App][Window] Callback set
+17:49:05:093043 | info     | [STARTUP][App][Renderer][Textures] Texture GPU allocator created
+17:49:05:093946 | info     | [STARTUP][App][Renderer][Textures] Texture DownStream created
+17:49:05:094377 | info     | [STARTUP][App][Renderer][Renderer2D][IndexBuffer] Index buffer uploaded
+17:49:05:094761 | info     | [STARTUP][App][Renderer][Renderer2D][QuadsStream] QuadsStream created
+17:49:05:095132 | info     | [STARTUP][App][Renderer][Renderer2D][RootDataStream] RootDataStream created
+17:49:05:095441 | info     | [STARTUP][App][Renderer] Renderer initialized
+17:49:05:095751 | info     | [STARTUP][App][Types Registries] Componets registry created
+17:49:05:096822 | info     | [STARTUP][App][Types Registries] Behaviors registry created
+17:49:05:097110 | warning  | [STARTUP][App][Types Registries] Register systems not implemented
+17:49:05:097338 | info     | [STARTUP][App][Types Registries] Systems registry created
+17:49:05:097736 | info     | [STARTUP][App][Types Registries] AssetTypes registry created
+17:49:05:097976 | info     | [STARTUP][App][Types Registries] Loaders registry created
+17:49:05:098224 | info     | [STARTUP][App][Types Registries] Types Registries created
+17:49:05:098834 | info     | [STARTUP][App][Asset manager] Asset manager created
+17:49:05:099074 | info     | [STARTUP][App][Layer Stack] Layer Stack created
+17:49:05:099294 | info     | [STARTUP][App][Core layers] New outer layer ApplicationLayer added to LayerStack
+17:49:05:099546 | info     | [STARTUP][App][Core layers] Application layer created
+17:49:05:100463 | info     | [STARTUP][App][Core layers] New outer layer ImGuiLayer added to LayerStack
+17:49:05:100708 | info     | [STARTUP][App][Core layers] ImGui layer created
+17:49:05:101035 | info     | [STARTUP][App][Core layers] Core layers created
+17:49:05:101348 | info     | [ClientAppStartup] AssetImportModal initialized
+17:49:05:101508 | info     | [ClientAppStartup] Toolbar()
+17:49:05:115858 | warning  | [STARTUP][App][Client app][Toolbar][LoadTexture] Unrecognized texture wrapping mode, defaulted to repeat
+17:49:05:119433 | warning  | [STARTUP][App][Client app][Toolbar][LoadTexture] Unrecognized texture wrapping mode, defaulted to repeat
+17:49:05:121839 | warning  | [STARTUP][App][Client app][Toolbar][LoadTexture] Unrecognized texture wrapping mode, defaulted to repeat
+17:49:05:122476 | info     | [ClientAppStartup] ContentBrowser()
+17:49:05:124911 | warning  | [STARTUP][App][Client app] Unrecognized texture wrapping mode, defaulted to repeat
+17:49:05:127494 | warning  | [STARTUP][App][Client app] Unrecognized texture wrapping mode, defaulted to repeat
+17:49:05:129946 | error    | [ClientAppStartup] Play Viewport not implemented
+17:49:05:130376 | info     | [ClientAppStartup] EditorLayer created
+17:49:05:130731 | info     | [STARTUP][App][Client app] Client app created
+17:49:05:131338 | info     | [STARTUP] Profiler session 'Startup' closed.
+17:49:05:131620 | info     | [RUN][Project loading] Project loading start
+17:49:06:658513 | info     | [RUN][Project loading] Profiler session 'ProjectLoading' started.
+17:49:06:669918 | info     | [RUN][Project loading] Project deserialized
+17:49:06:672254 | warning  | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
+17:49:06:674563 | warning  | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
+17:49:06:676463 | warning  | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
+17:49:06:685254 | warning  | [RUN][Project loading] Should this be  (GLchar**) & source.Data ?
+17:49:06:691576 | warning  | [RUN][Project loading] Should this be  (GLchar**) & source.Data ?
+17:49:06:699934 | warning  | [RUN][Project loading] Should this be  (GLchar**) & source.Data ?
+17:49:06:706935 | warning  | [RUN][Project loading] Should this be  (GLchar**) & source.Data ?
+17:49:06:714194 | warning  | [RUN][Project loading] Should this be  (GLchar**) & source.Data ?
+17:49:06:724031 | warning  | [RUN][Project loading] Should this be  (GLchar**) & source.Data ?
+17:49:06:733122 | warning  | [RUN][Project loading] Should this be  (GLchar**) & source.Data ?
+17:49:06:739392 | warning  | [RUN][Project loading] Should this be  (GLchar**) & source.Data ?
+17:49:06:741041 | error    | [RUN][Project loading] AcquireBaseAssets() not implemented
+17:49:06:743374 | info     | [RUN][Project loading] Base Assets acquired
+17:49:06:754290 | info     | [RUN][Project loading] Asset Registry deserialized
+17:49:06:761871 | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
+17:49:06:773479 | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
+17:49:06:784533 | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
+17:49:06:791514 | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
+17:49:06:798199 | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
+17:49:06:805597 | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
+17:49:06:812312 | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
+17:49:06:818630 | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
+17:49:06:825311 | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
+17:49:06:831968 | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
+17:49:06:832340 | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
+17:49:06:832700 | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
+17:49:06:833124 | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
+17:49:06:833432 | error    | [RUN][Project loading] tnAssetType::LoadMetadata() not implemented
+17:49:06:833625 | info     | [RUN][Project loading] Assets' meta data loaded
+17:49:06:833943 | info     | [RUN][Project loading] Profiler session 'ProjectLoading' closed.
+17:49:06:834155 | info     | [RUN][Project loading] New outer layer EditorLayer added to LayerStack
+17:49:06:834819 | info     | [RUN][Project loading] Scene initialization
+17:49:06:834991 | info     | [RUN][Project loading] World Creation
+17:49:06:835668 | info     | [RUN][Project loading] Profiler session 'SceneLoading' started.
+17:49:06:894470 | error    | [RUN][Project loading] Texture2D Loading not implemented
+17:49:08:238971 | error    | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
+17:49:08:239354 | info     | [RUN][Project loading] Unrecognized texture Filtering mode, defaulted filtering-mipmapping to GL_NEAREST_MIPMAP_LINEAR
+17:49:08:240185 | warning  | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
+17:49:08:240930 | error    | [RUN][Project loading] Texture2D Loading not implemented
+17:49:08:253463 | error    | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
+17:49:08:253828 | info     | [RUN][Project loading] Unrecognized texture Filtering mode, defaulted filtering-mipmapping to GL_NEAREST_MIPMAP_LINEAR
+17:49:08:254330 | warning  | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
+17:49:08:254931 | error    | [RUN][Project loading] Texture2D Loading not implemented
+17:49:08:266422 | error    | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
+17:49:08:266685 | info     | [RUN][Project loading] Unrecognized texture Filtering mode, defaulted filtering-mipmapping to GL_NEAREST_MIPMAP_LINEAR
+17:49:08:267205 | warning  | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
+17:49:08:267827 | error    | [RUN][Project loading] Texture2D Loading not implemented
+17:49:08:302241 | error    | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
+17:49:08:302557 | info     | [RUN][Project loading] Unrecognized texture Filtering mode, defaulted filtering-mipmapping to GL_NEAREST_MIPMAP_LINEAR
+17:49:08:303115 | warning  | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
+17:49:08:303796 | error    | [RUN][Project loading] Texture2D Loading not implemented
+17:49:08:315305 | error    | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
+17:49:08:315574 | info     | [RUN][Project loading] Unrecognized texture Filtering mode, defaulted filtering-mipmapping to GL_NEAREST_MIPMAP_LINEAR
+17:49:08:316091 | warning  | [RUN][Project loading] Unrecognized texture wrapping mode, defaulted to repeat
+17:49:08:316674 | error    | [RUN][Project loading] Mesh Loading not implemented
+17:49:08:317007 | error    | [RUN][Project loading] Material Loading not implemented
+17:49:08:317225 | error    | [RUN][Project loading] Model Loading not implemented
+17:49:08:317641 | info     | [RUN][Project loading] Profiler session 'SceneLoading' closed.
+17:49:08:320836 | info     | [RUN] Profiler session 'Runtime' started.
+17:49:08:322267 | error    | [RUN] Mesh Loading not implemented
+17:49:08:322461 | error    | [RUN] Material Loading not implemented
+17:49:08:322616 | error    | [RUN] Model Loading not implemented
+17:49:08:326034 | error    |  PlayViewport resize not implemented
+17:49:08:326339 | error    |  PlayViewport rendering not implemented
+17:49:08:328892 | error    | [RUN] Mesh Loading not implemented
+17:49:08:329171 | error    | [RUN] Material Loading not implemented
+17:49:08:329493 | error    | [RUN] Model Loading not implemented
+17:49:08:332929 | error    |  PlayViewport::RenderScene() not implemented
+17:49:08:335709 | error    |  PlayViewport resize not implemented
+17:49:08:335985 | error    |  PlayViewport rendering not implemented
+17:49:08:338207 | error    | [RUN] Mesh Loading not implemented
+17:49:08:338408 | error    | [RUN] Material Loading not implemented
+17:49:08:338580 | error    | [RUN] Model Loading not implemented
+17:49:08:343256 | error    |  PlayViewport rendering not implemented
+17:49:08:345226 | error    | [RUN] Mesh Loading not implemented
+17:49:08:345392 | error    | [RUN] Material Loading not implemented
+17:49:08:345561 | error    | [RUN] Model Loading not implemented
+17:49:08:348644 | error    |  PlayViewport rendering not implemented
+17:49:08:350604 | error    | [RUN] Mesh Loading not implemented
+17:49:08:350840 | error    | [RUN] Material Loading not implemented
+17:49:08:351003 | error    | [RUN] Model Loading not implemented
+17:49:08:354112 | error    |  PlayViewport rendering not implemented
+17:49:08:358385 | error    | [RUN] Mesh Loading not implemented
+17:49:08:358568 | error    | [RUN] Material Loading not implemented
+17:49:08:358724 | error    | [RUN] Model Loading not implemented
+17:49:08:361532 | error    |  PlayViewport rendering not implemented
+17:49:08:375182 | error    | [RUN] Mesh Loading not implemented
+17:49:08:375371 | error    | [RUN] Material Loading not implemented
+17:49:08:375527 | error    | [RUN] Model Loading not implemented
+17:49:08:379026 | error    |  PlayViewport rendering not implemented
+17:49:08:392449 | error    | [RUN] Mesh Loading not implemented
+17:49:08:392664 | error    | [RUN] Material Loading not implemented
+17:49:08:392858 | error    | [RUN] Model Loading not implemented
+17:49:08:396177 | error    |  PlayViewport rendering not implemented
+17:49:08:408390 | error    | [RUN] Mesh Loading not implemented
+17:49:08:408597 | error    | [RUN] Material Loading not implemented
+17:49:08:408768 | error    | [RUN] Model Loading not implemented
+17:49:08:411576 | error    |  PlayViewport rendering not implemented
+17:49:08:425049 | error    | [RUN] Mesh Loading not implemented
+17:49:08:425301 | error    | [RUN] Material Loading not implemented
+17:49:08:425652 | error    | [RUN] Model Loading not implemented
+17:49:08:428614 | error    |  PlayViewport rendering not implemented
+17:49:08:441849 | error    | [RUN] Mesh Loading not implemented
+17:49:08:442084 | error    | [RUN] Material Loading not implemented
+17:49:08:442253 | error    | [RUN] Model Loading not implemented
+17:49:08:445212 | error    |  PlayViewport rendering not implemented
+17:49:08:458339 | error    | [RUN] Mesh Loading not implemented
+17:49:08:458520 | error    | [RUN] Material Loading not implemented
+17:49:08:458660 | error    | [RUN] Model Loading not implemented
+17:49:08:461521 | error    |  PlayViewport rendering not implemented
+17:49:08:475230 | error    | [RUN] Mesh Loading not implemented
+17:49:08:475494 | error    | [RUN] Material Loading not implemented
+17:49:08:475674 | error    | [RUN] Model Loading not implemented
+17:49:08:479170 | error    |  PlayViewport rendering not implemented
+17:49:08:491681 | error    | [RUN] Mesh Loading not implemented
+17:49:08:491918 | error    | [RUN] Material Loading not implemented
+17:49:08:492146 | error    | [RUN] Model Loading not implemented
+17:49:08:495064 | error    |  PlayViewport rendering not implemented
+17:49:08:508532 | error    | [RUN] Mesh Loading not implemented
+17:49:08:508775 | error    | [RUN] Material Loading not implemented
+17:49:08:508979 | error    | [RUN] Model Loading not implemented
+17:49:08:511824 | error    |  PlayViewport rendering not implemented
+17:49:08:524481 | info     | [RUN] Profiler session 'Runtime' closed.
+17:49:08:525205 | error    | [RUN] Mesh Loading not implemented
+17:49:08:525384 | error    | [RUN] Material Loading not implemented
+17:49:08:525541 | error    | [RUN] Model Loading not implemented
+17:49:08:527293 | error    |  PlayViewport rendering not implemented
+17:49:08:542135 | error    | [RUN] Mesh Loading not implemented
+17:49:08:542346 | error    | [RUN] Material Loading not implemented
+17:49:08:542514 | error    | [RUN] Model Loading not implemented
+17:49:08:544258 | error    |  PlayViewport rendering not implemented
+17:49:08:557956 | error    | [RUN] Mesh Loading not implemented
+17:49:08:558158 | error    | [RUN] Material Loading not implemented
+17:49:08:558348 | error    | [RUN] Model Loading not implemented
+17:49:08:560135 | error    |  PlayViewport rendering not implemented
+17:49:08:574662 | error    | [RUN] Mesh Loading not implemented
+17:49:08:574904 | error    | [RUN] Material Loading not implemented
+17:49:08:575088 | error    | [RUN] Model Loading not implemented
+17:49:08:576903 | error    |  PlayViewport rendering not implemented
+17:49:08:591392 | error    | [RUN] Mesh Loading not implemented
+17:49:08:591670 | error    | [RUN] Material Loading not implemented
+17:49:08:592136 | error    | [RUN] Model Loading not implemented
+17:49:08:594016 | error    |  PlayViewport rendering not implemented
+17:49:08:608252 | error    | [RUN] Mesh Loading not implemented
+17:49:08:608462 | error    | [RUN] Material Loading not implemented
+17:49:08:608625 | error    | [RUN] Model Loading not implemented
+17:49:08:610469 | error    |  PlayViewport rendering not implemented
+17:49:08:624637 | error    | [RUN] Mesh Loading not implemented
+17:49:08:624939 | error    | [RUN] Material Loading not implemented
+17:49:08:625179 | error    | [RUN] Model Loading not implemented
+17:49:08:627045 | error    |  PlayViewport rendering not implemented
+17:49:08:641308 | error    | [RUN] Mesh Loading not implemented
+17:49:08:641472 | error    | [RUN] Material Loading not implemented
+17:49:08:641604 | error    | [RUN] Model Loading not implemented
+17:49:08:643350 | error    |  PlayViewport rendering not implemented
+17:49:08:658285 | error    | [RUN] Mesh Loading not implemented
+17:49:08:658560 | error    | [RUN] Material Loading not implemented
+17:49:08:658774 | error    | [RUN] Model Loading not implemented
+17:49:08:660690 | error    |  PlayViewport rendering not implemented
+17:49:08:674656 | error    | [RUN] Mesh Loading not implemented
+17:49:08:674859 | error    | [RUN] Material Loading not implemented
+17:49:08:675006 | error    | [RUN] Model Loading not implemented
+17:49:08:676853 | error    |  PlayViewport rendering not implemented
+17:49:08:691412 | error    | [RUN] Mesh Loading not implemented
+17:49:08:691607 | error    | [RUN] Material Loading not implemented
+17:49:08:691848 | error    | [RUN] Model Loading not implemented
+17:49:08:693859 | error    |  PlayViewport rendering not implemented
+17:49:08:708168 | error    | [RUN] Mesh Loading not implemented
+17:49:08:708321 | error    | [RUN] Material Loading not implemented
+17:49:08:708449 | error    | [RUN] Model Loading not implemented
+17:49:08:710290 | error    |  PlayViewport rendering not implemented
+17:49:08:728683 | error    | [RUN] Mesh Loading not implemented
+17:49:08:729116 | error    | [RUN] Material Loading not implemented
+17:49:08:729377 | error    | [RUN] Model Loading not implemented
+17:49:08:731336 | error    |  PlayViewport rendering not implemented
+17:49:08:741326 | error    | [RUN] Mesh Loading not implemented
+17:49:08:741543 | error    | [RUN] Material Loading not implemented
+17:49:08:741728 | error    | [RUN] Model Loading not implemented
+17:49:08:743562 | error    |  PlayViewport rendering not implemented
+17:49:08:758922 | error    | [RUN] Mesh Loading not implemented
+17:49:08:759076 | error    | [RUN] Material Loading not implemented
+17:49:08:759207 | error    | [RUN] Model Loading not implemented
+17:49:08:761112 | error    |  PlayViewport rendering not implemented
+17:49:08:774579 | error    | [RUN] Mesh Loading not implemented
+17:49:08:774747 | error    | [RUN] Material Loading not implemented
+17:49:08:774930 | error    | [RUN] Model Loading not implemented
+17:49:08:776672 | error    |  PlayViewport rendering not implemented
+17:49:08:791287 | error    | [RUN] Mesh Loading not implemented
+17:49:08:791506 | error    | [RUN] Material Loading not implemented
+17:49:08:791719 | error    | [RUN] Model Loading not implemented
+17:49:08:793562 | error    |  PlayViewport rendering not implemented
+17:49:08:807989 | error    | [RUN] Mesh Loading not implemented
+17:49:08:808197 | error    | [RUN] Material Loading not implemented
+17:49:08:808342 | error    | [RUN] Model Loading not implemented
+17:49:08:810228 | error    |  PlayViewport rendering not implemented
+17:49:08:824598 | error    | [RUN] Mesh Loading not implemented
+17:49:08:824769 | error    | [RUN] Material Loading not implemented
+17:49:08:824984 | error    | [RUN] Model Loading not implemented
+17:49:08:826874 | error    |  PlayViewport rendering not implemented
+17:49:08:841202 | error    | [RUN] Mesh Loading not implemented
+17:49:08:841352 | error    | [RUN] Material Loading not implemented
+17:49:08:841483 | error    | [RUN] Model Loading not implemented
+17:49:08:843380 | error    |  PlayViewport rendering not implemented
+17:49:08:858421 | error    | [RUN] Mesh Loading not implemented
+17:49:08:858605 | error    | [RUN] Material Loading not implemented
+17:49:08:858738 | error    | [RUN] Model Loading not implemented
+17:49:08:860489 | error    |  PlayViewport rendering not implemented
+17:49:08:874578 | error    | [RUN] Mesh Loading not implemented
+17:49:08:874849 | error    | [RUN] Material Loading not implemented
+17:49:08:874983 | error    | [RUN] Model Loading not implemented
+17:49:08:876814 | error    |  PlayViewport rendering not implemented
+17:49:08:891282 | error    | [RUN] Mesh Loading not implemented
+17:49:08:891437 | error    | [RUN] Material Loading not implemented
+17:49:08:891565 | error    | [RUN] Model Loading not implemented
+17:49:08:893392 | error    |  PlayViewport rendering not implemented
+17:49:08:908805 | error    | [RUN] Mesh Loading not implemented
+17:49:08:912168 | error    | [RUN] Material Loading not implemented
+17:49:08:912453 | error    | [RUN] Model Loading not implemented
+17:49:08:915276 | error    |  PlayViewport rendering not implemented
+17:49:08:926304 | error    | [RUN] Mesh Loading not implemented
+17:49:08:927600 | error    | [RUN] Material Loading not implemented
+17:49:08:928110 | error    | [RUN] Model Loading not implemented
+17:49:08:930278 | error    |  PlayViewport rendering not implemented
+17:49:08:941617 | error    | [RUN] Mesh Loading not implemented
+17:49:08:941978 | error    | [RUN] Material Loading not implemented
+17:49:08:942224 | error    | [RUN] Model Loading not implemented
+17:49:08:943952 | error    |  PlayViewport rendering not implemented
+17:49:08:957935 | error    | [RUN] Mesh Loading not implemented
+17:49:08:958280 | error    | [RUN] Material Loading not implemented
+17:49:08:958482 | error    | [RUN] Model Loading not implemented
+17:49:08:960220 | error    |  PlayViewport rendering not implemented
+17:49:08:975326 | error    | [RUN] Mesh Loading not implemented
+17:49:08:975620 | error    | [RUN] Material Loading not implemented
+17:49:08:975852 | error    | [RUN] Model Loading not implemented
+17:49:08:977538 | error    |  PlayViewport rendering not implemented
+17:49:08:991276 | error    | [RUN] Mesh Loading not implemented
+17:49:08:991698 | error    | [RUN] Material Loading not implemented
+17:49:08:991870 | error    | [RUN] Model Loading not implemented
+17:49:08:993711 | error    |  PlayViewport rendering not implemented
+17:49:09:007911 | error    | [RUN] Mesh Loading not implemented
+17:49:09:008080 | error    | [RUN] Material Loading not implemented
+17:49:09:008249 | error    | [RUN] Model Loading not implemented
+17:49:09:009951 | error    |  PlayViewport rendering not implemented
+17:49:09:024568 | error    | [RUN] Mesh Loading not implemented
+17:49:09:024811 | error    | [RUN] Material Loading not implemented
+17:49:09:025021 | error    | [RUN] Model Loading not implemented
+17:49:09:026938 | error    |  PlayViewport rendering not implemented
+17:49:09:041329 | error    | [RUN] Mesh Loading not implemented
+17:49:09:041542 | error    | [RUN] Material Loading not implemented
+17:49:09:041708 | error    | [RUN] Model Loading not implemented
+17:49:09:043533 | error    |  PlayViewport rendering not implemented
+17:49:09:057837 | error    | [RUN] Mesh Loading not implemented
+17:49:09:058365 | error    | [RUN] Material Loading not implemented
+17:49:09:058543 | error    | [RUN] Model Loading not implemented
+17:49:09:060232 | error    |  PlayViewport rendering not implemented
+17:49:09:074641 | error    | [RUN] Mesh Loading not implemented
+17:49:09:074854 | error    | [RUN] Material Loading not implemented
+17:49:09:075182 | error    | [RUN] Model Loading not implemented
+17:49:09:077096 | error    |  PlayViewport rendering not implemented
+17:49:09:091870 | error    | [RUN] Mesh Loading not implemented
+17:49:09:092074 | error    | [RUN] Material Loading not implemented
+17:49:09:092302 | error    | [RUN] Model Loading not implemented
+17:49:09:094183 | error    |  PlayViewport rendering not implemented
+17:49:09:123048 | error    | [RUN] Mesh Loading not implemented
+17:49:09:123697 | error    | [RUN] Material Loading not implemented
+17:49:09:124304 | error    | [RUN] Model Loading not implemented
+17:49:09:129143 | error    |  PlayViewport rendering not implemented
+17:49:09:148456 | error    | [RUN] Mesh Loading not implemented
+17:49:09:149424 | error    | [RUN] Material Loading not implemented
+17:49:09:149992 | error    | [RUN] Model Loading not implemented
+17:49:09:151969 | error    |  PlayViewport rendering not implemented
+17:49:09:158773 | error    | [RUN] Mesh Loading not implemented
+17:49:09:173922 | error    | [RUN] Material Loading not implemented
+17:49:09:174215 | error    | [RUN] Model Loading not implemented
+17:49:09:176037 | error    |  PlayViewport rendering not implemented
+17:49:09:183885 | error    | [RUN] Mesh Loading not implemented
+17:49:09:184073 | error    | [RUN] Material Loading not implemented
+17:49:09:184242 | error    | [RUN] Model Loading not implemented
+17:49:09:185984 | error    |  PlayViewport rendering not implemented
+17:49:09:187012 | error    | [RUN] Mesh Loading not implemented
+17:49:09:187192 | error    | [RUN] Material Loading not implemented
+17:49:09:187355 | error    | [RUN] Model Loading not implemented
+17:49:09:188920 | error    |  PlayViewport rendering not implemented
+17:49:09:192409 | error    | [RUN] Mesh Loading not implemented
+17:49:09:194848 | error    | [RUN] Material Loading not implemented
+17:49:09:199803 | error    | [RUN] Model Loading not implemented
+17:49:09:201832 | error    |  PlayViewport rendering not implemented
+17:49:09:217597 | error    | [RUN] Mesh Loading not implemented
+17:49:09:217778 | error    | [RUN] Material Loading not implemented
+17:49:09:217947 | error    | [RUN] Model Loading not implemented
+17:49:09:219592 | error    |  PlayViewport rendering not implemented
+17:49:09:224983 | error    | [RUN] Mesh Loading not implemented
+17:49:09:225162 | error    | [RUN] Material Loading not implemented
+17:49:09:225313 | error    | [RUN] Model Loading not implemented
+17:49:09:227037 | error    |  PlayViewport rendering not implemented
+17:49:09:241923 | error    | [RUN] Mesh Loading not implemented
+17:49:09:242022 | error    | [RUN] Material Loading not implemented
+17:49:09:242128 | error    | [RUN] Model Loading not implemented
+17:49:09:243876 | error    |  PlayViewport rendering not implemented
+17:49:09:258250 | error    | [RUN] Mesh Loading not implemented
+17:49:09:258342 | error    | [RUN] Material Loading not implemented
+17:49:09:258466 | error    | [RUN] Model Loading not implemented
+17:49:09:260109 | error    |  PlayViewport rendering not implemented
+17:49:09:275149 | error    | [RUN] Mesh Loading not implemented
+17:49:09:275332 | error    | [RUN] Material Loading not implemented
+17:49:09:275498 | error    | [RUN] Model Loading not implemented
+17:49:09:277385 | error    |  PlayViewport rendering not implemented
+17:49:09:291941 | error    | [RUN] Mesh Loading not implemented
+17:49:09:292100 | error    | [RUN] Material Loading not implemented
+17:49:09:292243 | error    | [RUN] Model Loading not implemented
+17:49:09:294285 | error    |  PlayViewport rendering not implemented
+17:49:09:308609 | error    | [RUN] Mesh Loading not implemented
+17:49:09:308740 | error    | [RUN] Material Loading not implemented
+17:49:09:308850 | error    | [RUN] Model Loading not implemented
+17:49:09:310847 | error    |  PlayViewport rendering not implemented
+17:49:09:325519 | error    | [RUN] Mesh Loading not implemented
+17:49:09:325657 | error    | [RUN] Material Loading not implemented
+17:49:09:325757 | error    | [RUN] Model Loading not implemented
+17:49:09:327429 | error    |  PlayViewport rendering not implemented
+17:49:09:346051 | error    | [RUN] Mesh Loading not implemented
+17:49:09:346926 | error    | [RUN] Material Loading not implemented
+17:49:09:348895 | error    | [RUN] Model Loading not implemented
+17:49:09:353171 | error    |  PlayViewport rendering not implemented
+17:49:09:361720 | error    | [RUN] Mesh Loading not implemented
+17:49:09:363307 | error    | [RUN] Material Loading not implemented
+17:49:09:364730 | error    | [RUN] Model Loading not implemented
+17:49:09:368463 | error    |  PlayViewport rendering not implemented
+17:49:09:378115 | error    | [RUN] Mesh Loading not implemented
+17:49:09:380165 | error    | [RUN] Material Loading not implemented
+17:49:09:382480 | error    | [RUN] Model Loading not implemented
+17:49:09:386216 | error    |  PlayViewport rendering not implemented
+17:49:09:393330 | error    | [RUN] Mesh Loading not implemented
+17:49:09:394694 | error    | [RUN] Material Loading not implemented
+17:49:09:396872 | error    | [RUN] Model Loading not implemented
+17:49:09:400169 | error    |  PlayViewport rendering not implemented
+17:49:09:411609 | error    | [RUN] Mesh Loading not implemented
+17:49:09:413618 | error    | [RUN] Material Loading not implemented
+17:49:09:415137 | error    | [RUN] Model Loading not implemented
+17:49:09:418028 | error    |  PlayViewport rendering not implemented
+17:49:09:424794 | error    | [RUN] Mesh Loading not implemented
+17:49:09:424906 | error    | [RUN] Material Loading not implemented
+17:49:09:424988 | error    | [RUN] Model Loading not implemented
+17:49:09:426566 | error    |  PlayViewport rendering not implemented
+17:49:09:441429 | error    | [RUN] Mesh Loading not implemented
+17:49:09:441534 | error    | [RUN] Material Loading not implemented
+17:49:09:441619 | error    | [RUN] Model Loading not implemented
+17:49:09:443321 | error    |  PlayViewport rendering not implemented
+17:49:09:461878 | error    | [RUN] Mesh Loading not implemented
+17:49:09:461973 | error    | [RUN] Material Loading not implemented
+17:49:09:462049 | error    | [RUN] Model Loading not implemented
+17:49:09:463988 | error    |  PlayViewport rendering not implemented
+17:49:09:475276 | error    | [RUN] Mesh Loading not implemented
+17:49:09:476013 | error    | [RUN] Material Loading not implemented
+17:49:09:476207 | error    | [RUN] Model Loading not implemented
+17:49:09:478121 | error    |  PlayViewport rendering not implemented
+17:49:09:492407 | error    | [RUN] Mesh Loading not implemented
+17:49:09:492802 | error    | [RUN] Material Loading not implemented
+17:49:09:493046 | error    | [RUN] Model Loading not implemented
+17:49:09:495855 | error    |  PlayViewport rendering not implemented
+17:49:09:509068 | error    | [RUN] Mesh Loading not implemented
+17:49:09:509356 | error    | [RUN] Material Loading not implemented
+17:49:09:509616 | error    | [RUN] Model Loading not implemented
+17:49:09:511649 | error    |  PlayViewport rendering not implemented
+17:49:09:526103 | error    | [RUN] Mesh Loading not implemented
+17:49:09:526270 | error    | [RUN] Material Loading not implemented
+17:49:09:526413 | error    | [RUN] Model Loading not implemented
+17:49:09:528102 | error    |  PlayViewport rendering not implemented
+17:49:09:541602 | error    | [RUN] Mesh Loading not implemented
+17:49:09:541910 | error    | [RUN] Material Loading not implemented
+17:49:09:542114 | error    | [RUN] Model Loading not implemented
+17:49:09:543903 | error    |  PlayViewport rendering not implemented
+17:49:09:560362 | error    | [RUN] Mesh Loading not implemented
+17:49:09:560865 | error    | [RUN] Material Loading not implemented
+17:49:09:561430 | error    | [RUN] Model Loading not implemented
+17:49:09:568966 | error    |  PlayViewport rendering not implemented
+17:49:09:606056 | error    | [RUN] Mesh Loading not implemented
+17:49:09:606642 | error    | [RUN] Material Loading not implemented
+17:49:09:606824 | error    | [RUN] Model Loading not implemented
+17:49:09:616712 | error    |  PlayViewport rendering not implemented
+17:49:09:640529 | error    | [RUN] Mesh Loading not implemented
+17:49:09:640981 | error    | [RUN] Material Loading not implemented
+17:49:09:641171 | error    | [RUN] Model Loading not implemented
+17:49:09:642909 | error    |  PlayViewport rendering not implemented
+17:49:09:644058 | error    | [RUN] Mesh Loading not implemented
+17:49:09:644235 | error    | [RUN] Material Loading not implemented
+17:49:09:644376 | error    | [RUN] Model Loading not implemented
+17:49:09:645814 | error    |  PlayViewport rendering not implemented
+17:49:09:646893 | error    | [RUN] Mesh Loading not implemented
+17:49:09:647461 | error    | [RUN] Material Loading not implemented
+17:49:09:647698 | error    | [RUN] Model Loading not implemented
+17:49:09:649885 | error    |  PlayViewport rendering not implemented
+17:49:09:651010 | error    | [RUN] Mesh Loading not implemented
+17:49:09:651180 | error    | [RUN] Material Loading not implemented
+17:49:09:651377 | error    | [RUN] Model Loading not implemented
+17:49:09:652854 | error    |  PlayViewport rendering not implemented
+17:49:09:666717 | error    | [RUN] Mesh Loading not implemented
+17:49:09:671581 | error    | [RUN] Material Loading not implemented
+17:49:09:671884 | error    | [RUN] Model Loading not implemented
+17:49:09:676230 | error    |  PlayViewport rendering not implemented
+17:49:09:686252 | error    | [RUN] Mesh Loading not implemented
+17:49:09:689930 | error    | [RUN] Material Loading not implemented
+17:49:09:690076 | error    | [RUN] Model Loading not implemented
+17:49:09:692087 | error    |  PlayViewport rendering not implemented
+17:49:09:708517 | error    | [RUN] Mesh Loading not implemented
+17:49:09:708701 | error    | [RUN] Material Loading not implemented
+17:49:09:708880 | error    | [RUN] Model Loading not implemented
+17:49:09:710671 | error    |  PlayViewport rendering not implemented
+17:49:09:712941 | error    | [RUN] Mesh Loading not implemented
+17:49:09:713135 | error    | [RUN] Material Loading not implemented
+17:49:09:713323 | error    | [RUN] Model Loading not implemented
+17:49:09:715160 | error    |  PlayViewport rendering not implemented
+17:49:09:725549 | error    | [RUN] Mesh Loading not implemented
+17:49:09:726772 | error    | [RUN] Material Loading not implemented
+17:49:09:726947 | error    | [RUN] Model Loading not implemented
+17:49:09:729678 | error    |  PlayViewport rendering not implemented
+17:49:09:742073 | error    | [RUN] Mesh Loading not implemented
+17:49:09:742342 | error    | [RUN] Material Loading not implemented
+17:49:09:742578 | error    | [RUN] Model Loading not implemented
+17:49:09:744446 | error    |  PlayViewport rendering not implemented
+17:49:09:759915 | error    | [RUN] Mesh Loading not implemented
+17:49:09:760648 | error    | [RUN] Material Loading not implemented
+17:49:09:762378 | error    | [RUN] Model Loading not implemented
+17:49:09:767125 | error    |  PlayViewport rendering not implemented
+17:49:09:775272 | error    | [RUN] Mesh Loading not implemented
+17:49:09:775591 | error    | [RUN] Material Loading not implemented
+17:49:09:775897 | error    | [RUN] Model Loading not implemented
+17:49:09:778446 | error    |  PlayViewport rendering not implemented
+17:49:09:791176 | error    | [RUN] Mesh Loading not implemented
+17:49:09:791351 | error    | [RUN] Material Loading not implemented
+17:49:09:791497 | error    | [RUN] Model Loading not implemented
+17:49:09:793580 | error    |  PlayViewport rendering not implemented
+17:49:09:807971 | error    | [RUN] Mesh Loading not implemented
+17:49:09:808203 | error    | [RUN] Material Loading not implemented
+17:49:09:808472 | error    | [RUN] Model Loading not implemented
+17:49:09:810363 | error    |  PlayViewport rendering not implemented
+17:49:09:824579 | error    | [RUN] Mesh Loading not implemented
+17:49:09:824813 | error    | [RUN] Material Loading not implemented
+17:49:09:825061 | error    | [RUN] Model Loading not implemented
+17:49:09:826885 | error    |  PlayViewport rendering not implemented
+17:49:09:842074 | error    | [RUN] Mesh Loading not implemented
+17:49:09:842356 | error    | [RUN] Material Loading not implemented
+17:49:09:842533 | error    | [RUN] Model Loading not implemented
+17:49:09:844356 | error    |  PlayViewport rendering not implemented
+17:49:09:858452 | error    | [RUN] Mesh Loading not implemented
+17:49:09:858657 | error    | [RUN] Material Loading not implemented
+17:49:09:858847 | error    | [RUN] Model Loading not implemented
+17:49:09:860806 | error    |  PlayViewport rendering not implemented
+17:49:09:875409 | error    | [RUN] Mesh Loading not implemented
+17:49:09:875692 | error    | [RUN] Material Loading not implemented
+17:49:09:875935 | error    | [RUN] Model Loading not implemented
+17:49:09:878438 | error    |  PlayViewport rendering not implemented
+17:49:09:892511 | error    | [RUN] Mesh Loading not implemented
+17:49:09:892654 | error    | [RUN] Material Loading not implemented
+17:49:09:892819 | error    | [RUN] Model Loading not implemented
+17:49:09:895046 | error    |  PlayViewport rendering not implemented
+17:49:09:908576 | error    | [RUN] Mesh Loading not implemented
+17:49:09:908752 | error    | [RUN] Material Loading not implemented
+17:49:09:908871 | error    | [RUN] Model Loading not implemented
+17:49:09:910942 | error    |  PlayViewport rendering not implemented
+17:49:09:924907 | error    | [RUN] Mesh Loading not implemented
+17:49:09:924996 | error    | [RUN] Material Loading not implemented
+17:49:09:925076 | error    | [RUN] Model Loading not implemented
+17:49:09:926779 | error    |  PlayViewport rendering not implemented
+17:49:09:941979 | error    | [RUN] Mesh Loading not implemented
+17:49:09:942131 | error    | [RUN] Material Loading not implemented
+17:49:09:942260 | error    | [RUN] Model Loading not implemented
+17:49:09:944748 | error    |  PlayViewport rendering not implemented
+17:49:09:958183 | error    | [RUN] Mesh Loading not implemented
+17:49:09:958468 | error    | [RUN] Material Loading not implemented
+17:49:09:958689 | error    | [RUN] Model Loading not implemented
+17:49:09:960907 | error    |  PlayViewport rendering not implemented
+17:49:09:974940 | error    | [RUN] Mesh Loading not implemented
+17:49:09:975212 | error    | [RUN] Material Loading not implemented
+17:49:09:975349 | error    | [RUN] Model Loading not implemented
+17:49:09:978129 | error    |  PlayViewport rendering not implemented
+17:49:09:991229 | error    | [RUN] Mesh Loading not implemented
+17:49:09:991316 | error    | [RUN] Material Loading not implemented
+17:49:09:991456 | error    | [RUN] Model Loading not implemented
+17:49:09:993318 | error    |  PlayViewport rendering not implemented
+17:49:10:008295 | error    | [RUN] Mesh Loading not implemented
+17:49:10:009135 | error    | [RUN] Material Loading not implemented
+17:49:10:009721 | error    | [RUN] Model Loading not implemented
+17:49:10:012731 | error    |  PlayViewport rendering not implemented
+17:49:10:024682 | error    | [RUN] Mesh Loading not implemented
+17:49:10:024916 | error    | [RUN] Material Loading not implemented
+17:49:10:025122 | error    | [RUN] Model Loading not implemented
+17:49:10:027004 | error    |  PlayViewport rendering not implemented
+17:49:10:041345 | error    | [RUN] Mesh Loading not implemented
+17:49:10:041680 | error    | [RUN] Material Loading not implemented
+17:49:10:041929 | error    | [RUN] Model Loading not implemented
+17:49:10:043780 | error    |  PlayViewport rendering not implemented
+17:49:10:057908 | error    | [RUN] Mesh Loading not implemented
+17:49:10:058163 | error    | [RUN] Material Loading not implemented
+17:49:10:058475 | error    | [RUN] Model Loading not implemented
+17:49:10:060206 | error    |  PlayViewport rendering not implemented
+17:49:10:074920 | error    | [RUN] Mesh Loading not implemented
+17:49:10:075172 | error    | [RUN] Material Loading not implemented
+17:49:10:075327 | error    | [RUN] Model Loading not implemented
+17:49:10:077006 | error    |  PlayViewport rendering not implemented
+17:49:10:091267 | error    | [RUN] Mesh Loading not implemented
+17:49:10:091469 | error    | [RUN] Material Loading not implemented
+17:49:10:091661 | error    | [RUN] Model Loading not implemented
+17:49:10:093472 | error    |  PlayViewport rendering not implemented
+17:49:10:107893 | error    | [RUN] Mesh Loading not implemented
+17:49:10:108034 | error    | [RUN] Material Loading not implemented
+17:49:10:108150 | error    | [RUN] Model Loading not implemented
+17:49:10:110164 | error    |  PlayViewport rendering not implemented
+17:49:10:124563 | error    | [RUN] Mesh Loading not implemented
+17:49:10:124667 | error    | [RUN] Material Loading not implemented
+17:49:10:124759 | error    | [RUN] Model Loading not implemented
+17:49:10:126832 | error    |  PlayViewport rendering not implemented
+17:49:10:141202 | error    | [RUN] Mesh Loading not implemented
+17:49:10:141315 | error    | [RUN] Material Loading not implemented
+17:49:10:141476 | error    | [RUN] Model Loading not implemented
+17:49:10:143749 | error    |  PlayViewport rendering not implemented
+17:49:10:157983 | error    | [RUN] Mesh Loading not implemented
+17:49:10:158544 | error    | [RUN] Material Loading not implemented
+17:49:10:159023 | error    | [RUN] Model Loading not implemented
+17:49:10:160816 | error    |  PlayViewport rendering not implemented
+17:49:10:174670 | error    | [RUN] Mesh Loading not implemented
+17:49:10:174809 | error    | [RUN] Material Loading not implemented
+17:49:10:174932 | error    | [RUN] Model Loading not implemented
+17:49:10:176821 | error    |  PlayViewport rendering not implemented
+17:49:10:191289 | error    | [RUN] Mesh Loading not implemented
+17:49:10:191578 | error    | [RUN] Material Loading not implemented
+17:49:10:191712 | error    | [RUN] Model Loading not implemented
+17:49:10:193729 | error    |  PlayViewport rendering not implemented
+17:49:10:208112 | error    | [RUN] Mesh Loading not implemented
+17:49:10:208269 | error    | [RUN] Material Loading not implemented
+17:49:10:208382 | error    | [RUN] Model Loading not implemented
+17:49:10:210180 | error    |  PlayViewport rendering not implemented
+17:49:10:224704 | error    | [RUN] Mesh Loading not implemented
+17:49:10:225042 | error    | [RUN] Material Loading not implemented
+17:49:10:225319 | error    | [RUN] Model Loading not implemented
+17:49:10:227673 | error    |  PlayViewport rendering not implemented
+17:49:10:241800 | error    | [RUN] Mesh Loading not implemented
+17:49:10:242156 | error    | [RUN] Material Loading not implemented
+17:49:10:242402 | error    | [RUN] Model Loading not implemented
+17:49:10:245509 | error    |  PlayViewport rendering not implemented
+17:49:10:258833 | error    | [RUN] Mesh Loading not implemented
+17:49:10:259376 | error    | [RUN] Material Loading not implemented
+17:49:10:259760 | error    | [RUN] Model Loading not implemented
+17:49:10:262785 | error    |  PlayViewport rendering not implemented
+17:49:10:274982 | error    | [RUN] Mesh Loading not implemented
+17:49:10:275219 | error    | [RUN] Material Loading not implemented
+17:49:10:275474 | error    | [RUN] Model Loading not implemented
+17:49:10:278066 | error    |  PlayViewport rendering not implemented
+17:49:10:291539 | error    | [RUN] Mesh Loading not implemented
+17:49:10:291890 | error    | [RUN] Material Loading not implemented
+17:49:10:292146 | error    | [RUN] Model Loading not implemented
+17:49:10:295233 | error    |  PlayViewport rendering not implemented
+17:49:10:308484 | error    | [RUN] Mesh Loading not implemented
+17:49:10:308743 | error    | [RUN] Material Loading not implemented
+17:49:10:308895 | error    | [RUN] Model Loading not implemented
+17:49:10:311314 | error    |  PlayViewport rendering not implemented
+17:49:10:327272 | error    | [RUN] Mesh Loading not implemented
+17:49:10:327723 | error    | [RUN] Material Loading not implemented
+17:49:10:328717 | error    | [RUN] Model Loading not implemented
+17:49:10:331350 | error    |  PlayViewport rendering not implemented
+17:49:10:341326 | error    | [RUN] Mesh Loading not implemented
+17:49:10:341486 | error    | [RUN] Material Loading not implemented
+17:49:10:341646 | error    | [RUN] Model Loading not implemented
+17:49:10:343441 | error    |  PlayViewport rendering not implemented
+17:49:10:357859 | error    | [RUN] Mesh Loading not implemented
+17:49:10:357951 | error    | [RUN] Material Loading not implemented
+17:49:10:358028 | error    | [RUN] Model Loading not implemented
+17:49:10:359703 | error    |  PlayViewport rendering not implemented
+17:49:10:375100 | error    | [RUN] Mesh Loading not implemented
+17:49:10:375256 | error    | [RUN] Material Loading not implemented
+17:49:10:375363 | error    | [RUN] Model Loading not implemented
+17:49:10:377494 | error    |  PlayViewport rendering not implemented
+17:49:10:391114 | error    | [RUN] Mesh Loading not implemented
+17:49:10:391231 | error    | [RUN] Material Loading not implemented
+17:49:10:391359 | error    | [RUN] Model Loading not implemented
+17:49:10:392997 | error    |  PlayViewport rendering not implemented
+17:49:10:410498 | error    | [RUN] Mesh Loading not implemented
+17:49:10:410864 | error    | [RUN] Material Loading not implemented
+17:49:10:411711 | error    | [RUN] Model Loading not implemented
+17:49:10:414472 | error    |  PlayViewport rendering not implemented
+17:49:10:424664 | error    | [RUN] Mesh Loading not implemented
+17:49:10:426649 | error    | [RUN] Material Loading not implemented
+17:49:10:426985 | error    | [RUN] Model Loading not implemented
+17:49:10:428871 | error    |  PlayViewport rendering not implemented
+17:49:10:441387 | error    | [RUN] Mesh Loading not implemented
+17:49:10:441584 | error    | [RUN] Material Loading not implemented
+17:49:10:441757 | error    | [RUN] Model Loading not implemented
+17:49:10:443528 | error    |  PlayViewport rendering not implemented
+17:49:10:458580 | error    | [RUN] Mesh Loading not implemented
+17:49:10:458923 | error    | [RUN] Material Loading not implemented
+17:49:10:459154 | error    | [RUN] Model Loading not implemented
+17:49:10:461400 | error    |  PlayViewport rendering not implemented
+17:49:10:474715 | error    | [RUN] Mesh Loading not implemented
+17:49:10:475069 | error    | [RUN] Material Loading not implemented
+17:49:10:475355 | error    | [RUN] Model Loading not implemented
+17:49:10:478345 | error    |  PlayViewport rendering not implemented
+17:49:10:492035 | error    | [RUN] Mesh Loading not implemented
+17:49:10:492332 | error    | [RUN] Material Loading not implemented
+17:49:10:492571 | error    | [RUN] Model Loading not implemented
+17:49:10:495458 | error    |  PlayViewport rendering not implemented
+17:49:10:508247 | error    | [RUN] Mesh Loading not implemented
+17:49:10:508543 | error    | [RUN] Material Loading not implemented
+17:49:10:508780 | error    | [RUN] Model Loading not implemented
+17:49:10:511906 | error    |  PlayViewport rendering not implemented
+17:49:10:528748 | error    | [RUN] Mesh Loading not implemented
+17:49:10:529124 | error    | [RUN] Material Loading not implemented
+17:49:10:530240 | error    | [RUN] Model Loading not implemented
+17:49:10:533830 | error    |  PlayViewport rendering not implemented
+17:49:10:541411 | error    | [RUN] Mesh Loading not implemented
+17:49:10:542122 | error    | [RUN] Material Loading not implemented
+17:49:10:542230 | error    | [RUN] Model Loading not implemented
+17:49:10:544326 | error    |  PlayViewport rendering not implemented
+17:49:10:558182 | error    | [RUN] Mesh Loading not implemented
+17:49:10:558598 | error    | [RUN] Material Loading not implemented
+17:49:10:558850 | error    | [RUN] Model Loading not implemented
+17:49:10:561089 | error    |  PlayViewport rendering not implemented
+17:49:10:574938 | error    | [RUN] Mesh Loading not implemented
+17:49:10:575224 | error    | [RUN] Material Loading not implemented
+17:49:10:575543 | error    | [RUN] Model Loading not implemented
+17:49:10:578763 | error    |  PlayViewport rendering not implemented
+17:49:10:592014 | error    | [RUN] Mesh Loading not implemented
+17:49:10:592620 | error    | [RUN] Material Loading not implemented
+17:49:10:592918 | error    | [RUN] Model Loading not implemented
+17:49:10:596737 | error    |  PlayViewport rendering not implemented
+17:49:10:609128 | error    | [RUN] Mesh Loading not implemented
+17:49:10:609461 | error    | [RUN] Material Loading not implemented
+17:49:10:609763 | error    | [RUN] Model Loading not implemented
+17:49:10:613469 | error    |  PlayViewport rendering not implemented
+17:49:10:624998 | error    | [RUN] Mesh Loading not implemented
+17:49:10:625408 | error    | [RUN] Material Loading not implemented
+17:49:10:625714 | error    | [RUN] Model Loading not implemented
+17:49:10:629094 | error    |  PlayViewport rendering not implemented
+17:49:10:641604 | error    | [RUN] Mesh Loading not implemented
+17:49:10:641771 | error    | [RUN] Material Loading not implemented
+17:49:10:641892 | error    | [RUN] Model Loading not implemented
+17:49:10:644333 | error    |  PlayViewport rendering not implemented
+17:49:10:657913 | error    | [RUN] Mesh Loading not implemented
+17:49:10:658037 | error    | [RUN] Material Loading not implemented
+17:49:10:658150 | error    | [RUN] Model Loading not implemented
+17:49:10:660600 | error    |  PlayViewport rendering not implemented
+17:49:10:674845 | error    | [RUN] Mesh Loading not implemented
+17:49:10:675076 | error    | [RUN] Material Loading not implemented
+17:49:10:675234 | error    | [RUN] Model Loading not implemented
+17:49:10:677731 | error    |  PlayViewport rendering not implemented
+17:49:10:691687 | error    | [RUN] Mesh Loading not implemented
+17:49:10:691917 | error    | [RUN] Material Loading not implemented
+17:49:10:692066 | error    | [RUN] Model Loading not implemented
+17:49:10:695022 | error    |  PlayViewport rendering not implemented
+17:49:10:708108 | error    | [RUN] Mesh Loading not implemented
+17:49:10:708321 | error    | [RUN] Material Loading not implemented
+17:49:10:708465 | error    | [RUN] Model Loading not implemented
+17:49:10:711128 | error    |  PlayViewport rendering not implemented
+17:49:10:724524 | error    | [RUN] Mesh Loading not implemented
+17:49:10:724619 | error    | [RUN] Material Loading not implemented
+17:49:10:724742 | error    | [RUN] Model Loading not implemented
+17:49:10:726409 | error    |  PlayViewport rendering not implemented
+17:49:10:741343 | error    | [RUN] Mesh Loading not implemented
+17:49:10:741568 | error    | [RUN] Material Loading not implemented
+17:49:10:741750 | error    | [RUN] Model Loading not implemented
+17:49:10:744050 | error    |  PlayViewport rendering not implemented
+17:49:10:757956 | error    | [RUN] Mesh Loading not implemented
+17:49:10:758154 | error    | [RUN] Material Loading not implemented
+17:49:10:758323 | error    | [RUN] Model Loading not implemented
+17:49:10:760099 | error    |  PlayViewport rendering not implemented
+17:49:10:774490 | error    | [RUN] Mesh Loading not implemented
+17:49:10:774622 | error    | [RUN] Material Loading not implemented
+17:49:10:774714 | error    | [RUN] Model Loading not implemented
+17:49:10:776584 | error    |  PlayViewport rendering not implemented
+17:49:10:791245 | error    | [RUN] Mesh Loading not implemented
+17:49:10:791427 | error    | [RUN] Material Loading not implemented
+17:49:10:791592 | error    | [RUN] Model Loading not implemented
+17:49:10:793381 | error    |  PlayViewport rendering not implemented
+17:49:10:807769 | error    | [RUN] Mesh Loading not implemented
+17:49:10:807865 | error    | [RUN] Material Loading not implemented
+17:49:10:807944 | error    | [RUN] Model Loading not implemented
+17:49:10:809834 | error    |  PlayViewport rendering not implemented
+17:49:10:825040 | error    | [RUN] Mesh Loading not implemented
+17:49:10:825203 | error    | [RUN] Material Loading not implemented
+17:49:10:825343 | error    | [RUN] Model Loading not implemented
+17:49:10:828039 | error    |  PlayViewport rendering not implemented
+17:49:10:841598 | error    | [RUN] Mesh Loading not implemented
+17:49:10:841883 | error    | [RUN] Material Loading not implemented
+17:49:10:842047 | error    | [RUN] Model Loading not implemented
+17:49:10:844658 | error    |  PlayViewport rendering not implemented
+17:49:10:858073 | error    | [RUN] Mesh Loading not implemented
+17:49:10:858206 | error    | [RUN] Material Loading not implemented
+17:49:10:858290 | error    | [RUN] Model Loading not implemented
+17:49:10:859977 | error    |  PlayViewport rendering not implemented
+17:49:10:874676 | error    | [RUN] Mesh Loading not implemented
+17:49:10:874864 | error    | [RUN] Material Loading not implemented
+17:49:10:875007 | error    | [RUN] Model Loading not implemented
+17:49:10:877117 | error    |  PlayViewport rendering not implemented
+17:49:10:891208 | error    | [RUN] Mesh Loading not implemented
+17:49:10:891325 | error    | [RUN] Material Loading not implemented
+17:49:10:891448 | error    | [RUN] Model Loading not implemented
+17:49:10:893449 | error    |  PlayViewport rendering not implemented
+17:49:10:908241 | error    | [RUN] Mesh Loading not implemented
+17:49:10:908401 | error    | [RUN] Material Loading not implemented
+17:49:10:908523 | error    | [RUN] Model Loading not implemented
+17:49:10:910993 | error    |  PlayViewport rendering not implemented
+17:49:10:924684 | error    | [RUN] Mesh Loading not implemented
+17:49:10:924836 | error    | [RUN] Material Loading not implemented
+17:49:10:924976 | error    | [RUN] Model Loading not implemented
+17:49:10:927803 | error    |  PlayViewport rendering not implemented
+17:49:10:941511 | error    | [RUN] Mesh Loading not implemented
+17:49:10:941730 | error    | [RUN] Material Loading not implemented
+17:49:10:941896 | error    | [RUN] Model Loading not implemented
+17:49:10:944884 | error    |  PlayViewport rendering not implemented
+17:49:10:958432 | error    | [RUN] Mesh Loading not implemented
+17:49:10:959701 | error    | [RUN] Material Loading not implemented
+17:49:10:960764 | error    | [RUN] Model Loading not implemented
+17:49:10:966052 | error    |  PlayViewport rendering not implemented
+17:49:10:975312 | error    | [RUN] Mesh Loading not implemented
+17:49:10:975587 | error    | [RUN] Material Loading not implemented
+17:49:10:975790 | error    | [RUN] Model Loading not implemented
+17:49:10:978669 | error    |  PlayViewport rendering not implemented
+17:49:10:991263 | error    | [RUN] Mesh Loading not implemented
+17:49:10:991390 | error    | [RUN] Material Loading not implemented
+17:49:10:991495 | error    | [RUN] Model Loading not implemented
+17:49:10:993804 | error    |  PlayViewport rendering not implemented
+17:49:11:007940 | error    | [RUN] Mesh Loading not implemented
+17:49:11:008112 | error    | [RUN] Material Loading not implemented
+17:49:11:008231 | error    | [RUN] Model Loading not implemented
+17:49:11:010330 | error    |  PlayViewport rendering not implemented
+17:49:11:024603 | error    | [RUN] Mesh Loading not implemented
+17:49:11:024976 | error    | [RUN] Material Loading not implemented
+17:49:11:025145 | error    | [RUN] Model Loading not implemented
+17:49:11:027263 | error    |  PlayViewport rendering not implemented
+17:49:11:041365 | error    | [RUN] Mesh Loading not implemented
+17:49:11:041520 | error    | [RUN] Material Loading not implemented
+17:49:11:041659 | error    | [RUN] Model Loading not implemented
+17:49:11:044526 | error    |  PlayViewport rendering not implemented
+17:49:11:058122 | error    | [RUN] Mesh Loading not implemented
+17:49:11:058444 | error    | [RUN] Material Loading not implemented
+17:49:11:058564 | error    | [RUN] Model Loading not implemented
+17:49:11:060983 | error    |  PlayViewport rendering not implemented
+17:49:11:074989 | error    | [RUN] Mesh Loading not implemented
+17:49:11:075126 | error    | [RUN] Material Loading not implemented
+17:49:11:075208 | error    | [RUN] Model Loading not implemented
+17:49:11:076955 | error    |  PlayViewport rendering not implemented
+17:49:11:091331 | error    | [RUN] Mesh Loading not implemented
+17:49:11:093860 | error    | [RUN] Material Loading not implemented
+17:49:11:094772 | error    | [RUN] Model Loading not implemented
+17:49:11:098951 | error    |  PlayViewport rendering not implemented
+17:49:11:113867 | error    | [RUN] Mesh Loading not implemented
+17:49:11:113967 | error    | [RUN] Material Loading not implemented
+17:49:11:114085 | error    | [RUN] Model Loading not implemented
+17:49:11:116548 | error    |  PlayViewport rendering not implemented
+17:49:11:124448 | error    | [RUN] Mesh Loading not implemented
+17:49:11:124654 | error    | [RUN] Material Loading not implemented
+17:49:11:124811 | error    | [RUN] Model Loading not implemented
+17:49:11:126778 | error    |  PlayViewport rendering not implemented
+17:49:11:141175 | error    | [RUN] Mesh Loading not implemented
+17:49:11:141379 | error    | [RUN] Material Loading not implemented
+17:49:11:141505 | error    | [RUN] Model Loading not implemented
+17:49:11:143758 | error    |  PlayViewport rendering not implemented
+17:49:11:157930 | error    | [RUN] Mesh Loading not implemented
+17:49:11:158066 | error    | [RUN] Material Loading not implemented
+17:49:11:158236 | error    | [RUN] Model Loading not implemented
+17:49:11:160518 | error    |  PlayViewport rendering not implemented
+17:49:11:174609 | error    | [RUN] Mesh Loading not implemented
+17:49:11:174741 | error    | [RUN] Material Loading not implemented
+17:49:11:174859 | error    | [RUN] Model Loading not implemented
+17:49:11:177175 | error    |  PlayViewport rendering not implemented
+17:49:11:191184 | error    | [RUN] Mesh Loading not implemented
+17:49:11:191321 | error    | [RUN] Material Loading not implemented
+17:49:11:191409 | error    | [RUN] Model Loading not implemented
+17:49:11:193537 | error    |  PlayViewport rendering not implemented
+17:49:11:208063 | error    | [RUN] Mesh Loading not implemented
+17:49:11:208180 | error    | [RUN] Material Loading not implemented
+17:49:11:208257 | error    | [RUN] Model Loading not implemented
+17:49:11:209873 | error    |  PlayViewport rendering not implemented
+17:49:11:224412 | error    | [RUN] Mesh Loading not implemented
+17:49:11:224545 | error    | [RUN] Material Loading not implemented
+17:49:11:224644 | error    | [RUN] Model Loading not implemented
+17:49:11:226424 | error    |  PlayViewport rendering not implemented
+17:49:11:334200 | info     | [RUN] Window Close Event
+17:49:11:334960 | error    | [RUN] Mesh Loading not implemented
+17:49:11:335143 | error    | [RUN] Material Loading not implemented
+17:49:11:335295 | error    | [RUN] Model Loading not implemented
+17:49:11:337406 | error    |  PlayViewport rendering not implemented
+17:49:11:339017 | info     | [SHUTDOWN] Profiler session 'Shutdown' started.
+17:49:11:340931 | info     | [SHUTDOWN] Profiler session 'Shutdown' closed.

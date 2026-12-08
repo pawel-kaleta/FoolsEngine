@@ -6,16 +6,12 @@ namespace fe
 {
 	EditorCameraController::EditorCameraController(float width, float hight)
 	{
-		FE_PROFILER_FUNC();
-
 		m_Camera.SetViewportSize((uint32_t)width, (uint32_t)hight);
 		m_Transform.Shift.z = 2.0f;
 	}
 
 	void EditorCameraController::OnUpdate()
 	{
-		FE_PROFILER_FUNC();
-
 		if (Application::Get().m_ImGuiLayer->BlockEvents)
 			return;
 

@@ -2,6 +2,7 @@
 
 #include "FoolsEngine/Foundation/Utils/Core.h"
 #include "FoolsEngine/Foundation/Context/Pile.h"
+#include "FoolsEngine/Foundation/Context/Context.h"
 #include "FoolsEngine/Foundation/Allocators/Allocator.h"
 
 #include "FoolsEngine/Application/Project.h"

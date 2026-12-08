@@ -4,7 +4,7 @@
 
 namespace fe
 {
-	Toolbar::Toolbar()
+	void Toolbar::Create()
 	{
 		FE_PROFILER_FUNC();
 		ContextScope::Log::FE scope("Toolbar"_FE);

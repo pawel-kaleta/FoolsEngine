@@ -12,7 +12,7 @@ namespace fe
 	class ContentBrowser
 	{
 	public:
-		ContentBrowser();
+		void Create();
 		void OnImGuiRender();
 
 

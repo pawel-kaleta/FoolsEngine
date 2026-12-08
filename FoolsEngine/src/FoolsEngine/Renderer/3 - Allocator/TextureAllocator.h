@@ -45,9 +45,10 @@ namespace fe::Render
 
 		bool CreateTexture(const AssetUser& textureUser)
 		{
+			FE_PROFILER_FUNC();
+
 			auto& core = textureUser.Get<Texture2D::Core>();
 			UInt footprint_estimate = core.GetSourceSize();
-
 
 			if (mTexturesCount + 1 > mTexturesCountBudget)
 			{
