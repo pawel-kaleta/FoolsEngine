@@ -88,7 +88,7 @@ namespace fe
 			ContextScope::Log::FE scope("QuadsStream"_FE);
 
 			sQuadsStream = Render::GAPI::CreateDownStream();
-			Render::GAPI::AllocateDownStream(sQuadsStream, ConstLimits::QuadsInBatch * 2);
+			Render::GAPI::AllocateDownStream(sQuadsStream, ConstLimits::QuadsInBatch * 3); // ?? 3 not 2 because we are running too fast for now and gpu cant keep up (vsync on works with 2, potencially increasing batch size too)
 			Context->Log.FE.Info("QuadsStream created"_FE);
 		}
 

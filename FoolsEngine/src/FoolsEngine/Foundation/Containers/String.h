@@ -1,6 +1,7 @@
 #pragma once
 
 #include "FoolsEngine/Foundation/DataTypes.h"
+#include "FoolsEngine/Foundation/Utils/TypeSetup.h"
 
 #include <cstring>
 
@@ -34,6 +35,8 @@ namespace fe
 		}
 
 		inline String GetString();
+
+		FE_TYPE_SETUP(CString);
 	};
 
 	struct String
@@ -68,6 +71,10 @@ namespace fe
 			Data = (char8_t*)string;
 			Count = lengthWithNull-1;
 		}
+
+		FE_TYPE_SETUP(String);
+
+		auto* Test() { return this; }
 	};
 
 	inline String operator""_FE(const char* str, std::size_t size)

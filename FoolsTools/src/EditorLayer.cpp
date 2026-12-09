@@ -384,8 +384,8 @@ namespace fe
 			bool deserialization_result = SceneSerializerYAML::DeserializeFromString(scene_user, m_SceneBackup);
 			FE_CORE_ASSERT(deserialization_result, "Scene recovery after play stop failed.");
 		}
-		FE_CORE_ASSERT(false, "Not implemented"); // dealloc backup
-		//m_SceneBackup.clear();
+		Context->Alloc.Output->Deallocate(m_SceneBackup.Cast<Splice<char>>());
+		m_SceneBackup.Init();
 
 		m_Viewports.PlayViewport.OnScenePlayStop();
 	}

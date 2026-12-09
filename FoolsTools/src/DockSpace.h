@@ -6,7 +6,7 @@ namespace fe
 {
 	namespace DockSpace
 	{
-		static bool m_FullscreenOpt = true;
+		const static bool m_FullscreenOpt = true;
 
 		void BeginDockSpace()
 		{

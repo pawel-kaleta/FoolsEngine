@@ -4,35 +4,24 @@ namespace fe
 {
 	void PlayViewport::Create()
 	{
-		FE_PROFILER_FUNC();
-
-		Context->Log.ED.Error("Play Viewport not implemented"_FE);
-
-		//Description::Framebuffer::SpecificationBuilder spec_builder;
-		//spec_builder
-		//	.SetWidth(1)
-		//	.SetHight(1)
-		//	.SetDepthStencilAttachmentFormat(Description::Texture::Format::DEPTH24STENCIL8)
-		//	.AddColorAttachmentSpecification(Description::Framebuffer::Attachment("Final Frame", Description::Texture::Format::RGBA_8))
-		//	.AddColorAttachmentSpecification(Description::Framebuffer::Attachment("EntityID"   , Description::Texture::Format::R_UINT_32));
-		//m_Framebuffer = Framebuffer::Create(spec_builder.Create());
-
-		
-		//m_Framebuffer.reset(new Resource::RFramebuffer_OpenGL());
-
-		//auto& lib = Description::Library::Get();
-		//m_Framebuffer->SpecificationID = lib.FramebufferSpecs.Count;
-		//auto& framebuffer_spec = *lib.FramebufferSpecs.PushBack();
-		//framebuffer_spec.Width = 1;
-		//framebuffer_spec.Height = 1;
-		//framebuffer_spec.DepthStencilFormat = Description::Texture::Format::DEPTH24STENCIL8;
-		
-		//framebuffer_spec.ColorAttachments.emplace_back("Final Frame", Description::Texture::Format::RGBA_8);
-
-		//m_Framebuffer->Create();
-
+		FE_PROFILER_FUNC();	
 
 		m_ViewportSize = { 1,1 };
+
+
+		glm::vec<2, U32> init_size = { 200,200 };
+
+		mFramebuffer = Render::GAPI::CreateFramebufferCmd({
+			.mColorFormats =
+			{
+				Render::GAPI::Descriptors::Texture::Format::RGB_8,
+				Render::GAPI::Descriptors::Texture::Format::R_UINT_32
+			},
+			.mDepthStencilFormat = Render::GAPI::Descriptors::Texture::Format::DEPTH32F_STENCIL8,
+			.mDepthRange = Render::GAPI::Descriptors::Raster::DepthRange::ZeroToOne
+			}, init_size.x, init_size.y);
+
+		mFramebufferSize = init_size;
 	}
 
 	void PlayViewport::RenderScene()
@@ -42,11 +31,15 @@ namespace fe
 		if (!m_IsVisible)
 			return;
 
+
+		if (m_ResizeFramebuffer)
+		{
+			Render::GAPI::ResizeFramebufferCmd(mFramebuffer, (uint32_t)mFramebufferSize.x, (uint32_t)mFramebufferSize.y);
+			m_ResizeFramebuffer = false;
+		}
+
 		auto scene_observer = m_Scene.Observe();
 		Entity camera_entity = scene_observer.Get<Scene::Core>().GameplayWorld->GetEntityWithPrimaryCamera();
-
-		Context->Log.ED.Error("PlayViewport::RenderScene() not implemented");
-		return;
 
 		if (camera_entity)
 		{
@@ -55,14 +48,15 @@ namespace fe
 			auto camera_transform = camera_entity.GetTransformHandle().GetGlobal();
 			camera_transform.Scale = { 1.f,1.f,1.f };
 			camera_transform = camera_transform + camera_component.Offset;
-			FE_CORE_ASSERT(false, "not implemented");
-			//Renderer::RenderScene(scene_observer, camera, camera_transform, *m_Framebuffer.get());
+
+			Render::Integration::Director::RenderScene(scene_observer, camera, camera_transform, mFramebuffer);
 		}
 		else
 		{
-			FE_CORE_ASSERT(false, "not implemented");
-			//Command::PipelineState::BindFramebuffer_OpenGL(*(Resource::RFramebuffer_OpenGL*) & *m_Framebuffer);
-			//Command::ResourceState::Clear<GAPIType::OpenGL>();
+			Render::GAPI::BeginRenderpassCmd(mFramebuffer);
+			Render::GAPI::ClearColorCmd(0, Render::GAPI::Descriptors::Raster::ColorMask(), Array<F32, 4>{0.1f, 0.1f, 0.1f, 0.1f});
+			Render::GAPI::ClearColorCmd(1, Render::GAPI::Descriptors::Raster::ColorMask(), Array<U32, 4>{0, 0, 0, 0});
+			Render::GAPI::EndRenderpass();
 		}
 		
 	}
@@ -81,33 +75,29 @@ namespace fe
 		Application::Get().m_ImGuiLayer->BlockEvents = !(m_VieportFocus || m_VieportHover) && m_IsVisible;
 
 		auto vidget_size = ImGui::GetContentRegionAvail();
-		glm::vec2 new_viewport_size = { vidget_size.x, vidget_size.y }; // most likely simple cast possible, but still different data types from different libraries
 
-		if (m_ViewportSize != new_viewport_size)
+		auto attachment_id = Render::GAPI::GetAttachmentNativeID(mFramebuffer, 0);
+
+		ImGui::Image((void*)attachment_id, vidget_size, ImVec2{ 0, 1 }, ImVec2{ 1, 0 });
+
+		glm::vec2 new_framebuffer_size = { vidget_size.x, vidget_size.y };
+		if (mFramebufferSize != new_framebuffer_size)
 		{
 			// there is a bug in ImGui that is causing GetContentRegionAvail() to report wrong values in first frame
 			// this is a workaround that prevents creation of framebuffer with 0 hight or with
-			if (new_viewport_size.x == 0 || new_viewport_size.y == 0)
-				new_viewport_size = { 1, 1 };
+			if (new_framebuffer_size.x == 0 || new_framebuffer_size.y == 0)
+				new_framebuffer_size = { 1, 1 };
 
-			auto camera_entity = m_Scene.Observe().Get<Scene::Core>().GameplayWorld->GetEntityWithPrimaryCamera();
-			if (camera_entity)
-			{
-				auto& camera_component = camera_entity.Get<CCamera>();
-				camera_component.Camera.SetViewportSize((uint32_t)new_viewport_size.x, (uint32_t)new_viewport_size.y);
-			}
-			
-			Context->Log.ED.Error("PlayViewport resize not implemented");
-			//m_Framebuffer->Resize((uint32_t)new_viewport_size.x, (uint32_t)new_viewport_size.y);
-			m_ViewportSize = new_viewport_size;
+			mFramebufferSize = new_framebuffer_size;
+			m_ResizeFramebuffer = true;
 		}
 
-		String attachment_name; attachment_name.FromConstCharPtr("Final Frame", 12);
-		//auto attachment_index = m_Framebuffer->GetColorAttachmentIndex(attachment_name);
-		//GLuint attachment_id = static_cast<Resource::RFramebuffer_OpenGL*>(m_Framebuffer.get())->ColorAttachmentOpenGLIDs[attachment_index];
-		//ImGui::Image((void*)(uint64_t)attachment_index, vidget_size, ImVec2{ 0, 1 }, ImVec2{ 1, 0 });
-		Context->Log.ED.Error("PlayViewport rendering not implemented");
-		
+		auto viewport_region_min = ImGui::GetWindowContentRegionMin();
+		auto viewport_region_max = ImGui::GetWindowContentRegionMax();
+		auto viewport_offset = ImGui::GetWindowPos();
+		m_ViewportBounds[0] = { viewport_region_min.x + viewport_offset.x, viewport_region_min.y + viewport_offset.y };
+		m_ViewportBounds[1] = { viewport_region_max.x + viewport_offset.x, viewport_region_max.y + viewport_offset.y };
+
 		ImGui::End();
 	}
 
@@ -119,7 +109,7 @@ namespace fe
 		if (camera_entity)
 		{
 			auto& camera_component = camera_entity.Get<CCamera>();
-			camera_component.Camera.SetViewportSize((uint32_t)m_ViewportSize.x, (uint32_t)m_ViewportSize.y);
+			camera_component.Camera.SetViewportSize((uint32_t)m_ViewportSize.x, (uint32_t)m_ViewportSize.y); // ??
 		}
 	}
 }

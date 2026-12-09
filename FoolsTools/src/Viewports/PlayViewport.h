@@ -22,7 +22,11 @@ namespace fe
 		glm::vec2 m_ViewportSize = { 0, 0 };
 		bool      m_VieportFocus = false;
 		bool      m_VieportHover = false;
+		bool m_ResizeFramebuffer = false;
 
-		//Scope<Resource::FramebufferBase> m_Framebuffer;
+		glm::vec2 m_ViewportBounds[2] = { { 0, 0 }, { 0, 0 } }; // this needs to use cameras/projects aspect ratio, not available region
+
+		glm::vec2 mFramebufferSize = { 0, 0 };
+		Render::GAPI::GID mFramebuffer;
 	};
 }
