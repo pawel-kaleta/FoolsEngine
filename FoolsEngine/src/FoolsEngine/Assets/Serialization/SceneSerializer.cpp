@@ -348,10 +348,12 @@ namespace fe
 			auto gameplay_world_node = worlds["GameplayWorld"];
 			if (!gameplay_world_node) return false;
 			auto gameplay_world = scene.Get<Scene::Core>().GameplayWorld.get();
+			
 			CEntityNode* root_entity_node_component;
 
-			// GameplayWorld Properties
 			{
+				FE_PROFILER_SCOPE("World Properties");
+
 				auto properties_node = gameplay_world_node["Properties"];
 				if (!properties_node) return false;
 
@@ -374,6 +376,7 @@ namespace fe
 
 				auto main_light_entity = gameplay_world->CreateEntityWithUUID(properties_node["Main Light"].as<UUID>());
 				gameplay_world->m_PrimaryDirectionalLightEntityID = main_light_entity.ID();
+
 			}
 
 			// Actors
@@ -399,13 +402,16 @@ namespace fe
 
 					Actor new_actor = gameplay_world->CreateActorWithUUID(actor_node["UUID"].as<UUID>());
 
-					// Actor's Entities
 					{
+						FE_PROFILER_SCOPE("Entities");
+
 						auto entities_node = actor_node["Entities"];
 						if (!entities_node) return false;
 
 						for (auto entity : entities_node)
 						{
+							FE_PROFILER_SCOPE("Entity");
+
 							if (!entity["UUID"] || !entity["Entity"] || !entity["Head"] || !entity["Tags"] || !entity["Node"] || !entity["Transform"])
 								return false;
 
@@ -438,25 +444,30 @@ namespace fe
 								if (transform_node["Scale"   ]) transform.Scale    = transform_node["Scale"   ].as<glm::vec3>(); else return false;
 							}
 
-							Pile p;
-							for (auto& item : TypeRegs::Components::sDataItems)
 							{
-								auto component_data = entity[std::string(GetCString(item.Name, &p).Data)];
-								if (component_data)
-								{
-									auto& create_funk_ptr = item.Emplacer;
-									(new_entity.*create_funk_ptr)();
+								FE_PROFILER_SCOPE("Dynamic components");
 
-									auto& get_funk_ptr = item.Getter;
-									DataComponent* component = (new_entity.*get_funk_ptr)();
-									component->DeserializeBase(component_data);
+								Pile p;
+								for (auto& item : TypeRegs::Components::sDataItems)
+								{
+									auto component_data = entity[std::string(GetCString(item.Name, &p).Data)];
+									if (component_data)
+									{
+										auto& create_funk_ptr = item.Emplacer;
+										(new_entity.*create_funk_ptr)();
+
+										auto& get_funk_ptr = item.Getter;
+										DataComponent* component = (new_entity.*get_funk_ptr)();
+										component->DeserializeBase(component_data);
+									}
 								}
 							}
 						}
 					}
 
-					// Behaviors
 					{
+						FE_PROFILER_SCOPE("Behaviors");
+
 						auto behaviors_node = actor_node["Behaviors"];
 						if (!behaviors_node)	return false;
 
@@ -486,8 +497,12 @@ namespace fe
 						if (!behavior_updates_node) return false;
 						bool success = true;
 
+						{
+							FE_PROFILER_SCOPE("Updates");
+
 #define _DeserializeBehaviorUpdates_CALL(x) success &= DeserializeBehaviorUpdates<SimulationStage::x>(behavior_updates_node[#x], new_actor);
-						FE_FOR_EACH(_DeserializeBehaviorUpdates_CALL, FE_SIMULATION_STAGES);
+							FE_FOR_EACH(_DeserializeBehaviorUpdates_CALL, FE_SIMULATION_STAGES);
+						}
 
 						if (!success) return false;
 					}
@@ -495,7 +510,6 @@ namespace fe
 				
 			}
 
-			// Systems
 			{
 				FE_PROFILER_SCOPE("Systems");
 
@@ -524,8 +538,12 @@ namespace fe
 				if (!system_updates_node) return false;
 				bool success = true;
 
+				{
+					FE_PROFILER_SCOPE("Updates");
+
 #define _DeserializeSystemUpdates_CALL(x) success &= DeserializeSystemUpdates<SimulationStage::x>(system_updates_node[#x], director);
-				FE_FOR_EACH(_DeserializeSystemUpdates_CALL, FE_SIMULATION_STAGES);
+					FE_FOR_EACH(_DeserializeSystemUpdates_CALL, FE_SIMULATION_STAGES);
+				}
 
 				if (!success) return false;
 			}
@@ -574,6 +592,9 @@ namespace fe
 	template<SimulationStage::ValueType stage>
 	bool SceneSerializerYAML::DeserializeBehaviorUpdates(const YAML::Node& stageUpdates, Actor& actor)
 	{
+		auto scope_name = ((SimulationStage)stage).ToCString().Data;
+		FE_PROFILER_SCOPE(scope_name);
+
 		if (!stageUpdates)
 			return false;
 

@@ -106,43 +106,40 @@ namespace fe
 	{
 		FE_PROFILER_FUNC();
 
+		using namespace Render::GAPI;
+
+		GID vertex_id			= Render::Integration::BaseAssets->Shaders.Base2DVertex.Observe().Get<ACShader_GID<Platform::OpenGL>>().mShaderGID;
+		GID fragment_opaque_id	= Render::Integration::BaseAssets->Shaders.Base2DFragmentOpaque.Observe().Get<ACShader_GID<Platform::OpenGL>>().mShaderGID;
+		GID fragment_cutout_id	= Render::Integration::BaseAssets->Shaders.Base2DFragmentCutout.Observe().Get<ACShader_GID<Platform::OpenGL>>().mShaderGID;
+		GID fragment_blend_id	= Render::Integration::BaseAssets->Shaders.Base2DFragmentBlend.Observe().Get<ACShader_GID<Platform::OpenGL>>().mShaderGID;
+
+
+		Descriptors::Raster::Spec specification
 		{
-			FE_PROFILER_SCOPE("Pipeline creation");
-
-			using namespace Render::GAPI;
-
-			GID vertex_id			= Render::Integration::BaseAssets->Shaders.Base2DVertex.Observe().Get<ACShader_GID<Platform::OpenGL>>().mShaderGID;
-			GID fragment_opaque_id	= Render::Integration::BaseAssets->Shaders.Base2DFragmentOpaque.Observe().Get<ACShader_GID<Platform::OpenGL>>().mShaderGID;
-			GID fragment_cutout_id	= Render::Integration::BaseAssets->Shaders.Base2DFragmentCutout.Observe().Get<ACShader_GID<Platform::OpenGL>>().mShaderGID;
-			GID fragment_blend_id	= Render::Integration::BaseAssets->Shaders.Base2DFragmentBlend.Observe().Get<ACShader_GID<Platform::OpenGL>>().mShaderGID;
-
-
-			Descriptors::Raster::Spec specification
+			.mPrimitiveType = Descriptors::Raster::PrimitiveType::Triangle,
+			.mFaceCullTest = Descriptors::Raster::FaceCulling::Never,
+			.mFramebufferSpec =
 			{
-				.mPrimitiveType = Descriptors::Raster::PrimitiveType::Triangle,
-				.mFaceCullTest	= Descriptors::Raster::FaceCulling::Never,
-				.mFramebufferSpec = 
+				.mColorFormats =
 				{
-					.mColorFormats =
-					{
-						Descriptors::Texture::Format::RGB_8,
-						Descriptors::Texture::Format::R_UINT_32
-					},
-					.mDepthStencilFormat	= Descriptors::Texture::Format::DEPTH32F_STENCIL8,
-					.mDepthRange			= Render::GAPI::Descriptors::Raster::DepthRange::ZeroToOne
+					Descriptors::Texture::Format::RGB_8,
+					Descriptors::Texture::Format::R_UINT_32
 				},
-				.mColorWriteMasks =
-				{
-					Descriptors::Raster::ColorMask().Init(),
-					Descriptors::Raster::ColorMask().Init()
-				}
-			};
+				.mDepthStencilFormat = Descriptors::Texture::Format::DEPTH32F_STENCIL8,
+				.mDepthRange = Render::GAPI::Descriptors::Raster::DepthRange::ZeroToOne
+			},
+			.mColorWriteMasks =
+			{
+				Descriptors::Raster::ColorMask().Init(),
+				Descriptors::Raster::ColorMask().Init()
+			}
+		};
 
 
-			sPipelineOpaque	= Render::GAPI::CreateGraphicsPipelineCmd(vertex_id, fragment_opaque_id, specification, sizeof(RootData));
-			sPipelineCutout	= Render::GAPI::CreateGraphicsPipelineCmd(vertex_id, fragment_cutout_id, specification, sizeof(RootData));
-			sPipelineBlend	= Render::GAPI::CreateGraphicsPipelineCmd(vertex_id, fragment_blend_id, specification, sizeof(RootData));
-		}
+		sPipelineOpaque = Render::GAPI::CreateGraphicsPipelineCmd(vertex_id, fragment_opaque_id, specification, sizeof(RootData));
+		sPipelineCutout = Render::GAPI::CreateGraphicsPipelineCmd(vertex_id, fragment_cutout_id, specification, sizeof(RootData));
+		sPipelineBlend = Render::GAPI::CreateGraphicsPipelineCmd(vertex_id, fragment_blend_id, specification, sizeof(RootData));
+
 	}
 
 	void Renderer2D::Shutdown()

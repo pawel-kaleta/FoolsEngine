@@ -55,8 +55,10 @@ namespace fe::Render::GAPI::OpenGL
 			mType = type;
 			mOpenGLID = glCreateShader(Utils::ShaderTypeToGLEnum(type));
 
-			Context->Log.FE.Warn("Should this be  (GLchar**) & source.Data ?"_FE);
-			glShaderSource(mOpenGLID, 1, (GLchar**)&source.Data, 0);
+			{
+				FE_PROFILER_SCOPE("source upload to OpenGL");
+				glShaderSource(mOpenGLID, 1, (GLchar**)&source.Data, 0);
+			}
 
 			GLint compilation_success;
 			{

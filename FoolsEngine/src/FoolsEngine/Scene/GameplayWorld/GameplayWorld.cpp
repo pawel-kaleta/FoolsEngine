@@ -90,8 +90,6 @@ namespace fe
 
 	Actor GameplayWorld::CreateActorWithUUID(UUID uuid)
 	{
-		FE_PROFILER_FUNC();
-
 		Entity ent = CreateOrGetEntityWithUUID(uuid);
 
 		auto& actor_data = m_Registry.emplace<CActorData>(ent.ID(), ent.ID());

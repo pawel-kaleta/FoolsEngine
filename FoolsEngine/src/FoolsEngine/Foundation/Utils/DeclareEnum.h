@@ -49,7 +49,7 @@ struct name                                                                     
         FE_FOR_EACH(_TO_STRING, __VA_ARGS__)                                                          \
         default:                                                                                      \
             FE_CORE_ASSERT(false, "Unrecognised value of enum");                                      \
-            return CString();                                                                                \
+            return CString();                                                                         \
         }                                                                                             \
     }                                                                                                 \
                                                                                                       \

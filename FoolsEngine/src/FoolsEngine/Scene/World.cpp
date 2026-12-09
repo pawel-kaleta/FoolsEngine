@@ -26,8 +26,6 @@ namespace fe
 
 	BaseEntity World::CreateEntityWithUUID(UUID uuid)
 	{
-		FE_PROFILER_FUNC();
-
 		BaseEntity entity(m_Registry.create(), this);
 
 		entity.Emplace<CUUID>().UUID = uuid;
