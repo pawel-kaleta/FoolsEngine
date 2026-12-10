@@ -32,8 +32,8 @@ namespace fe::Render::GAPI
 	void	AllocateTexture(GID texture);
 	void	CopyToTextureCmd(GID texture, GID region);
 	void	CopyToTextureCmd(GID texture, GID buffer, U32 offset);
-	void	Clear(GID texture, Splice<U32> values);
-	void	Clear(GID texture, Splice<F32> values);
+	void	ClearCmd(GID texture, Splice<U32> values);
+	void	ClearCmd(GID texture, Splice<F32> values);
 	void	DestroyTextureCmd(GID texture);
 	UInt	GetTextureNativeID(GID texture);
 

@@ -11,13 +11,10 @@ namespace fe::TypeRegs
 
 	void Behaviors::RegisterBehaviors()
 	{
-		FE_PROFILER_FUNC();
 	}
 
 	const Behaviors::Item* Behaviors::GetItemFromName(String name)
 	{
-		FE_PROFILER_FUNC();
-
 		for (auto& item : sItems)
 		{
 			if (CompareStringsEqual(item.Name, name))

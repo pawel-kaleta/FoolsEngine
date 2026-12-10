@@ -87,8 +87,6 @@ namespace fe::Render::GAPI
 	
 	void RetireRegionCmd(GID region)
 	{
-		FE_PROFILER_FUNC();
-
 		OpenGL::Region* region_obj = OpenGL::RegionRegistry.GetObj(region);
 		OpenGL::Stream* stream_obj = region_obj->mStream;
 		if (stream_obj->mID.mComps.Type == ObjType::DownStream)

@@ -11,8 +11,6 @@ namespace fe::TypeRegs
 
 	void Systems::RegisterSystems()
 	{
-		FE_PROFILER_FUNC();
-
 		Context->Log.FE.Warn("Register systems not implemented");
 	}
 

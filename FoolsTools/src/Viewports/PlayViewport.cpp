@@ -56,7 +56,7 @@ namespace fe
 			Render::GAPI::BeginRenderpassCmd(mFramebuffer);
 			Render::GAPI::ClearColorCmd(0, Render::GAPI::Descriptors::Raster::ColorMask(), Array<F32, 4>{0.1f, 0.1f, 0.1f, 0.1f});
 			Render::GAPI::ClearColorCmd(1, Render::GAPI::Descriptors::Raster::ColorMask(), Array<U32, 4>{0, 0, 0, 0});
-			Render::GAPI::EndRenderpass();
+			Render::GAPI::EndRenderpassCmd();
 		}
 		
 	}

@@ -351,6 +351,7 @@ namespace fe
 			
 			CEntityNode* root_entity_node_component;
 
+			// World Properties
 			{
 				FE_PROFILER_SCOPE("World Properties");
 
@@ -402,6 +403,7 @@ namespace fe
 
 					Actor new_actor = gameplay_world->CreateActorWithUUID(actor_node["UUID"].as<UUID>());
 
+					// Entities
 					{
 						FE_PROFILER_SCOPE("Entities");
 
@@ -444,6 +446,7 @@ namespace fe
 								if (transform_node["Scale"   ]) transform.Scale    = transform_node["Scale"   ].as<glm::vec3>(); else return false;
 							}
 
+							// Dynamic components
 							{
 								FE_PROFILER_SCOPE("Dynamic components");
 
@@ -465,6 +468,7 @@ namespace fe
 						}
 					}
 
+					// Behaviors
 					{
 						FE_PROFILER_SCOPE("Behaviors");
 
@@ -510,6 +514,7 @@ namespace fe
 				
 			}
 
+			// Systems
 			{
 				FE_PROFILER_SCOPE("Systems");
 
@@ -521,7 +526,7 @@ namespace fe
 				{
 					auto system_type_name = system_node["System"].as<std::string>();
 
-					System* new_system = director->CreateSystemFromName(String(system_type_name.c_str(), system_type_name.size()+1));
+					System* new_system = director->CreateSystemFromName(String(system_type_name.c_str(), system_type_name.size() + 1));
 
 					if (!new_system)
 					{

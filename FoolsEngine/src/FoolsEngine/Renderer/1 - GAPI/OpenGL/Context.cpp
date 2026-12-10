@@ -136,10 +136,7 @@ namespace fe::Render::GAPI
 #endif // FE_INTERNAL_BUILD
 		}
 
-		{
-			FE_PROFILER_SCOPE("Registries creation");
-			OpenGL::CreateRegistries();
-		}
+		OpenGL::CreateRegistries();
 
 		Context->Log.FE.Info("GAPI Registries created"_FE);
 	}

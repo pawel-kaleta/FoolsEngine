@@ -57,8 +57,6 @@ namespace fe
 
 	void Toolbar::OnImGuiRender()
 	{
-		FE_PROFILER_FUNC();
-
 		m_ClickedButton = ToolbarButton::None;
 
 		ImGui::PushStyleVar(ImGuiStyleVar_WindowPadding, ImVec2(0, 2));

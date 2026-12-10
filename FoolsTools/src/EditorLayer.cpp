@@ -102,26 +102,24 @@ namespace fe
 		m_Toolbar.OnImGuiRender();
 
 		{
-			FE_PROFILER_SCOPE("Handle Toolbar Input");
-
 			ToolbarButton clicked_button = m_Toolbar.GetClickedButton();
 
 			switch (clicked_button)
 			{
 			case ToolbarButton::None:
-				break;
+			break;
 			case ToolbarButton::Play:
 				if (m_EditorState == EditorState::Edit)
 					OnScenePlayStart();
 				if (m_EditorState == EditorState::Pause)
 					OnScenePlayResume();
-				break;
+			break;
 			case ToolbarButton::Pause:
 				OnScenePlayPause();
-				break;
+			break;
 			case ToolbarButton::Stop:
 				OnScenePlayStop();
-				break;
+			break;
 			}
 		}
 	}
@@ -302,12 +300,8 @@ namespace fe
 
 	void EditorLayer::SetSelectionContext()
 	{
-		FE_PROFILER_FUNC();
-
-		{
-			if (!m_Scene.Use().Get<Scene::Core>().GameplayWorld->m_Registry.valid(m_SelectedEntityID))
-				m_SelectedEntityID = NullEntityID;
-		}
+		if (!m_Scene.Use().Get<Scene::Core>().GameplayWorld->m_Registry.valid(m_SelectedEntityID))
+			m_SelectedEntityID = NullEntityID;	
 
 		m_Panels.WorldHierarchyPanel.SetSelection(m_SelectedEntityID);
 		m_Panels.EntityInspector.OpenEntity(m_SelectedEntityID);
@@ -318,8 +312,6 @@ namespace fe
 
 	void EditorLayer::GetSelection()
 	{
-		FE_PROFILER_FUNC();
-
 		EntityID new_selection_entity = NullEntityID;
 		bool is_selection_new = false;
 

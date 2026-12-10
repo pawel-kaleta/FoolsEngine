@@ -46,7 +46,6 @@ namespace fe::Render::GAPI
 
 	void GAPI::CopyRegionCmd(GID sourceBuffer, U32 sourceOffset, U32 size, GID targetBuffer, U32 targetOffset)
 	{
-		FE_PROFILER_FUNC();
 		OpenGL::Buffer* source_obj = OpenGL::BufferRegistry.GetObj(sourceBuffer);
 		OpenGL::Buffer* target_obj = OpenGL::BufferRegistry.GetObj(targetBuffer);
 
@@ -100,7 +99,6 @@ namespace fe::Render::GAPI
 
 	void CopyToTextureCmd(GID texture, GID region)
 	{
-		FE_PROFILER_FUNC();
 		OpenGL::Texture* texture_obj = OpenGL::TextureRegistry.GetObj(texture);
 		OpenGL::Region* region_obj = OpenGL::RegionRegistry.GetObj(region);
 
@@ -119,7 +117,6 @@ namespace fe::Render::GAPI
 
 	void CopyToTextureCmd(GID texture, GID buffer, U32 offset)
 	{
-		FE_PROFILER_FUNC();
 		OpenGL::Texture* texture_obj = OpenGL::TextureRegistry.GetObj(texture);
 		OpenGL::Buffer* buffer_obj = OpenGL::BufferRegistry.GetObj(buffer);
 
@@ -136,7 +133,7 @@ namespace fe::Render::GAPI
 		glGenerateTextureMipmap(texture_obj->mOpenGLID);
 	}
 
-	void Clear(GID texture, Splice<U32> values)
+	void ClearCmd(GID texture, Splice<U32> values)
 	{
 		FE_PROFILER_FUNC();
 		OpenGL::Texture* texture_obj = OpenGL::TextureRegistry.GetObj(texture);
@@ -144,7 +141,7 @@ namespace fe::Render::GAPI
 		texture_obj->ClearCmd(values);
 	}
 
-	void Clear(GID texture, Splice<F32> values)
+	void ClearCmd(GID texture, Splice<F32> values)
 	{
 		FE_PROFILER_FUNC();
 		OpenGL::Texture* texture_obj = OpenGL::TextureRegistry.GetObj(texture);

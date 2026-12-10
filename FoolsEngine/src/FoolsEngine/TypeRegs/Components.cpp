@@ -19,8 +19,6 @@ namespace fe::TypeRegs
 
 	void Components::RegisterComponents()
 	{
-		FE_PROFILER_FUNC();
-
 #define _REGISTER_DATA_COMPONENT_CALL(x) RegisterDataComponent<x>();
 
 		FE_FOR_EACH(_REGISTER_DATA_COMPONENT_CALL, FE_COMPONENT_TYPES_LIST);

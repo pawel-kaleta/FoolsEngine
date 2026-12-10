@@ -174,6 +174,8 @@ namespace fe::Render::GAPI::OpenGL
 
 			if (mViewSpec.mWrapping != Wrapping::Repeat) // default opengl
 			{
+				FE_PROFILER_SCOPE("Wrapping");
+
 				switch (mViewSpec.mWrapping.Value)
 				{
 				case Wrapping::MirrorRepeat:
@@ -196,6 +198,8 @@ namespace fe::Render::GAPI::OpenGL
 
 			if (mViewSpec.mFiltering != Filtering::Nearest || mViewSpec.mMipmapping != Mipmapping::Liniear)
 			{
+				FE_PROFILER_SCOPE("Filtering");
+
 				switch (mViewSpec.mFiltering.Value)
 				{
 				case Filtering::Nearest:

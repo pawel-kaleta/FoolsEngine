@@ -364,7 +364,7 @@ namespace fe::Render::GAPI
 		glMultiDrawElementsIndirectCount(sMode, GL_UNSIGNED_INT, (void*)(paramsOffset + 4), paramsOffset, maxDrawCount, sizeof(DrawParams));
 	}
 
-	void EndRenderpass()
+	void EndRenderpassCmd()
 	{
 		glBindFramebuffer(GL_DRAW_FRAMEBUFFER, sDrawFboId_backup);
 		glBindFramebuffer(GL_READ_FRAMEBUFFER, sReadFboId_backup);

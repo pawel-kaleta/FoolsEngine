@@ -11,7 +11,7 @@ namespace fe
 	class MainEventDispacher
 	{
 	public:
-		MainEventDispacher() { FE_PROFILER_FUNC(); }
+		MainEventDispacher() { }
 
 		void ReceiveEvent(Ref<Events::Event> event);
 		void DispachEvents(LayerStack& layerStack);

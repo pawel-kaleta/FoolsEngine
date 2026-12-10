@@ -62,7 +62,6 @@ namespace fe
 
 		{
 			FE_PROFILER_SCOPE("QuadsIndexBufferData generation");
-			ContextScope::Log::FE scope("IndexBuffer"_FE);
 
 			sIndexBuffer = Render::GAPI::CreateBuffer();
 			U32* indices = (U32*)Render::GAPI::AllocateBuffer(sIndexBuffer, ConstLimits::MaxIndices * sizeof(U32));
@@ -85,7 +84,6 @@ namespace fe
 
 		{
 			FE_PROFILER_SCOPE("QuadsStream creation");
-			ContextScope::Log::FE scope("QuadsStream"_FE);
 
 			sQuadsStream = Render::GAPI::CreateDownStream();
 			Render::GAPI::AllocateDownStream(sQuadsStream, ConstLimits::QuadsInBatch * 3); // ?? 3 not 2 because we are running too fast for now and gpu cant keep up (vsync on works with 2, potencially increasing batch size too)
@@ -94,7 +92,6 @@ namespace fe
 
 		{
 			FE_PROFILER_SCOPE("RootDataStream creation");
-			ContextScope::Log::FE scope("RootDataStream"_FE);
 
 			sRootDataStream = Render::GAPI::CreateDownStream();
 			Render::GAPI::AllocateDownStream(sRootDataStream, sizeof(RootData) * 8);
@@ -326,7 +323,7 @@ namespace fe
 			Render::GAPI::RetireRegionCmd(tiles_region);
 		}
 			
-		Render::GAPI::EndRenderpass();
+		Render::GAPI::EndRenderpassCmd();
 
 		m_Stats.RenderTime = Time::Now() - m_RenderStartTimePoint;
 	}

@@ -348,9 +348,7 @@ namespace fe
 	}
 
 	Application::~Application()
-	{
-		FE_PROFILER_FUNC();
-	}
+	{ }
 
 	void Application::ProjectNew(const std::filesystem::path& filepath)
 	{

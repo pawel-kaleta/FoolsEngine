@@ -30,5 +30,5 @@ namespace fe::Render::GAPI
 	void	MultiDrawIndirectCmd(UInt paramsOffset, UInt drawCount, U32 rootDataIndex);
 	void	MultiDrawIndirectCountCmd(UInt paramsOffset, UInt maxDrawCount, U32 rootDataIndex);
 
-	void	EndRenderpass();
+	void	EndRenderpassCmd();
 }

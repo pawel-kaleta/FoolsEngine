@@ -12,9 +12,7 @@ namespace fe
 {
 	void Win32Window::Init(const Attributes& attr)
 	{
-		FE_PROFILER_FUNC();
-		
-		new (this) Win32Window();
+		new (this) Win32Window(); // this is dodgy
 
 		mAttributes = attr;
 		m_Window = nullptr;
