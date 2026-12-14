@@ -68,7 +68,8 @@ namespace fe
 
                 if (s_ImportData->Finished)
                 {
-                    delete s_ImportData;
+                    s_ImportData->~ImportData();
+                    Context->Alloc.Default->Deallocate(s_ImportData);
                     s_ImportData = nullptr;
                     ImGui::CloseCurrentPopup();
                 }
@@ -77,7 +78,8 @@ namespace fe
                 ImGui::SameLine();
                 if (ImGui::Button("Cancel"))
                 {
-                    delete s_ImportData;
+                    s_ImportData->~ImportData();
+                    Context->Alloc.Default->Deallocate(s_ImportData);
                     s_ImportData = nullptr;
                     ImGui::CloseCurrentPopup();
                 }
@@ -91,7 +93,8 @@ namespace fe
             if (s_ImportData)
             {
                 Context->Log.ED.Warn("Should s_ImportData be alive before the import setup?"_FE);
-                delete s_ImportData;
+                s_ImportData->~ImportData();
+                Context->Alloc.Default->Deallocate(s_ImportData);
             }
 
             auto& init_import_funk = s_ImporterData[loaderItemPtr->Type.ToInt()].InitImportFunkPtr;
@@ -102,7 +105,8 @@ namespace fe
                 return;
             }
 
-            s_ImportData = new ImportData();
+            s_ImportData = Context->Alloc.Default->Allocate<ImportData>();
+            new (s_ImportData) ImportData();
 
             s_ImportData->FilepathToImport = filepathToImport;
             s_ImportData->LoaderItemPtr = loaderItemPtr;

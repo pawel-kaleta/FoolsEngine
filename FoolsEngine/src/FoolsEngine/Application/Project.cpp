@@ -1,6 +1,7 @@
 #include "Project.h"
 
 #include "FoolsEngine/Assets/Asset.h"
+#include "FoolsEngine/Foundation/Context/Context.h"
 
 #include "FoolsEngine/Assets/Serialization/YAML.h"
 
@@ -17,7 +18,6 @@ namespace fe
 		if (s_Instance)
 		{
 			FE_CORE_ASSERT(false, "One project per app launch");
-			delete s_Instance;
 		}
 		s_Instance = this;
 
@@ -35,7 +35,8 @@ namespace fe
 	{
 		FE_PROFILER_FUNC();
 
-		new Project(filepath);
+		auto project_ptr = Context->Alloc.Permanent.Allocate<Project>();
+		new (project_ptr) Project(filepath);
 
 		Serialize();
 	}
@@ -44,7 +45,8 @@ namespace fe
 	{
 		FE_PROFILER_FUNC();
 
-		new Project(filepath);
+		auto project_ptr = Context->Alloc.Permanent.Allocate<Project>();
+		new (project_ptr) Project(filepath);
 
 		Deserialize();
 	}

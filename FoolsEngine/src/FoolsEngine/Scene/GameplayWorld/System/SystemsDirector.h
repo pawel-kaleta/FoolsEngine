@@ -46,7 +46,8 @@ namespace fe
 			Context->Log.FE.Debug("System creation"_FE);
 			static_assert(std::is_base_of_v<System, tnSystem>, "This is not a system!");
 
-			tnSystem* system = new tnSystem();
+			tnSystem* system = Context->Alloc.Default->Allocate<tnSystem>();
+			new (system) tnSystem();
 			m_Systems.Append((System*)system);
 			
 			system->m_SystemsDirector = this;

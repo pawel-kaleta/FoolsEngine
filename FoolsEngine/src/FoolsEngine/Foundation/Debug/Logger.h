@@ -96,8 +96,8 @@ namespace fe
 		std::shared_ptr<spdlog::logger> mLogger;
 
 		LoggingLevel mLoggingLevel;
-		char mSuffixes[256];
-		UInt mSuffixesCount;
+		static thread_local char mSuffixes[256];
+		static thread_local UInt mSuffixesCount;
 
 		void Init(CString name, Logstream& logstream)
 		{

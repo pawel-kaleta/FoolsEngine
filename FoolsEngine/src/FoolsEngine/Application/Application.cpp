@@ -60,8 +60,6 @@ namespace fe
 	{
 		FE_PROFILER_FUNC();
 
-		ContextScope::Log::FE scope_log("App"_FE);
-
 		{
 			FE_PROFILER_SCOPE("Window");
 			ContextScope::Log::FE scope("Window"_FE);

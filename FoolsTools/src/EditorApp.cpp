@@ -16,7 +16,6 @@ namespace fe
 	void EditorApp::ClientAppStartup()
 	{
 		FE_PROFILER_FUNC();
-		ContextScope::Log::ED scope("ClientAppStartup"_FE);
 
 		AssetImportModal::Init();
 		Context->Log.ED.Info("AssetImportModal initialized"_FE);
@@ -160,6 +159,8 @@ namespace fe
 
 	Application* CreateApplication()
 	{
-		return new EditorApp();
+		EditorApp* app_ptr = Context->Alloc.Permanent.Allocate<EditorApp>();
+		new (app_ptr) EditorApp;
+		return app_ptr;
 	}
 }

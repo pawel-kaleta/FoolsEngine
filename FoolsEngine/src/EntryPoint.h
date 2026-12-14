@@ -43,7 +43,7 @@ int main(int argc, char** argv)
 
 		FE_PROFILER_SESSION_START("Shutdown", "Logs/ProfileData_Shutdown.json");
 		app->ShutDown();
-		delete app;
+		app->~Application();
 		FE_PROFILER_SESSION_END();
 	}
 }

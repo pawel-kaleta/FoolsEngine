@@ -647,5 +647,6 @@
       <Filter>FoolsEngine\Scene</Filter>
     </ClCompile>
     <ClCompile Include="src\FoolsEngine\Renderer\1 - GAPI\OpenGL\Renderpass.cpp" />
+    <ClCompile Include="src\FoolsEngine\Foundation\Debug\Logger.cpp" />
   </ItemGroup>
 </Project>

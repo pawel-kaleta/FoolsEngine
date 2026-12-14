@@ -288,6 +288,7 @@
     <ClCompile Include="src\FoolsEngine\Application\UUID.cpp" />
     <ClCompile Include="src\FoolsEngine\Assets\AssetCreation.cpp" />
     <ClCompile Include="src\FoolsEngine\Assets\AssetManager.cpp" />
+    <ClCompile Include="src\FoolsEngine\Foundation\Debug\Logger.cpp" />
     <ClCompile Include="src\FoolsEngine\Renderer\1 - GAPI\OpenGL\Renderpass.cpp" />
     <ClCompile Include="src\FoolsEngine\TypeRegs\Assets.cpp" />
     <ClCompile Include="src\FoolsEngine\Assets\Loaders\GeometryLoader.cpp" />

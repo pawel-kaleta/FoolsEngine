@@ -94,6 +94,7 @@ namespace fe
         if (m_SystemToRemove)
         {
             systems_director.RemoveSystem(m_SystemToRemove);
+            Context->Log.FE.Fatal("Systems deallocation not implemented");
             m_SystemToRemove = nullptr;
         }
 

@@ -179,6 +179,7 @@ namespace fe
         if (m_BehaviorToRemove)
         {
             actor.RemoveBehavior(m_BehaviorToRemove);
+            Context->Log.FE.Fatal("Behavior deallocation not implemented yet!");
             m_BehaviorToRemove = nullptr;
         }
 	}
