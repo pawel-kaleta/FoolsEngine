@@ -1,12 +1,7 @@
 UUID: 12079571074305468052
 Shading Model: 3793305017238133063
-Uniforms Data Size: 28
+Uniforms Data Size: 0
 Uniforms:
-  u_ORMTexturePacking:
-    Type: Bool
-    Count: 1
-    Value:
-      - false
 Textures:
   u_BaseColorMap:
     Filepath: Survival_BackPack_2\1001_albedo.fetex2d

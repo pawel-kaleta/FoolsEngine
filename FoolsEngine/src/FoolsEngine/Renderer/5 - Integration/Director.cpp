@@ -28,6 +28,10 @@ namespace fe::Render::Integration
 
 	TextureAllocator sTextureAllocator;
 	GAPI::GID sTextureDownStream;
+	
+	DataAssetAllocator sGeometryAllocator;
+	GAPI::GID sGeometryStream;
+
 	GAPI::GID sSceneDataStream;
 
 	namespace Director
@@ -58,6 +62,19 @@ namespace fe::Render::Integration
 				sTextureDownStream = Render::GAPI::CreateDownStream();
 				Render::GAPI::AllocateDownStream(sTextureDownStream, 5 * 4024 * 4024 * 4);
 				Context->Log.FE.Info("Texture DownStream created"_FE);
+			}
+
+			{
+				FE_PROFILER_SCOPE("Geometry");
+				ContextScope::Log::FE scope("Geometry"_FE);
+
+				sGeometryAllocator.Init();
+				sGeometryAllocator.Create(1024 * 1024 * 100, 1024 * 1024);
+				Context->Log.FE.Info("Geometry GPU allocator created"_FE);
+
+				sGeometryStream = Render::GAPI::CreateDownStream();
+				Render::GAPI::AllocateDownStream(sGeometryStream, 1024 * 1024 * 5);
+				Context->Log.FE.Info("Geometry DownStream created"_FE);
 			}
 
 			Renderer2D::Startup();

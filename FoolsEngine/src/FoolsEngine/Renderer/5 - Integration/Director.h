@@ -13,6 +13,8 @@
 #include "FoolsEngine/Renderer/2 - Representation/RenderMesh.h"
 #include "FoolsEngine/Renderer/2 - Representation/ShadingModel.h"
 #include "FoolsEngine/Renderer/3 - Allocator/TextureAllocator.h"
+#include "FoolsEngine/Renderer/3 - Allocator/DataAssetAllocator.h"
+
 
 #include "BaseAssets.h"
 #include "SceneData.h"
@@ -27,6 +29,10 @@ namespace fe::Render::Integration
 
 	extern TextureAllocator sTextureAllocator;
 	extern GAPI::GID sTextureDownStream;
+	
+	extern DataAssetAllocator sGeometryAllocator;
+	extern GAPI::GID sGeometryStream;
+
 	extern GAPI::GID sSceneDataStream;
 
 	namespace Director

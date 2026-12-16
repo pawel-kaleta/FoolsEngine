@@ -17,32 +17,47 @@ namespace YAML { class Emitter; class Node; }
 
 namespace fe
 {
-	namespace Render::Representation
+	namespace Render::Representation::Vertex
 	{
-		struct alignas(16) Vertex
+		namespace GPU
 		{
-			GAPI::std140_float Position_x;
-			GAPI::std140_float Position_y;
-			GAPI::std140_float Position_z;
-			GAPI::std140_float Normal_x;
-			GAPI::std140_float Normal_y;
-			GAPI::std140_float Normal_z;
-			GAPI::std140_float Tangent_x;
-			GAPI::std140_float Tangent_y;
-			GAPI::std140_float Tangent_z;
-			GAPI::std140_float UV_x;
-			GAPI::std140_float UV_y;
+			struct alignas(16) Position
+			{
+				GAPI::std140_float x;
+				GAPI::std140_float y;
+				GAPI::std140_float z;
+				GAPI::std140_float Padding;
+			};
 
-			GAPI::std140_float Padding;
-		};
+			struct alignas(16) Params
+			{
+				GAPI::std140_float Normal_x;
+				GAPI::std140_float Normal_y;
+				GAPI::std140_float Normal_z;
+				GAPI::std140_float Tangent_x;
+				GAPI::std140_float Tangent_y;
+				GAPI::std140_float Tangent_z;
+				GAPI::std140_float UV_x;
+				GAPI::std140_float UV_y;
+			};
+		}
 
-		struct alignas(16) VertexCPU
+		namespace CPU
 		{
-			glm::vec3 Position;
-			glm::vec3 Normal;
-			glm::vec3 Tangent;
-			glm::vec2 UV0;
-		};
+			struct alignas(16) Position
+			{
+				glm::vec3 Position;
+			};
+
+			struct alignas(16) Params
+			{
+				glm::vec3 Position;
+				glm::vec3 Normal;
+				glm::vec3 Tangent;
+				glm::vec2 UV0;
+			};
+		}
+
 	}
 
 	struct ACMesh_Core final : public AssetComponent
@@ -59,7 +74,8 @@ namespace fe
 		UInt DataSize() const
 		{
 			UInt result = 0;
-			result += mVertexCount * sizeof(Render::Representation::Vertex);
+			result += mVertexCount * sizeof(Render::Representation::Vertex::CPU::Position);
+			result += mVertexCount * sizeof(Render::Representation::Vertex::CPU::Params);
 			result += mIndexCount * sizeof(U32);
 			return result;
 		}

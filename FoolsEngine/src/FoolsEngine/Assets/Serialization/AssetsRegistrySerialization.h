@@ -12,7 +12,7 @@ namespace fe
 		template<typename tnAsset>
 		void SerializeAsset(const AssetObserver& assetObserver)
 		{
-			tnAsset::Serialize(assetObserver);
+			tnAsset::Serialize(assetObserver); // TO DO: does not exist!
 		}
 
 		void LoadMetaData();

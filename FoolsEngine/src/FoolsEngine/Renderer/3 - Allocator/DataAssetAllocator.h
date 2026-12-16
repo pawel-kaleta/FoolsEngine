@@ -13,6 +13,8 @@ namespace fe::Render
 {
 	class DataAssetAllocator
 	{
+	public:
+
 		struct ACRegion final : AssetComponent
 		{
 			AssetID mPrevious;

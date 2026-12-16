@@ -206,7 +206,7 @@ namespace fe
 			{
 			case AssetType::Texture2D:
 			{
-				auto texture_user = AssetUser(id);
+				AssetUser texture_user(id);
 				Context->Log.FE.Error("Texture2D Loading not implemented"); // no filepath for LoadTexture to grab
 				//break;
 				if (!texture_user.IsLoaded())
@@ -223,20 +223,11 @@ namespace fe
 			}
 			case AssetType::Mesh:
 			{
-				auto mesh_user = AssetUser(id);
-				
-				Context->Log.FE.Error("Mesh Loading not implemented");
-				//if (!mesh_user.GetBuffer())
-				//{
-				//	GeometryLoader::LoadMesh(mesh_user);
-				//	mesh_user.SendDataToGPU(GAPI);
-				//	mesh_user.UnloadFromCPU();
-				//	mesh_user.FlagLoaded();
-				//}
-				//else
-				//{
-				//	FE_LOG_CORE_WARN("Mesh allready loaded");
-				//}
+				AssetUser mesh_user(id);
+
+				GeometryLoader::LoadMesh(mesh_user);
+				mesh_user.FlagLoaded();
+
 				break;
 			}
 			case AssetType::Material:
@@ -244,7 +235,7 @@ namespace fe
 				Context->Log.FE.Error("Material Loading not implemented");
 				
 				//auto material_user = AssetUser(id);
-				//material_user.SendDataToGPU(GAPI);
+				// load
 				//material_user.FlagLoaded();
 				break;
 			}
@@ -252,9 +243,8 @@ namespace fe
 			{
 				Context->Log.FE.Error("Model Loading not implemented");
 
-				//auto model_user = AssetUser(id);
+				//AssetUser model_user(id);
 				//GeometryLoader::LoadModel(model_user);
-				////model_user.SendDataToGPU(GAPI);
 				//model_user.FlagLoaded();
 				break;
 			}
